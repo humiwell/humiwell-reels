@@ -1422,7 +1422,8 @@
           "status": "posted"
         },
         "G": {
-          "status": "pending"
+          "container_id": "17898621546683021",
+          "status": "container"
         }
       }
     },
