@@ -1431,6 +1431,33 @@
         }
       }
     },
+    "2026-11-29": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "B",
+        "F",
+        "C",
+        "A"
+      ],
+      "reel": "mouth-taping-sleep",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "C": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "th-2026-11-16": {
       "audio": {
         "ads_eligible": null,
