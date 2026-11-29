@@ -1458,7 +1458,11 @@
       "variants": {
         "A": {
           "container_id": "17898739557683021",
-          "status": "container"
+          "media_id": "18107982287645562",
+          "permalink": "https://www.instagram.com/reel/DgVtto_ErX-/",
+          "posted_at": "2026-11-29T20:42:41.511686+00:00",
+          "slot": 4,
+          "status": "posted"
         },
         "B": {
           "container_id": "17898667992683021",
