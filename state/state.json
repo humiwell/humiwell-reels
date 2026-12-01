@@ -1549,6 +1549,33 @@
         }
       }
     },
+    "2026-12-01": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "E",
+        "A",
+        "B",
+        "F"
+      ],
+      "reel": "tired-isnt-a-personality",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "E": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "th-2026-11-16": {
       "audio": {
         "ads_eligible": null,
