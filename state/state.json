@@ -1386,7 +1386,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd817c83f6c303f2552d34",
-        "posted": true
+        "posted": true,
+        "winner": "G"
       },
       "order": [
         "A",
@@ -1395,7 +1396,7 @@
         "G"
       ],
       "reel": "healthier-hair",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17898556830683021",
