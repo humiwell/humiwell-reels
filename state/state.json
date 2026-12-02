@@ -1609,6 +1609,33 @@
         }
       }
     },
+    "2026-12-02": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "A",
+        "B",
+        "F",
+        "G"
+      ],
+      "reel": "skip-collagen-gummies",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "G": {
+          "status": "pending"
+        }
+      }
+    },
     "th-2026-11-16": {
       "audio": {
         "ads_eligible": null,
