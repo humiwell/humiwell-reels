@@ -1566,7 +1566,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd8173891ee751bcdbf288",
-        "posted": true
+        "posted": true,
+        "winner": "F"
       },
       "order": [
         "E",
@@ -1575,7 +1576,7 @@
         "F"
       ],
       "reel": "tired-isnt-a-personality",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17898941259683021",
