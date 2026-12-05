@@ -1789,6 +1789,33 @@
         }
       }
     },
+    "2026-12-05": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "G",
+        "A",
+        "B",
+        "F"
+      ],
+      "reel": "menopause-industry",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "G": {
+          "status": "pending"
+        }
+      }
+    },
     "th-2026-11-16": {
       "audio": {
         "ads_eligible": null,
