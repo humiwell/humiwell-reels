@@ -1626,7 +1626,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd8170a51fc6ac38bfe21f",
-        "posted": true
+        "posted": true,
+        "winner": "F"
       },
       "order": [
         "A",
@@ -1635,7 +1636,7 @@
         "G"
       ],
       "reel": "skip-collagen-gummies",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899058304683021",
