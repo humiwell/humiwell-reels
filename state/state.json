@@ -1816,7 +1816,11 @@
       "variants": {
         "A": {
           "container_id": "17899436889683021",
-          "status": "container"
+          "media_id": "18114903062242677",
+          "permalink": "https://www.instagram.com/reel/DgkVTcriBYZ/",
+          "posted_at": "2026-12-05T12:57:57.339982+00:00",
+          "slot": 2,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
