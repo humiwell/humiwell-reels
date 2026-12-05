@@ -1815,7 +1815,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17899436889683021",
+          "status": "container"
         },
         "B": {
           "status": "pending"
