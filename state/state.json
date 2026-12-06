@@ -1686,7 +1686,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd81de9b73d1c37b3fccfa",
-        "posted": true
+        "posted": true,
+        "winner": "H"
       },
       "order": [
         "B",
@@ -1695,7 +1696,7 @@
         "A"
       ],
       "reel": "dont-need-to-maxx",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899241736683021",
