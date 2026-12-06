@@ -1873,7 +1873,11 @@
       "variants": {
         "A": {
           "container_id": "17899533990683021",
-          "status": "container"
+          "media_id": "18021246935745445",
+          "permalink": "https://www.instagram.com/reel/DgmZYdvmcZG/",
+          "posted_at": "2026-12-06T08:12:07.490440+00:00",
+          "slot": 1,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
