@@ -1884,7 +1884,11 @@
         },
         "B": {
           "container_id": "17899556346683021",
-          "status": "container"
+          "media_id": "18081015950755634",
+          "permalink": "https://www.instagram.com/reel/Dgm47C6DGm1/",
+          "posted_at": "2026-12-06T12:47:45.929546+00:00",
+          "slot": 2,
+          "status": "posted"
         },
         "C": {
           "status": "pending"
