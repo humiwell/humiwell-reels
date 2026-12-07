@@ -1746,7 +1746,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd81beb114d246d45e443f",
-        "posted": true
+        "posted": true,
+        "winner": "A"
       },
       "order": [
         "F",
@@ -1755,7 +1756,7 @@
         "B"
       ],
       "reel": "work-stress-evenings",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899339056683021",
