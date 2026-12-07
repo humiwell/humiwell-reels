@@ -1937,7 +1937,11 @@
       "variants": {
         "A": {
           "container_id": "17899721703683021",
-          "status": "container"
+          "media_id": "18654432550049830",
+          "permalink": "https://www.instagram.com/reel/DgqXySVlbO-/",
+          "posted_at": "2026-12-07T21:15:10.694656+00:00",
+          "slot": 4,
+          "status": "posted"
         },
         "B": {
           "container_id": "17899652553683021",
