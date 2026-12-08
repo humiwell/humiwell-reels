@@ -1970,7 +1970,16 @@
       }
     },
     "2026-12-08": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Giulio Cercato",
+        "duration_ms": 108840,
+        "id": "1418611098781784",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Too Cool",
+        "type": "music"
+      },
       "kind": "broll",
       "notion": {},
       "order": [
@@ -1992,7 +2001,8 @@
           "status": "pending"
         },
         "F": {
-          "status": "pending"
+          "container_id": "17899775754683021",
+          "status": "container"
         }
       }
     },
