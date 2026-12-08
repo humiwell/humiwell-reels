@@ -1806,7 +1806,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd81a9bdc9ea2c92c7d097",
-        "posted": true
+        "posted": true,
+        "winner": "B"
       },
       "order": [
         "G",
@@ -1815,7 +1816,7 @@
         "F"
       ],
       "reel": "menopause-industry",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899436889683021",
