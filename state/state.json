@@ -2001,7 +2001,8 @@
           "status": "pending"
         },
         "E": {
-          "status": "pending"
+          "container_id": "17899799931683021",
+          "status": "container"
         },
         "F": {
           "container_id": "17899775754683021",
