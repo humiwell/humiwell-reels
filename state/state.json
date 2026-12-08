@@ -1969,6 +1969,33 @@
         }
       }
     },
+    "2026-12-08": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "F",
+        "E",
+        "A",
+        "B"
+      ],
+      "reel": "fibre-swaps-not-protein",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "E": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "th-2026-11-16": {
       "audio": {
         "ads_eligible": null,
