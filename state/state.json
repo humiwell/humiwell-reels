@@ -1996,7 +1996,11 @@
       "variants": {
         "A": {
           "container_id": "17899826760683021",
-          "status": "container"
+          "media_id": "18205911865377329",
+          "permalink": "https://www.instagram.com/reel/Dgsj74kDIWl/",
+          "posted_at": "2026-12-08T17:39:48.927415+00:00",
+          "slot": 3,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
