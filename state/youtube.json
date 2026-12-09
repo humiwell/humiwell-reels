@@ -344,15 +344,35 @@
         "mode": "add",
         "track": "07-glass-chinchilla-the-mini-vandals.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "409f663523bd81ebb2bff9eb73d56b8c"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "Stop waking up looking tired. 7 night fixes",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:37:54.957890+00:00",
       "url": "https://youtube.com/shorts/PS47chQVjbo",
       "variant": "B",
       "video_id": "PS47chQVjbo"
+    },
+    "2026-11-28": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:38:26.148619+00:00",
+      "marker": "hw-2026-11-28-G",
+      "music": {
+        "mode": "add",
+        "track": "09-aomori-wings-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "A nutritionist's 7 habits for healthier hair",
+      "variant": "G"
     },
     "2026-12-01": {
       "attempts": 1,
