@@ -33,10 +33,25 @@
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "7 night mistakes that show up on a man's face",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-09T23:03:13.331795+00:00",
       "url": "https://youtube.com/shorts/hVsS8DamvjA",
       "variant": "B",
       "video_id": "hVsS8DamvjA"
+    },
+    "2026-11-14": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:03:44.888118+00:00",
+      "marker": "hw-2026-11-14-A",
+      "music": {
+        "mode": "add",
+        "track": "05-rain-over-kyoto-station-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "7 things I stopped doing that fixed my focus at work",
+      "variant": "A"
     },
     "2026-12-01": {
       "attempts": 1,
