@@ -398,10 +398,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "6 lazy habits for better sleep tonight",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:38:57.183164+00:00",
       "url": "https://youtube.com/shorts/ma-95--kp80",
       "variant": "F",
@@ -415,11 +416,16 @@
         "mode": "add",
         "track": "01-la-fille-aux-cheveux-de-lin-the-soundlings.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "421f663523bd81e29f00f8085fa61c76"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "Men over 40: 6 habits for a longer life",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-09T23:39:28.078061+00:00",
       "url": "https://youtube.com/shorts/goqADQxivAc",
       "variant": "D",
@@ -448,6 +454,20 @@
       "url": "https://youtube.com/shorts/xegNzTyIh0o",
       "variant": "F",
       "video_id": "xegNzTyIh0o"
+    },
+    "2026-12-02": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:39:57.784754+00:00",
+      "marker": "hw-2026-12-02-F",
+      "music": {
+        "mode": "add",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "5 lazy habits for better skin this winter",
+      "variant": "F"
     }
   },
   "channel": {
