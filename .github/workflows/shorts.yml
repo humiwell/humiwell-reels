@@ -12,10 +12,14 @@ on:
         type: boolean
         default: false
       step:
-        description: "run = normal robot run, token-check = sign in and show the channel, validate = check settings"
+        description: "run = normal robot run, token-check = sign in and show the channel, validate = check settings, test-upload = upload the batch below as PRIVATE"
         type: choice
-        options: [run, token-check, validate]
+        options: [run, token-check, validate, test-upload]
         default: run
+      batch:
+        description: "Only for test-upload: the batch folder name, e.g. 2026-12-01"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -53,7 +57,11 @@ jobs:
         if: env.CONNECTED == 'true'
         run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - name: Shorts robot
-        run: python -m shorts ${{ inputs.step || 'run' }}
+        env:
+          STEP: ${{ inputs.step || 'run' }}
+          BATCH: ${{ inputs.batch }}
+        run: |
+          if [ "$STEP" = "test-upload" ]; then python -m shorts test-upload "$BATCH"; else python -m shorts "$STEP"; fi
       - name: Save progress
         if: always()
         run: |

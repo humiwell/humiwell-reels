@@ -8,11 +8,12 @@
   titles              title and description for every batch (to read them over)
   token-check         sign in to YouTube, show the channel and the music tracks (read-only)
   auth <client.json>  one-time sign-in on the laptop; saves the 3 secrets to GitHub
+  test-upload <batch> upload that one batch now as PRIVATE (checking the set-up)
 """
 import os
 import sys
 
-from reels.common import load_manifests, load_state, local_tz, now_utc
+from reels.common import key_date, load_manifests, load_state, local_tz, now_utc
 
 from . import pick, settings, store, text
 from .youtube import YouTube, YouTubeError, credentials_from_env
@@ -154,6 +155,20 @@ def run(cfg, y, manifests, problems, log=print):
         media.cleanup()
 
 
+def test_upload(cfg, y, manifests, problems, key, log=print):
+    """One real upload of ONE batch, always private, through the normal robot path (music, marker,
+    never-twice, state). Ignores dry_run and start_date for that batch only. For checking the set-up."""
+    if key not in manifests:
+        log(f"PROBLEM: test-upload needs a batch folder name that exists, e.g. 2026-12-01 (got {key!r}).")
+        return 1
+    if store.load().get("batches", {}).get(key, {}).get("video_id"):
+        log(f"{key} is already on YouTube, so it is not uploaded again. Pick another batch.")
+        return 1
+    y = dict(y, dry_run=False, privacy="private", start_date=key_date(key), max_age_days=10_000)
+    log(f"TEST UPLOAD of {key} as PRIVATE (only this batch; dry_run and start_date ignored for it).")
+    return run(cfg, y, {key: manifests[key]}, problems, log=log)
+
+
 def main(argv):
     if len(argv) < 2 or argv[1] in ("-h", "--help", "help"):
         print(__doc__)
@@ -185,6 +200,8 @@ def main(argv):
         return 0
     if cmd == "token-check":
         return token_check(cfg, y)
+    if cmd == "test-upload":
+        return test_upload(cfg, y, manifests, problems, argv[2] if len(argv) > 2 else "")
     print(f"Unknown command {cmd!r}.\n{__doc__}")
     return 1
 
