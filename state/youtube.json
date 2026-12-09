@@ -368,11 +368,15 @@
         "mode": "add",
         "track": "09-aomori-wings-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "A nutritionist's 7 habits for healthier hair",
-      "variant": "G"
+      "uploaded_at": "2026-12-09T23:38:26.148619+00:00",
+      "url": "https://youtube.com/shorts/2n0N_0RQc8c",
+      "variant": "G",
+      "video_id": "2n0N_0RQc8c"
     },
     "2026-12-01": {
       "attempts": 1,
