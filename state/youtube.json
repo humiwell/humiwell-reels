@@ -8,11 +8,15 @@
         "mode": "add",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 morning habits that can change how a woman looks in 10 days",
-      "variant": "A"
+      "uploaded_at": "2026-12-09T23:02:41.288739+00:00",
+      "url": "https://youtube.com/shorts/KCWnfa8kRBo",
+      "variant": "A",
+      "video_id": "KCWnfa8kRBo"
     },
     "2026-12-01": {
       "attempts": 1,
