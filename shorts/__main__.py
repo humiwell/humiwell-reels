@@ -9,6 +9,7 @@
   token-check         sign in to YouTube, show the channel and the music tracks (read-only)
   auth <client.json>  one-time sign-in on the laptop; saves the 3 secrets to GitHub
   test-upload <batch> upload that one batch now as PRIVATE (checking the set-up)
+  backfill <from>..<to>  upload past B-roll batches in that span now (privacy from config.yml)
 """
 import os
 import sys
@@ -169,6 +170,42 @@ def test_upload(cfg, y, manifests, problems, key, log=print):
     return run(cfg, y, {key: manifests[key]}, problems, log=log)
 
 
+def backfill(cfg, y, manifests, problems, span, max_n=30, gap_s=20, log=print, sleep=None):
+    """Uploads past B-roll batches in a date span ("2026-11-12..2026-12-06") one after another, through the
+    normal robot path (winner pick, music, marker, never-twice). Privacy comes from config.yml.
+    Stops early when nothing is due any more or YouTube's daily limit is hit (run it again the next day)."""
+    import re
+    import time
+    sleep = sleep or time.sleep
+    mm = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})", (span or "").strip())
+    if not mm:
+        log(f"PROBLEM: backfill needs a span like 2026-11-12..2026-12-06 (got {span!r}).")
+        return 1
+    lo, hi = mm.groups()
+    keys = {k: m for k, m in manifests.items() if re.fullmatch(r"\d{4}-\d{2}-\d{2}", k) and lo <= k <= hi}
+    y = dict(y, dry_run=False, start_date=lo, max_age_days=10_000, max_uploads_per_day=10_000)
+    log(f"BACKFILL {lo} to {hi}: {len(keys)} B-roll batches, privacy={y.get('privacy')}, at most {max_n} uploads.")
+    done = 0
+    for i in range(max_n):
+        before = {k for k, r in store.load().get("batches", {}).items() if r.get("video_id")}
+        rc = run(cfg, y, keys, problems, log=log)
+        after_state = store.load()
+        after = {k for k, r in after_state.get("batches", {}).items() if r.get("video_id")}
+        new = after - before
+        if rc != 0 or not new:
+            if after_state.get("paused_until"):
+                log(f"YouTube's daily upload limit was reached. Run the backfill again after {after_state['paused_until']}.")
+            break
+        done += len(new)
+        left = [d for d in pick.plan(cfg, y, keys, load_state(), after_state, now_utc()) if d.status == "due"]
+        if not left:
+            break
+        sleep(gap_s)
+    left = [d.key for d in pick.plan(cfg, y, keys, load_state(), store.load(), now_utc()) if d.status == "due"]
+    log(f"BACKFILL finished: {done} uploaded this time. Still to do: {', '.join(left) or 'nothing'}.")
+    return 0
+
+
 def main(argv):
     if len(argv) < 2 or argv[1] in ("-h", "--help", "help"):
         print(__doc__)
@@ -200,6 +237,8 @@ def main(argv):
         return 0
     if cmd == "token-check":
         return token_check(cfg, y)
+    if cmd == "backfill":
+        return backfill(cfg, y, manifests, problems, argv[2] if len(argv) > 2 else "")
     if cmd == "test-upload":
         return test_upload(cfg, y, manifests, problems, argv[2] if len(argv) > 2 else "")
     print(f"Unknown command {cmd!r}.\n{__doc__}")

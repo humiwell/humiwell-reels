@@ -14,10 +14,10 @@ on:
       step:
         description: "run = normal robot run, token-check = sign in and show the channel, validate = check settings, test-upload = upload the batch below as PRIVATE"
         type: choice
-        options: [run, token-check, validate, test-upload]
+        options: [run, token-check, validate, test-upload, backfill]
         default: run
       batch:
-        description: "Only for test-upload: the batch folder name, e.g. 2026-12-01"
+        description: "test-upload: a batch folder name, e.g. 2026-12-01. backfill: a span, e.g. 2026-11-12..2026-12-06"
         type: string
         default: ""
 
@@ -61,7 +61,10 @@ jobs:
           STEP: ${{ inputs.step || 'run' }}
           BATCH: ${{ inputs.batch }}
         run: |
-          if [ "$STEP" = "test-upload" ]; then python -m shorts test-upload "$BATCH"; else python -m shorts "$STEP"; fi
+          case "$STEP" in
+            test-upload|backfill) python -m shorts "$STEP" "$BATCH" ;;
+            *) python -m shorts "$STEP" ;;
+          esac
       - name: Save progress
         if: always()
         run: |

@@ -31,3 +31,26 @@ def test_test_upload_refuses_unknown_or_already_uploaded(monkeypatch):
     assert M.test_upload({}, {}, man, [], "2026-12-01", log=lambda *a: None) == 1
     assert M.test_upload({}, {}, man, [], "nope", log=lambda *a: None) == 1
     assert calls == []
+
+
+def test_backfill_loops_until_nothing_new(monkeypatch):
+    import shorts.__main__ as M
+    state = {"batches": {}}
+    uploads = iter(["2026-11-12", "2026-11-13"])
+
+    def fake_run(cfg, y, manifests, problems, log=print):
+        assert set(manifests) == {"2026-11-12", "2026-11-13"}          # th-/song- and out-of-span batches left out
+        assert y["dry_run"] is False and y["start_date"] == "2026-11-12"
+        k = next(uploads, None)
+        if k:
+            state["batches"][k] = {"video_id": "v" + k}
+        return 0
+    monkeypatch.setattr(M, "run", fake_run)
+    monkeypatch.setattr(store, "load", lambda: state)
+    monkeypatch.setattr(M.pick, "plan", lambda *a, **k: [])
+    man = {"2026-11-12": {}, "2026-11-13": {}, "2026-12-20": {}, "th-2026-11-12": {}}
+    logs = []
+    assert M.backfill({}, {"privacy": "public"}, man, [], "2026-11-12..2026-12-06", log=logs.append,
+                      sleep=lambda s: None) == 0
+    assert "v2026-11-12" == state["batches"]["2026-11-12"]["video_id"]
+    assert M.backfill({}, {}, man, [], "bad", log=logs.append) == 1

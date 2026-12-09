@@ -359,10 +359,14 @@ def test_cli_run_without_secrets_is_a_clean_no_op(monkeypatch, capsys):
     assert before == after
 
 
-def test_config_ships_safe():
+def test_config_is_safe_to_run():
+    # Live since 9 Dec 2026 (Sajjad approved). Uploads must stay locked to the Humiwell channel,
+    # never ping subscribers, and never go back before the agreed start date.
     cfg, y = settings.load()
     raw = cfg["youtube"]
-    assert raw["dry_run"] is True and raw["privacy"] == "private"
+    assert raw["channel_id"] == "UC0BJ6F7lB4jQb0LPcGUCjyQ"
+    assert raw["notify_subscribers"] is False
+    assert raw["privacy"] in ("private", "unlisted", "public")
     assert settings.problems(y) == []
 
 
