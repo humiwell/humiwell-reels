@@ -248,15 +248,35 @@
         "mode": "add",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "409f663523bd81fcbe5bef5092ced702"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "7 lazy habits for couples to start tonight",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:35:51.392443+00:00",
       "url": "https://youtube.com/shorts/6KeXg4H-ALs",
       "variant": "F",
       "video_id": "6KeXg4H-ALs"
+    },
+    "2026-11-23": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:36:22.202345+00:00",
+      "marker": "hw-2026-11-23-G",
+      "music": {
+        "mode": "add",
+        "track": "04-fascination-gregory-allison.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "A nutritionist on 7 habits nan got right",
+      "variant": "G"
     },
     "2026-12-01": {
       "attempts": 1,
