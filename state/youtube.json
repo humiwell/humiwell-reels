@@ -392,11 +392,15 @@
         "mode": "add",
         "track": "10-sleep-music-no-1-chris-haugen.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "6 lazy habits for better sleep tonight",
-      "variant": "F"
+      "uploaded_at": "2026-12-09T23:38:57.183164+00:00",
+      "url": "https://youtube.com/shorts/ma-95--kp80",
+      "variant": "F",
+      "video_id": "ma-95--kp80"
     },
     "2026-12-01": {
       "attempts": 1,
