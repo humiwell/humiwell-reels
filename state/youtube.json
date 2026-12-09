@@ -344,11 +344,15 @@
         "mode": "add",
         "track": "07-glass-chinchilla-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Stop waking up looking tired. 7 night fixes",
-      "variant": "B"
+      "uploaded_at": "2026-12-09T23:37:54.957890+00:00",
+      "url": "https://youtube.com/shorts/PS47chQVjbo",
+      "variant": "B",
+      "video_id": "PS47chQVjbo"
     },
     "2026-12-01": {
       "attempts": 1,
