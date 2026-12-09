@@ -150,13 +150,29 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "Dark by 4pm and feeling flat? 7 things that help in a UK winter",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:06:14.892786+00:00",
       "url": "https://youtube.com/shorts/LbVolkN0COs",
       "variant": "A",
       "video_id": "LbVolkN0COs"
+    },
+    "2026-11-20": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:06:46.402009+00:00",
+      "marker": "hw-2026-11-20-E",
+      "music": {
+        "mode": "add",
+        "track": "01-la-fille-aux-cheveux-de-lin-the-soundlings.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "Skip the £2 energy drink. Eat this instead",
+      "variant": "E"
     },
     "2026-12-01": {
       "attempts": 1,
