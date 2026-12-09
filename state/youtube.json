@@ -10,13 +10,29 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "7 morning habits that can change how a woman looks in 10 days",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:02:41.288739+00:00",
       "url": "https://youtube.com/shorts/KCWnfa8kRBo",
       "variant": "A",
       "video_id": "KCWnfa8kRBo"
+    },
+    "2026-11-13": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:03:13.331795+00:00",
+      "marker": "hw-2026-11-13-B",
+      "music": {
+        "mode": "add",
+        "track": "04-fascination-gregory-allison.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "7 night mistakes that show up on a man's face",
+      "variant": "B"
     },
     "2026-12-01": {
       "attempts": 1,
