@@ -181,8 +181,9 @@
       "video_id": "k_ezaiNKTBE"
     },
     "2026-11-21": {
-      "attempts": 1,
+      "attempts": 0,
       "claimed_at": "2026-12-09T23:07:16.380269+00:00",
+      "error": "HTTP 400 uploadLimitExceeded: The user has exceeded the number of videos they may upload.",
       "marker": "hw-2026-11-21-C",
       "music": {
         "mode": "add",
@@ -190,7 +191,7 @@
       },
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "pending",
       "title": "Brain fog in your 30s isn't just age",
       "variant": "C"
     },
@@ -220,5 +221,5 @@
     "title": "Humiwell"
   },
   "issues": {},
-  "paused_until": null
+  "paused_until": "2026-12-10T08:00:00+00:00"
 }
