@@ -422,10 +422,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "Men over 40: 6 habits for a longer life",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:39:28.078061+00:00",
       "url": "https://youtube.com/shorts/goqADQxivAc",
       "variant": "D",
@@ -463,15 +464,34 @@
         "mode": "add",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "421f663523bd8170a51fc6ac38bfe21f"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "5 lazy habits for better skin this winter",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-09T23:39:57.784754+00:00",
       "url": "https://youtube.com/shorts/F54ltHp44QU",
       "variant": "F",
       "video_id": "F54ltHp44QU"
+    },
+    "2026-12-03": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:40:27.808755+00:00",
+      "marker": "hw-2026-12-03-H",
+      "music": {
+        "mode": "add",
+        "track": "04-fascination-gregory-allison.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "This December, skip the trends. 6 boring habits",
+      "variant": "H"
     }
   },
   "channel": {
