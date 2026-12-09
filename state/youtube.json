@@ -73,10 +73,25 @@
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "Half of Brits don't know this NHS winter advice",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-09T23:04:14.623466+00:00",
       "url": "https://youtube.com/shorts/p9wyXHoHAcM",
       "variant": "A",
       "video_id": "p9wyXHoHAcM"
+    },
+    "2026-11-16": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:04:45.002267+00:00",
+      "marker": "hw-2026-11-16-B",
+      "music": {
+        "mode": "add",
+        "track": "07-glass-chinchilla-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "Stop walking at one pace. Try this instead",
+      "variant": "B"
     },
     "2026-12-01": {
       "attempts": 1,
