@@ -248,11 +248,15 @@
         "mode": "add",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 lazy habits for couples to start tonight",
-      "variant": "F"
+      "uploaded_at": "2026-12-09T23:35:51.392443+00:00",
+      "url": "https://youtube.com/shorts/6KeXg4H-ALs",
+      "variant": "F",
+      "video_id": "6KeXg4H-ALs"
     },
     "2026-12-01": {
       "attempts": 1,
