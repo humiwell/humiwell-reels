@@ -368,15 +368,35 @@
         "mode": "add",
         "track": "09-aomori-wings-the-mini-vandals.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "421f663523bd817c83f6c303f2552d34"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "A nutritionist's 7 habits for healthier hair",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:38:26.148619+00:00",
       "url": "https://youtube.com/shorts/2n0N_0RQc8c",
       "variant": "G",
       "video_id": "2n0N_0RQc8c"
+    },
+    "2026-11-29": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:38:57.183164+00:00",
+      "marker": "hw-2026-11-29-F",
+      "music": {
+        "mode": "add",
+        "track": "10-sleep-music-no-1-chris-haugen.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "6 lazy habits for better sleep tonight",
+      "variant": "F"
     },
     "2026-12-01": {
       "attempts": 1,
