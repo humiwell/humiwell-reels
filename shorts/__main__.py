@@ -220,7 +220,13 @@ def main(argv):
     cfg, y = settings.load()
     manifests, problems = load_manifests()
     if cmd == "run":
-        return run(cfg, y, manifests, problems)
+        rc = run(cfg, y, manifests, problems)
+        span = str(y.get("backfill") or "").strip()
+        if rc == 0 and span and not y.get("dry_run") and credentials_from_env():
+            # Past batches still waiting (YouTube's daily limit stopped the first backfill). Normal Shorts
+            # went first above; this only uses what is left of today's limit.
+            backfill(cfg, y, manifests, problems, span, max_n=int(y.get("backfill_per_run", 12)))
+        return rc
     if cmd == "validate":
         return validate(cfg, y, manifests, problems)
     if cmd == "plan":
