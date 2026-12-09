@@ -147,3 +147,47 @@ hashtags:
   top_posts: 8
 
 graph_api_version: v27.0
+
+# YouTube Shorts robot (Actions tab, "Shorts robot"). It copies ONE version of each batch to YouTube Shorts,
+# and only a version Instagram really posted. Full guide: docs/YOUTUBE.md. It does nothing until the
+# YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN secrets are set (python -m shorts auth).
+youtube:
+  # false = the Shorts robot does nothing at all.
+  enabled: true
+  # true = practice mode: it shows what it WOULD upload, and uploads nothing.
+  dry_run: true
+  # private | unlisted | public. Start with private, check a few in YouTube Studio, then switch to public.
+  privacy: private
+  # Only batches with a trial date on or after this day go to YouTube.
+  start_date: "2026-12-12"
+  # The channel the robot may upload to (starts with UC). "python -m shorts auth" tells you what to put here.
+  channel_id: ""
+  # Never more than this many uploads in one UK day.
+  max_uploads_per_day: 4
+  # Batches older than this many days are left out.
+  max_age_days: 10
+  # No Instagram results by trial date + this many days: use the first version Instagram posted.
+  fallback_after_days: 5
+  # YouTube category. 26 = Howto & Style.
+  category_id: "26"
+  language: en-GB
+  # false = subscribers are not pinged for each Short.
+  notify_subscribers: false
+  # Save each Short's views, likes and comments this many days after upload (results/youtube/).
+  results_days_after: 2
+  # Added to every description as "Free tools and guides: <link>".
+  link: "https://humiwell.co.uk/tools/"
+  # Words that stay in capitals when an ALL CAPS hook becomes the title.
+  keep_caps: [UK, NHS, UCL, GP, B12, D3, IBS, HRT, ADHD, PCOS, IVF, SPF, BMJ, ONS, HSE, UKHSA]
+  # Extra names that keep a capital letter (Christmas, Monday, January, Britain and others already do).
+  proper_nouns: []
+  # Search tags added to every Short (the caption's hashtags are added too).
+  extra_tags: [Humiwell]
+  # Each lane: slot = UK upload time. pick = winner (from the Instagram results) or one version letter.
+  # music = add (music only, for silent B-roll) | bed (quiet music under the voice) | none (upload as it is).
+  broll:        {enabled: true, slot: "18:00", pick: winner, music: add}
+  talking_head: {enabled: true, slot: "12:30", pick: winner, music: bed, bed_volume: 0.10}
+  song:         {enabled: true, slot: "19:15", pick: A, music: none, synthetic: true}
+  # Music comes only from our own private repo of tracks (needs the YT_MUSIC_REPO_TOKEN secret),
+  # or from local_dir on a laptop for testing. Loudness target in LUFS, fades in seconds.
+  music: {repo: "humiwell/humiwell-music", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}

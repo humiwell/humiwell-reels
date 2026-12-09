@@ -135,6 +135,16 @@ is, and which other hashtags go with it. An issue links to the report. It only r
 - Posts come from every country (Instagram has no UK filter), so expect some German or US posts.
 - Run it any time from the Actions tab with *Run workflow*.
 
+## YouTube Shorts (second robot)
+
+A second robot (Actions tab, "Shorts robot") copies ONE version of each batch to the Humiwell YouTube channel
+as a Short: the Instagram winner for B-roll and talking head, version A for songs. It adds calm music from our own
+private music repo (B-roll is silent on Instagram), writes the title and description from the hook and caption,
+and never uploads the same batch twice. Settings are under `youtube:` in `config.yml`.
+
+It ships in practice mode (`dry_run: true`, `privacy: private`) and does nothing until the YouTube secrets are set.
+Setup steps, going live and stopping it: [docs/YOUTUBE.md](docs/YOUTUBE.md).
+
 ## Files
 
 | Path | What it is |
@@ -145,5 +155,6 @@ is, and which other hashtags go with it. An issue links to the report. It only r
 | `results/`, `results.csv` | Test results |
 | `research/hashtags/` | Weekly hashtag research reports |
 | `dashboard/` | Daily account numbers for the dashboard (read-only robot) |
-| `reels/` | The code |
+| `reels/` | The code (Instagram robot) |
+| `shorts/`, `state/youtube.json`, `results/youtube/` | The YouTube Shorts robot, its memory and its results |
 | `tests/` | Practice runs against a fake Instagram |

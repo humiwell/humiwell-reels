@@ -1,0 +1,69 @@
+# The Shorts robot. Every hour at :20 it copies at most ONE due reel to YouTube Shorts. See docs/YOUTUBE.md.
+# Until the YouTube secrets are set it only logs "YouTube not connected yet" and stops (green, no issues).
+name: Shorts robot
+
+on:
+  schedule:
+    - cron: "20 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Force practice mode for this run (uploads nothing)"
+        type: boolean
+        default: false
+      step:
+        description: "run = normal robot run, token-check = sign in and show the channel, validate = check settings"
+        type: choice
+        options: [run, token-check, validate]
+        default: run
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: shorts-robot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_MUSIC_REPO_TOKEN: ${{ secrets.YT_MUSIC_REPO_TOKEN }}
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FORCE_DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+      CONNECTED: ${{ secrets.YT_REFRESH_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Start from the latest files (state, results and batches change several times a day).
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Install ffmpeg (only when YouTube is connected)
+        if: env.CONNECTED == 'true'
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Shorts robot
+        run: python -m shorts ${{ inputs.step || 'run' }}
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "shorts-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Only the Shorts robot's own files, so it never clashes with the Instagram robot.
+          for p in state/youtube.json results/youtube results/youtube.csv; do if [ -e "$p" ]; then git add "$p"; fi; done
+          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
+          git commit -m "Shorts robot: update state"
+          for i in 1 2 3; do
+            git pull --rebase --autostash --quiet && git push --quiet && exit 0
+            sleep 10
+          done
+          exit 1

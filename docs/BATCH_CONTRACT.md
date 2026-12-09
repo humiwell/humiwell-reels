@@ -58,6 +58,7 @@ Field rules:
 | `audio_id` | **Optional.** Instagram track id as text of digits (in quotes). Used for all versions of the day. Leave it out to use the top trending track (B-roll: a track from `audio: approved_ids` instead). Get ids from `python -m reels audio-shortlist` |
 | `audio_title` | **Optional.** Track name, for people reading the issues and results. Only allowed together with `audio_id` |
 | `notion_page` | **Optional.** The Notion row's link or page id. Without it the robot finds the row by date (B-roll: Reels row dated trial date + 3; talking head and song: row dated the trial date). As soon as the first version is posted the row gets Status "Posted", and once the winner issue is written it gets Winner, Winner hook, Winner link and Winner note (B-roll and talking head) |
+| `youtube` | **Optional.** For the YouTube Shorts robot only: `{"title": "...", "description": "..."}` replaces the automatic title (from the hook) and description (from the caption); `{"skip": true}` keeps the batch off YouTube. Instagram ignores it. See docs/YOUTUBE.md |
 | `variants` | 1 to 8 entries, normally exactly 4 (A, B, F and the challenger) |
 | `id` | Unique letter per day |
 | `lever` | The psychology lever this hook uses (free text) |
@@ -140,6 +141,14 @@ To post a version straight away (a live test, or a day pushed late), add an entr
 - `batch`: the batch folder name (`2026-11-16` for B-roll, `th-2026-11-16` for talking head). It must be today's (or a still-queued) batch.
 - An awake robot run checks GitHub every `nap_minutes` (5), so it posts within about 5 minutes. If no run is awake, start one: `gh workflow run "Reels robot"`.
 - The post counts towards that day, so the remaining versions keep their usual slots and nothing is posted twice.
+
+## 2e. YouTube Shorts
+
+The Shorts robot (docs/YOUTUBE.md) reads the same manifests and needs nothing extra. It uploads ONE version per
+batch (the Instagram winner, or song version A) from the same GitHub Release. Captions should still read well
+without the Instagram-only lines: the robot removes "Comment WORD ...", "Save this ...", "send it to ...",
+"Tag them", "link in bio" and "DM me/us" sentences, so put real information in its own sentences.
+The optional `youtube` block (see the table above) sets the title or description by hand.
 
 ## 3. Timing
 

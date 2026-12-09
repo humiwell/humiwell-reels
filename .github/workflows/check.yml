@@ -20,3 +20,5 @@ jobs:
         run: python -m pytest -q
       - name: Batch files
         run: python -m reels validate
+      - name: YouTube settings
+        run: python -m shorts validate
