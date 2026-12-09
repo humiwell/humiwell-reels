@@ -415,11 +415,15 @@
         "mode": "add",
         "track": "01-la-fille-aux-cheveux-de-lin-the-soundlings.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Men over 40: 6 habits for a longer life",
-      "variant": "D"
+      "uploaded_at": "2026-12-09T23:39:28.078061+00:00",
+      "url": "https://youtube.com/shorts/goqADQxivAc",
+      "variant": "D",
+      "video_id": "goqADQxivAc"
     },
     "2026-12-01": {
       "attempts": 1,
