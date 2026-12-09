@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-08T08:08:11+00:00",
+  "generated_at": "2026-12-09T08:48:19+00:00",
   "profile": {
     "id": "17841480490600627",
     "followers_count": 812,
     "follows_count": 11,
-    "media_count": 148,
+    "media_count": 150,
     "username": "humiwell"
   },
   "account_day": {
-    "since": "2026-12-07T00:00:00+00:00",
-    "until": "2026-12-08T00:00:00+00:00",
-    "reach": 23953,
-    "views": 43911,
-    "profile_views": 29,
-    "accounts_engaged": 176,
-    "total_interactions": 215,
+    "since": "2026-12-08T00:00:00+00:00",
+    "until": "2026-12-09T00:00:00+00:00",
+    "reach": 8884,
+    "views": 15640,
+    "profile_views": 10,
+    "accounts_engaged": 81,
+    "total_interactions": 96,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -24,21 +24,136 @@
   },
   "follows_1d": null,
   "account_28d": {
-    "since": "2026-11-10T00:00:00+00:00",
-    "until": "2026-12-08T00:00:00+00:00",
-    "reach": 180181,
-    "views": 344949,
-    "profile_views": 607,
-    "accounts_engaged": 1628,
-    "total_interactions": 2999,
+    "since": "2026-11-11T00:00:00+00:00",
+    "until": "2026-12-09T00:00:00+00:00",
+    "reach": 183554,
+    "views": 354425,
+    "profile_views": 595,
+    "accounts_engaged": 1657,
+    "total_interactions": 3045,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 134,
+      "follows": 158,
       "unfollows": 28,
-      "net": 106
+      "net": 130
     }
   },
   "media": [
+    {
+      "id": "18121353140155429",
+      "caption": "Comment FIBRE for your free 30g fibre counter 🥣\n\nThe supermarket says we need protein in everything, from crisps to coffee. The UK data tell",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dgs5KlUikqu/",
+      "timestamp": "2026-12-08T20:45:54+0000",
+      "like_count": 8,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 2044,
+        "reach": 1143,
+        "saved": 1,
+        "shares": 2,
+        "likes": 8,
+        "comments": 0,
+        "total_interactions": 11,
+        "ig_reels_avg_watch_time": 13580,
+        "follows": null
+      },
+      "insights_at": "2026-12-09T08:48:19+00:00"
+    },
+    {
+      "id": "18205911865377329",
+      "caption": "Comment FIBRE for your free 30g fibre counter 🥣\n\nThe supermarket says we need protein in everything, from crisps to coffee. The UK data tell",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dgsj74kDIWl/",
+      "timestamp": "2026-12-08T17:40:26+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 581,
+        "reach": 368,
+        "saved": 2,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 10167,
+        "follows": null
+      },
+      "insights_at": "2026-12-09T08:48:19+00:00"
+    },
+    {
+      "id": "18398049502163317",
+      "caption": "Comment FIBRE for your free 30g fibre counter 🥣\n\nThe supermarket says we need protein in everything, from crisps to coffee. The UK data tell",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DgsFVyEiXBU/",
+      "timestamp": "2026-12-08T13:13:06+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 152,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6482,
+        "follows": null
+      },
+      "insights_at": "2026-12-09T08:48:19+00:00"
+    },
+    {
+      "id": "18171449470470053",
+      "caption": "You are literally made of stars. ✨\n\nWhen life becomes an endless cycle of work, bills and responsibilities, it’s easy to lose perspective an",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dgr60GkISSR/",
+      "timestamp": "2026-12-08T11:42:00+0000",
+      "like_count": 26,
+      "comments_count": 2,
+      "is_trial": false,
+      "insights": {
+        "views": 292,
+        "reach": 220,
+        "saved": 0,
+        "shares": 0,
+        "likes": 26,
+        "comments": 2,
+        "total_interactions": 29,
+        "ig_reels_avg_watch_time": 14373,
+        "follows": null
+      },
+      "insights_at": "2026-12-09T08:48:19+00:00"
+    },
+    {
+      "id": "17967438174227263",
+      "caption": "Comment FIBRE for your free 30g fibre counter 🥣\n\nThe supermarket says we need protein in everything, from crisps to coffee. The UK data tell",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dgrn-BpiuAx/",
+      "timestamp": "2026-12-08T08:56:34+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 148,
+        "reach": 113,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5716,
+        "follows": null
+      },
+      "insights_at": "2026-12-09T08:48:19+00:00"
+    },
     {
       "id": "18654432550049830",
       "caption": "Most winter deaths in the UK aren't from hypothermia. They're heart attacks and strokes.\n\nUKHSA says hypothermia directly causes about 50 de",
@@ -46,21 +161,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgqXySVlbO-/",
       "timestamp": "2026-12-07T21:15:47+0000",
-      "like_count": 9,
+      "like_count": 13,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 3399,
-        "reach": 1969,
+        "views": 3774,
+        "reach": 2115,
         "saved": 4,
         "shares": 0,
-        "likes": 9,
+        "likes": 13,
         "comments": 0,
-        "total_interactions": 13,
-        "ig_reels_avg_watch_time": 11607,
+        "total_interactions": 17,
+        "ig_reels_avg_watch_time": 12005,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17875645956633858",
@@ -73,17 +188,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2210,
-        "reach": 1247,
+        "views": 2378,
+        "reach": 1360,
         "saved": 1,
         "shares": 0,
         "likes": 4,
         "comments": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 11275,
+        "ig_reels_avg_watch_time": 11202,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17915784204311403",
@@ -92,21 +207,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dgpe_Pdmah6/",
       "timestamp": "2026-12-07T12:59:40+0000",
-      "like_count": 72,
+      "like_count": 96,
       "comments_count": 1,
       "is_trial": true,
       "insights": {
-        "views": 35190,
-        "reach": 16160,
-        "saved": 9,
-        "shares": 5,
-        "likes": 72,
+        "views": 49156,
+        "reach": 22874,
+        "saved": 15,
+        "shares": 6,
+        "likes": 96,
         "comments": 1,
-        "total_interactions": 91,
-        "ig_reels_avg_watch_time": 16026,
+        "total_interactions": 123,
+        "ig_reels_avg_watch_time": 15788,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18122096282009125",
@@ -119,17 +234,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 7746,
-        "reach": 3515,
+        "views": 7880,
+        "reach": 3543,
         "saved": 7,
         "shares": 7,
         "likes": 21,
         "comments": 0,
         "total_interactions": 35,
-        "ig_reels_avg_watch_time": 17639,
+        "ig_reels_avg_watch_time": 17722,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17961953055334696",
@@ -152,7 +267,7 @@
         "ig_reels_avg_watch_time": 7031,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18442815292181505",
@@ -161,21 +276,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgnjUbvMlFn/",
       "timestamp": "2026-12-06T18:59:16+0000",
-      "like_count": 21,
+      "like_count": 25,
       "comments_count": 4,
       "is_trial": false,
       "insights": {
-        "views": 395,
-        "reach": 260,
+        "views": 427,
+        "reach": 283,
         "saved": 2,
         "shares": 0,
-        "likes": 21,
+        "likes": 25,
         "comments": 4,
-        "total_interactions": 27,
-        "ig_reels_avg_watch_time": 7997,
+        "total_interactions": 31,
+        "ig_reels_avg_watch_time": 7978,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17920536354531307",
@@ -184,21 +299,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgnXo-akvYH/",
       "timestamp": "2026-12-06T17:16:48+0000",
-      "like_count": 4,
+      "like_count": 12,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1783,
-        "reach": 1123,
+        "views": 1907,
+        "reach": 1202,
         "saved": 4,
         "shares": 0,
-        "likes": 4,
+        "likes": 12,
         "comments": 0,
-        "total_interactions": 8,
-        "ig_reels_avg_watch_time": 9396,
+        "total_interactions": 16,
+        "ig_reels_avg_watch_time": 9053,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18081015950755634",
@@ -221,7 +336,7 @@
         "ig_reels_avg_watch_time": 9433,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18021246935745445",
@@ -244,7 +359,7 @@
         "ig_reels_avg_watch_time": 6697,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18063288299558459",
@@ -267,7 +382,7 @@
         "ig_reels_avg_watch_time": 5509,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18046836170637170",
@@ -290,7 +405,7 @@
         "ig_reels_avg_watch_time": 10441,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18080531303733288",
@@ -299,21 +414,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgkwuEcA9c2/",
       "timestamp": "2026-12-05T16:58:40+0000",
-      "like_count": 19,
+      "like_count": 20,
       "comments_count": 6,
       "is_trial": false,
       "insights": {
-        "views": 317,
-        "reach": 190,
+        "views": 326,
+        "reach": 194,
         "saved": 0,
         "shares": 0,
-        "likes": 19,
+        "likes": 20,
         "comments": 6,
-        "total_interactions": 25,
-        "ig_reels_avg_watch_time": 7497,
+        "total_interactions": 26,
+        "ig_reels_avg_watch_time": 7435,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18114903062242677",
@@ -336,7 +451,7 @@
         "ig_reels_avg_watch_time": 6298,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18113212145255914",
@@ -359,7 +474,7 @@
         "ig_reels_avg_watch_time": 4729,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17927077677451705",
@@ -382,7 +497,7 @@
         "ig_reels_avg_watch_time": 6004,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18136557262805361",
@@ -391,21 +506,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgiPfA3iX_R/",
       "timestamp": "2026-12-04T17:29:18+0000",
-      "like_count": 13,
+      "like_count": 14,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1751,
-        "reach": 1105,
+        "views": 1780,
+        "reach": 1126,
         "saved": 9,
         "shares": 3,
-        "likes": 13,
+        "likes": 14,
         "comments": 0,
-        "total_interactions": 25,
-        "ig_reels_avg_watch_time": 10911,
+        "total_interactions": 26,
+        "ig_reels_avg_watch_time": 10723,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18141860212632193",
@@ -418,17 +533,17 @@
       "comments_count": 0,
       "is_trial": false,
       "insights": {
-        "views": 486,
-        "reach": 335,
+        "views": 494,
+        "reach": 341,
         "saved": 0,
         "shares": 1,
         "likes": 24,
         "comments": 0,
         "total_interactions": 25,
-        "ig_reels_avg_watch_time": 5100,
+        "ig_reels_avg_watch_time": 5070,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18173943538462121",
@@ -451,7 +566,7 @@
         "ig_reels_avg_watch_time": 6200,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18469923262143709",
@@ -474,7 +589,7 @@
         "ig_reels_avg_watch_time": 6027,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18023600795953003",
@@ -497,7 +612,7 @@
         "ig_reels_avg_watch_time": 12074,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18112221845627941",
@@ -520,7 +635,7 @@
         "ig_reels_avg_watch_time": 11639,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18123360233063190",
@@ -533,17 +648,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2187,
-        "reach": 1277,
+        "views": 2197,
+        "reach": 1279,
         "saved": 6,
         "shares": 7,
         "likes": 24,
         "comments": 0,
         "total_interactions": 37,
-        "ig_reels_avg_watch_time": 10274,
+        "ig_reels_avg_watch_time": 10306,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18109750421353782",
@@ -556,17 +671,17 @@
       "comments_count": 0,
       "is_trial": false,
       "insights": {
-        "views": 315,
+        "views": 316,
         "reach": 249,
         "saved": 0,
         "shares": 0,
         "likes": 18,
         "comments": 0,
         "total_interactions": 18,
-        "ig_reels_avg_watch_time": 5661,
+        "ig_reels_avg_watch_time": 5805,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18016593363002691",
@@ -575,21 +690,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgfIIPJMi1r/",
       "timestamp": "2026-12-03T12:27:23+0000",
-      "like_count": 31,
+      "like_count": 32,
       "comments_count": 0,
       "is_trial": false,
       "insights": {
-        "views": 1763,
-        "reach": 1193,
+        "views": 1777,
+        "reach": 1198,
         "saved": 0,
         "shares": 1,
-        "likes": 31,
+        "likes": 32,
         "comments": 0,
-        "total_interactions": 32,
-        "ig_reels_avg_watch_time": 5847,
+        "total_interactions": 33,
+        "ig_reels_avg_watch_time": 5857,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17953202379343481",
@@ -612,7 +727,7 @@
         "ig_reels_avg_watch_time": 9623,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18140970082718638",
@@ -635,7 +750,7 @@
         "ig_reels_avg_watch_time": 4881,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17917327182477600",
@@ -648,17 +763,17 @@
       "comments_count": 1,
       "is_trial": true,
       "insights": {
-        "views": 2139,
-        "reach": 1305,
+        "views": 2146,
+        "reach": 1309,
         "saved": 3,
         "shares": 1,
         "likes": 14,
         "comments": 1,
         "total_interactions": 20,
-        "ig_reels_avg_watch_time": 8272,
+        "ig_reels_avg_watch_time": 8261,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18321771724304330",
@@ -681,7 +796,7 @@
         "ig_reels_avg_watch_time": 5678,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17941959828122486",
@@ -704,7 +819,7 @@
         "ig_reels_avg_watch_time": 4808,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18354586501271427",
@@ -717,17 +832,17 @@
       "comments_count": 0,
       "is_trial": false,
       "insights": {
-        "views": 285,
-        "reach": 211,
+        "views": 288,
+        "reach": 213,
         "saved": 0,
         "shares": 1,
         "likes": 17,
         "comments": 0,
         "total_interactions": 18,
-        "ig_reels_avg_watch_time": 6558,
+        "ig_reels_avg_watch_time": 6542,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18646845556053808",
@@ -750,7 +865,7 @@
         "ig_reels_avg_watch_time": 7452,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18214180618369669",
@@ -763,17 +878,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 366,
-        "reach": 226,
+        "views": 369,
+        "reach": 228,
         "saved": 1,
         "shares": 0,
         "likes": 10,
         "comments": 0,
         "total_interactions": 11,
-        "ig_reels_avg_watch_time": 7005,
+        "ig_reels_avg_watch_time": 6964,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18104882171437859",
@@ -796,7 +911,7 @@
         "ig_reels_avg_watch_time": 7271,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "18104831264385749",
@@ -805,21 +920,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgZ6pb8MEUY/",
       "timestamp": "2026-12-01T11:54:00+0000",
-      "like_count": 42,
+      "like_count": 43,
       "comments_count": 10,
       "is_trial": false,
       "insights": {
-        "views": 758,
-        "reach": 475,
+        "views": 765,
+        "reach": 479,
         "saved": 3,
         "shares": 1,
-        "likes": 42,
+        "likes": 43,
         "comments": 10,
-        "total_interactions": 56,
-        "ig_reels_avg_watch_time": 14157,
+        "total_interactions": 57,
+        "ig_reels_avg_watch_time": 14201,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     },
     {
       "id": "17906590521674842",
@@ -842,122 +957,7 @@
         "ig_reels_avg_watch_time": 7491,
         "follows": null
       },
-      "insights_at": "2026-12-08T08:08:11+00:00"
-    },
-    {
-      "id": "18138517609739849",
-      "caption": "Comment MOT for your free men's health MOT 🩺\n\nMen rarely die young because of one big thing. Usually it's the appointment they kept putting ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgYSH9jFafA/",
-      "timestamp": "2026-11-30T20:40:06+0000",
-      "like_count": 4,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2238,
-        "reach": 1314,
-        "saved": 0,
-        "shares": 0,
-        "likes": 4,
-        "comments": 0,
-        "total_interactions": 4,
-        "ig_reels_avg_watch_time": 11843,
-        "follows": null
-      },
-      "insights_at": "2026-12-08T08:08:11+00:00"
-    },
-    {
-      "id": "18175520212499203",
-      "caption": "Comment MOT for your free men's health MOT 🩺\n\nMen rarely die young because of one big thing. Usually it's the appointment they kept putting ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgX93ZBj-Q8/",
-      "timestamp": "2026-11-30T17:43:00+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 287,
-        "reach": 214,
-        "saved": 1,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6912,
-        "follows": null
-      },
-      "insights_at": "2026-12-08T08:08:11+00:00"
-    },
-    {
-      "id": "18361518199220191",
-      "caption": "Comment MOT for your free men's health MOT 🩺\n\nMen rarely die young because of one big thing. Usually it's the appointment they kept putting ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgXdXWdmTsF/",
-      "timestamp": "2026-11-30T12:59:01+0000",
-      "like_count": 22,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 5591,
-        "reach": 3039,
-        "saved": 7,
-        "shares": 0,
-        "likes": 22,
-        "comments": 0,
-        "total_interactions": 30,
-        "ig_reels_avg_watch_time": 12813,
-        "follows": null
-      },
-      "insights_at": "2026-12-08T08:08:11+00:00"
-    },
-    {
-      "id": "18437135101145753",
-      "caption": "Comment MOT for your free men's health MOT 🩺\n\nMen rarely die young because of one big thing. Usually it's the appointment they kept putting ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgXEnaOiqHz/",
-      "timestamp": "2026-11-30T09:22:40+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 333,
-        "reach": 257,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 7362,
-        "follows": null
-      },
-      "insights_at": "2026-12-08T08:08:11+00:00"
-    },
-    {
-      "id": "18107982287645562",
-      "caption": "Half of TikTok is taping their mouths shut at night. The research hasn't caught up with the hype.\n\nA 2025 review in PLOS One looked at 10 st",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgVtto_ErX-/",
-      "timestamp": "2026-11-29T20:43:20+0000",
-      "like_count": 6,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 1591,
-        "reach": 1076,
-        "saved": 3,
-        "shares": 0,
-        "likes": 6,
-        "comments": 0,
-        "total_interactions": 9,
-        "ig_reels_avg_watch_time": 8932,
-        "follows": null
-      },
-      "insights_at": "2026-12-08T08:08:11+00:00"
+      "insights_at": "2026-12-09T08:48:19+00:00"
     }
   ],
   "trending_audio": [
@@ -970,19 +970,11 @@
       "ads_eligible": false
     },
     {
-      "id": "2370628820359785",
-      "title": "Love is Blind (Feat. Jung Kook of BTS)",
-      "artist": "CODE KUNST, Jung Kook",
-      "type": "music",
-      "duration_ms": 198000,
-      "ads_eligible": false
-    },
-    {
-      "id": "1047925694989476",
+      "id": "1504185981592554",
       "title": "The End Of The World (From “Avengers: Doomsday”)",
       "artist": "SIENNA SPIRO",
       "type": "music",
-      "duration_ms": 170718,
+      "duration_ms": 171493,
       "ads_eligible": false
     },
     {
@@ -994,11 +986,11 @@
       "ads_eligible": false
     },
     {
-      "id": "621082778581446",
-      "title": "Elf Interlude",
-      "artist": "Tori Kelly",
+      "id": "2297690564428211",
+      "title": "Little December Things",
+      "artist": "Peaceful Reveries",
       "type": "music",
-      "duration_ms": 49439,
+      "duration_ms": 166660,
       "ads_eligible": false
     },
     {
@@ -1010,83 +1002,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1618918741496483",
-      "title": "Boom Clap",
-      "artist": "Charli xcx",
-      "type": "music",
-      "duration_ms": 169866,
-      "ads_eligible": false
-    },
-    {
       "id": "2222441851666508",
       "title": "Broken Hearts (feat. Central Cee, Jorja Smith)",
       "artist": "Skepta",
       "type": "music",
       "duration_ms": 260134,
-      "ads_eligible": false
-    },
-    {
-      "id": "1389451615675043",
-      "title": "Heather",
-      "artist": "Conan Gray",
-      "type": "music",
-      "duration_ms": 198042,
-      "ads_eligible": false
-    },
-    {
-      "id": "2297690564428211",
-      "title": "Little December Things",
-      "artist": "Peaceful Reveries",
-      "type": "music",
-      "duration_ms": 166660,
-      "ads_eligible": false
-    },
-    {
-      "id": "211597126285821",
-      "title": "Pennies From Heaven (Remastered 1999) (feat. Sam Butera And The Witnesses)",
-      "artist": "Louis Prima & Keely Smith",
-      "type": "music",
-      "duration_ms": 140933,
-      "ads_eligible": false
-    },
-    {
-      "id": "528931597960577",
-      "title": "Run Rudolph Run",
-      "artist": "Chuck Berry",
-      "type": "music",
-      "duration_ms": 164000,
-      "ads_eligible": false
-    },
-    {
-      "id": "297258292277368",
-      "title": "Merry Christmas",
-      "artist": "Ed Sheeran, Elton John",
-      "type": "music",
-      "duration_ms": 208546,
-      "ads_eligible": false
-    },
-    {
-      "id": "872134142019221",
-      "title": "Christmas Joy",
-      "artist": "Vladimir Takinov",
-      "type": "music",
-      "duration_ms": 96668,
-      "ads_eligible": false
-    },
-    {
-      "id": "1520664276584158",
-      "title": "Snowflakes",
-      "artist": "Winterbell",
-      "type": "music",
-      "duration_ms": 99669,
-      "ads_eligible": false
-    },
-    {
-      "id": "774126508789756",
-      "title": "So Fresh, So Clean",
-      "artist": "Outkast",
-      "type": "music",
-      "duration_ms": 240026,
       "ads_eligible": false
     },
     {
@@ -1098,27 +1018,19 @@
       "ads_eligible": false
     },
     {
-      "id": "2716172835452077",
-      "title": "Christmas Vibes",
-      "artist": "AndrisMusic",
+      "id": "297258292277368",
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran, Elton John",
       "type": "music",
-      "duration_ms": 109000,
+      "duration_ms": 208546,
       "ads_eligible": false
     },
     {
-      "id": "32596939906616843",
-      "title": "SHINE YOUR LIGHT",
-      "artist": "JVKE, Forrest Frank",
+      "id": "528931597960577",
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
       "type": "music",
-      "duration_ms": 140259,
-      "ads_eligible": false
-    },
-    {
-      "id": "965449143638816",
-      "title": "Christmas Wrapping (Single Edit) (Remastered)",
-      "artist": "The Waitresses",
-      "type": "music",
-      "duration_ms": 273186,
+      "duration_ms": 164000,
       "ads_eligible": false
     },
     {
@@ -1130,41 +1042,129 @@
       "ads_eligible": false
     },
     {
-      "id": "193842924859531",
-      "title": "Holiday Bells",
-      "artist": "Scott Dugdale",
+      "id": "1520664276584158",
+      "title": "Snowflakes",
+      "artist": "Winterbell",
       "type": "music",
-      "duration_ms": 108959,
-      "ads_eligible": null
-    },
-    {
-      "id": "654235102189426",
-      "title": "Santa Tell Me",
-      "artist": "Ariana Grande",
-      "type": "music",
-      "duration_ms": 203933,
+      "duration_ms": 99669,
       "ads_eligible": false
     },
     {
-      "id": "189703548980823",
-      "title": "Friday I'm In Love",
-      "artist": "The Cure",
+      "id": "2370628820359785",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artist": "CODE KUNST, Jung Kook",
       "type": "music",
-      "duration_ms": 213093,
+      "duration_ms": 198000,
       "ads_eligible": false
     },
     {
-      "id": "1872656819429080",
-      "title": "Jingle Bells",
-      "artist": "Brent Bourgeois",
+      "id": "2134199177972212",
+      "title": "It’s the Most Wonderful Time of the Year",
+      "artist": "Coco Jones",
       "type": "music",
-      "duration_ms": 62000,
-      "ads_eligible": null
+      "duration_ms": 160410,
+      "ads_eligible": false
+    },
+    {
+      "id": "211597126285821",
+      "title": "Pennies From Heaven (Remastered 1999) (feat. Sam Butera And The Witnesses)",
+      "artist": "Louis Prima & Keely Smith",
+      "type": "music",
+      "duration_ms": 140933,
+      "ads_eligible": false
+    },
+    {
+      "id": "621082778581446",
+      "title": "Elf Interlude",
+      "artist": "Tori Kelly",
+      "type": "music",
+      "duration_ms": 49439,
+      "ads_eligible": false
+    },
+    {
+      "id": "872134142019221",
+      "title": "Christmas Joy",
+      "artist": "Vladimir Takinov",
+      "type": "music",
+      "duration_ms": 96668,
+      "ads_eligible": false
+    },
+    {
+      "id": "32596939906616843",
+      "title": "SHINE YOUR LIGHT",
+      "artist": "JVKE, Forrest Frank",
+      "type": "music",
+      "duration_ms": 140259,
+      "ads_eligible": false
+    },
+    {
+      "id": "1618918741496483",
+      "title": "Boom Clap",
+      "artist": "Charli xcx",
+      "type": "music",
+      "duration_ms": 169866,
+      "ads_eligible": false
+    },
+    {
+      "id": "2387834618643651",
+      "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artist": "Don Toliver",
+      "type": "music",
+      "duration_ms": 187906,
+      "ads_eligible": false
+    },
+    {
+      "id": "387447705133525",
+      "title": "Step Into Christmas (Remastered 2017)",
+      "artist": "Elton John",
+      "type": "music",
+      "duration_ms": 269758,
+      "ads_eligible": false
+    },
+    {
+      "id": "2163179481237121",
+      "title": "Santa Baby",
+      "artist": "Eartha Kitt",
+      "type": "music",
+      "duration_ms": 170840,
+      "ads_eligible": false
+    },
+    {
+      "id": "289316868425025",
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
+      "type": "music",
+      "duration_ms": 272626,
+      "ads_eligible": false
+    },
+    {
+      "id": "965449143638816",
+      "title": "Christmas Wrapping (Single Edit) (Remastered)",
+      "artist": "The Waitresses",
+      "type": "music",
+      "duration_ms": 273186,
+      "ads_eligible": false
+    },
+    {
+      "id": "411529579281920",
+      "title": "Have Yourself A Merry Little Christmas",
+      "artist": "Frank Sinatra",
+      "type": "music",
+      "duration_ms": 236733,
+      "ads_eligible": false
+    },
+    {
+      "id": "496286436478789",
+      "title": "Somewhere in My Memory from Home Alone Christmas Movie (Chorus & Orchestra Version)",
+      "artist": "John Williams",
+      "type": "music",
+      "duration_ms": 63973,
+      "ads_eligible": false
     }
   ],
   "errors": [
     "media (reel) metrics refused: follows"
   ],
-  "daily_days": 106,
+  "daily_days": 107,
   "media_cached": 300
 }
