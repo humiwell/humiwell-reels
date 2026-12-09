@@ -392,15 +392,34 @@
         "mode": "add",
         "track": "10-sleep-music-no-1-chris-haugen.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "421f663523bd810e9d9dcb54b4cad283"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "6 lazy habits for better sleep tonight",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-09T23:38:57.183164+00:00",
       "url": "https://youtube.com/shorts/ma-95--kp80",
       "variant": "F",
       "video_id": "ma-95--kp80"
+    },
+    "2026-11-30": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:39:28.078061+00:00",
+      "marker": "hw-2026-11-30-D",
+      "music": {
+        "mode": "add",
+        "track": "01-la-fille-aux-cheveux-de-lin-the-soundlings.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "Men over 40: 6 habits for a longer life",
+      "variant": "D"
     },
     "2026-12-01": {
       "attempts": 1,
