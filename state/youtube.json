@@ -463,11 +463,15 @@
         "mode": "add",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "5 lazy habits for better skin this winter",
-      "variant": "F"
+      "uploaded_at": "2026-12-09T23:39:57.784754+00:00",
+      "url": "https://youtube.com/shorts/F54ltHp44QU",
+      "variant": "F",
+      "video_id": "F54ltHp44QU"
     }
   },
   "channel": {
