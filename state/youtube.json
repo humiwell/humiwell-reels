@@ -1,0 +1,24 @@
+{
+  "batches": {
+    "2026-12-01": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T22:55:41.128273+00:00",
+      "marker": "hw-2026-12-01-F",
+      "music": {
+        "mode": "add",
+        "track": "02-the-swan-the-soundlings.mp3"
+      },
+      "privacy_requested": "private",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "7 lazy fixes for feeling less tired",
+      "variant": "F"
+    }
+  },
+  "channel": {
+    "id": "UC0BJ6F7lB4jQb0LPcGUCjyQ",
+    "title": "Humiwell"
+  },
+  "issues": {},
+  "paused_until": null
+}
