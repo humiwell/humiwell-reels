@@ -320,15 +320,35 @@
         "mode": "add",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "409f663523bd81bdb918c1c3b7d791ab"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "Christmas party season starts now. 7 habits so you don't feel wrecked by December",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:37:24.681111+00:00",
       "url": "https://youtube.com/shorts/RL9EUQBvkG0",
       "variant": "A",
       "video_id": "RL9EUQBvkG0"
+    },
+    "2026-11-26": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:37:54.957890+00:00",
+      "marker": "hw-2026-11-26-B",
+      "music": {
+        "mode": "add",
+        "track": "07-glass-chinchilla-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "Stop waking up looking tired. 7 night fixes",
+      "variant": "B"
     },
     "2026-12-01": {
       "attempts": 1,
