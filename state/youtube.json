@@ -8,11 +8,15 @@
         "mode": "add",
         "track": "02-the-swan-the-soundlings.mp3"
       },
+      "privacy": "private",
       "privacy_requested": "private",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 lazy fixes for feeling less tired",
-      "variant": "F"
+      "uploaded_at": "2026-12-09T22:55:41.128273+00:00",
+      "url": "https://youtube.com/shorts/xegNzTyIh0o",
+      "variant": "F",
+      "video_id": "xegNzTyIh0o"
     }
   },
   "channel": {
