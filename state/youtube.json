@@ -219,17 +219,20 @@
     "2026-11-21": {
       "attempts": 1,
       "claimed_at": "2026-12-09T23:35:21.941889+00:00",
-      "error": "HTTP 400 uploadLimitExceeded: The user has exceeded the number of videos they may upload.",
       "marker": "hw-2026-11-21-C",
       "music": {
         "mode": "add",
         "track": "02-the-swan-the-soundlings.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Brain fog in your 30s isn't just age",
-      "variant": "C"
+      "uploaded_at": "2026-12-09T23:35:21.941889+00:00",
+      "url": "https://youtube.com/shorts/Piv9rH12XNA",
+      "variant": "C",
+      "video_id": "Piv9rH12XNA"
     },
     "2026-12-01": {
       "attempts": 1,
