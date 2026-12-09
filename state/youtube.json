@@ -494,10 +494,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "This December, skip the trends. 6 boring habits",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:40:27.808755+00:00",
       "url": "https://youtube.com/shorts/c6lUiWae_yY",
       "variant": "H",
@@ -511,15 +512,35 @@
         "mode": "add",
         "track": "05-rain-over-kyoto-station-the-mini-vandals.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "421f663523bd81beb114d246d45e443f"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "Half of work illness is stress or anxiety",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:40:58.369592+00:00",
       "url": "https://youtube.com/shorts/p87JGSLWgFQ",
       "variant": "A",
       "video_id": "p87JGSLWgFQ"
+    },
+    "2026-12-05": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:41:28.401454+00:00",
+      "marker": "hw-2026-12-05-B",
+      "music": {
+        "mode": "add",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "6 menopause mistakes that cost you money",
+      "variant": "B"
     }
   },
   "channel": {
