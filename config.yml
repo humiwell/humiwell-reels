@@ -161,8 +161,8 @@ youtube:
   # Only batches with a trial date on or after this day go to YouTube.
   start_date: "2026-12-08"
   # Past B-roll batches to catch up on (asked for on 9 Dec 2026). Each hourly run uploads whatever of these is
-  # still missing, after the normal Shorts, until YouTube's daily limit stops it. Set to "" when all are up.
-  backfill: "2026-11-12..2026-12-06"
+  # still missing, after the normal Shorts. All 24 were up by 9 Dec 2026 (after ID verification), so it is off.
+  backfill: ""
   # The channel the robot may upload to (starts with UC). "python -m shorts auth" tells you what to put here.
   channel_id: "UC0BJ6F7lB4jQb0LPcGUCjyQ"
   # Never more than this many uploads in one UK day.
