@@ -168,11 +168,15 @@
         "mode": "add",
         "track": "01-la-fille-aux-cheveux-de-lin-the-soundlings.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Skip the £2 energy drink. Eat this instead",
-      "variant": "E"
+      "uploaded_at": "2026-12-09T23:06:46.402009+00:00",
+      "url": "https://youtube.com/shorts/k_ezaiNKTBE",
+      "variant": "E",
+      "video_id": "k_ezaiNKTBE"
     },
     "2026-12-01": {
       "attempts": 1,
