@@ -296,15 +296,35 @@
         "mode": "add",
         "track": "05-rain-over-kyoto-station-the-mini-vandals.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "409f663523bd816fbfbed20a36356dd0"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "7 lazy wellness buys under £10 for winter",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:36:53.304092+00:00",
       "url": "https://youtube.com/shorts/-yoPYZvmR3I",
       "variant": "F",
       "video_id": "-yoPYZvmR3I"
+    },
+    "2026-11-25": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:37:24.681111+00:00",
+      "marker": "hw-2026-11-25-A",
+      "music": {
+        "mode": "add",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "Christmas party season starts now. 7 habits so you don't feel wrecked by December",
+      "variant": "A"
     },
     "2026-12-01": {
       "attempts": 1,
