@@ -560,11 +560,15 @@
         "mode": "add",
         "track": "07-glass-chinchilla-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "6 lazy ways to hit 7,000 steps a day",
-      "variant": "F"
+      "uploaded_at": "2026-12-09T23:41:58.089039+00:00",
+      "url": "https://youtube.com/shorts/67e1r58pu-g",
+      "variant": "F",
+      "video_id": "67e1r58pu-g"
     }
   },
   "channel": {
