@@ -2029,6 +2029,33 @@
         }
       }
     },
+    "2026-12-09": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "D",
+        "A",
+        "B",
+        "F"
+      ],
+      "reel": "partner-habits",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "D": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "th-2026-11-16": {
       "audio": {
         "ads_eligible": null,
