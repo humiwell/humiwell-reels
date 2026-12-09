@@ -68,11 +68,15 @@
         "mode": "add",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Half of Brits don't know this NHS winter advice",
-      "variant": "A"
+      "uploaded_at": "2026-12-09T23:04:14.623466+00:00",
+      "url": "https://youtube.com/shorts/p9wyXHoHAcM",
+      "variant": "A",
+      "video_id": "p9wyXHoHAcM"
     },
     "2026-12-01": {
       "attempts": 1,
