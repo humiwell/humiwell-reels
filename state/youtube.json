@@ -30,10 +30,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "winner from Instagram results",
       "status": "uploaded",
       "title": "7 night mistakes that show up on a man's face",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:03:13.331795+00:00",
       "url": "https://youtube.com/shorts/hVsS8DamvjA",
       "variant": "B",
@@ -49,13 +50,29 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "7 things I stopped doing that fixed my focus at work",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:03:44.888118+00:00",
       "url": "https://youtube.com/shorts/n8WTIi5JwI4",
       "variant": "A",
       "video_id": "n8WTIi5JwI4"
+    },
+    "2026-11-15": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:04:14.623466+00:00",
+      "marker": "hw-2026-11-15-A",
+      "music": {
+        "mode": "add",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "Half of Brits don't know this NHS winter advice",
+      "variant": "A"
     },
     "2026-12-01": {
       "attempts": 1,
