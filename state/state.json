@@ -1866,7 +1866,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd81dc857cf8d792493d02",
-        "posted": true
+        "posted": true,
+        "winner": "F"
       },
       "order": [
         "A",
@@ -1875,7 +1876,7 @@
         "C"
       ],
       "reel": "you-dont-need-10000-steps",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899533990683021",
