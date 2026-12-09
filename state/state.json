@@ -2030,7 +2030,16 @@
       }
     },
     "2026-12-09": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Ruby Amanfu",
+        "duration_ms": 160684,
+        "id": "2269234066500713",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Beautiful, You Are",
+        "type": "music"
+      },
       "kind": "broll",
       "notion": {},
       "order": [
@@ -2049,7 +2058,8 @@
           "status": "pending"
         },
         "D": {
-          "status": "pending"
+          "container_id": "17899893291683021",
+          "status": "container"
         },
         "F": {
           "status": "pending"
