@@ -155,9 +155,9 @@ youtube:
   # false = the Shorts robot does nothing at all.
   enabled: true
   # true = practice mode: it shows what it WOULD upload, and uploads nothing.
-  dry_run: true
-  # private | unlisted | public. Start with private, check a few in YouTube Studio, then switch to public.
-  privacy: private
+  dry_run: false
+  # private | unlisted | public. Live and public since 9 Dec 2026 (Sajjad approved after the private test).
+  privacy: public
   # Only batches with a trial date on or after this day go to YouTube.
   start_date: "2026-12-12"
   # The channel the robot may upload to (starts with UC). "python -m shorts auth" tells you what to put here.
