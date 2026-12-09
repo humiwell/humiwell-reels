@@ -536,11 +536,15 @@
         "mode": "add",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "6 menopause mistakes that cost you money",
-      "variant": "B"
+      "uploaded_at": "2026-12-09T23:41:28.401454+00:00",
+      "url": "https://youtube.com/shorts/iZtCiXmuQl8",
+      "variant": "B",
+      "video_id": "iZtCiXmuQl8"
     }
   },
   "channel": {
