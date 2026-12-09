@@ -128,11 +128,15 @@
         "mode": "add",
         "track": "09-aomori-wings-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 lazy habits for less bloat by Friday",
-      "variant": "F"
+      "uploaded_at": "2026-12-09T23:05:44.297328+00:00",
+      "url": "https://youtube.com/shorts/Xj-IkXVukdw",
+      "variant": "F",
+      "video_id": "Xj-IkXVukdw"
     },
     "2026-12-01": {
       "attempts": 1,
