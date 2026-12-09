@@ -279,7 +279,7 @@ class Robot:
                                         f"The Shorts robot needs music for {d.lane} Shorts but {why}.\n\n"
                                         "Add 8 to 10 calm instrumentals (marked *Attribution not required* in the "
                                         "YouTube Audio Library) to the private humiwell/humiwell-music repo, and "
-                                        "make sure the YT_MUSIC_REPO_TOKEN secret can read it (docs/YOUTUBE.md). "
+                                        "make sure the YT_MUSIC_DEPLOY_KEY secret can read it (docs/YOUTUBE.md). "
                                         "Nothing is uploaded silent; the robot tries again every run. "
                                         "Close this issue once tracks are in.")
                         self.persist()

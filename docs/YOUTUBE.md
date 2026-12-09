@@ -62,10 +62,12 @@ You need about 30 minutes. Do every step signed in as the Google account that ow
    Download 8 to 10 calm instrumentals (piano, acoustic, lo-fi). Then on GitHub make a **private** repo called
    `humiwell-music` (owner humiwell) and upload the mp3 files to it (*Add file*, *Upload files*).
    Any mix of mp3, m4a or wav works. The robot rotates through them by date.
-10. **Let the robot read the music.** GitHub, your picture, *Settings*, *Developer settings*,
-    *Fine-grained tokens*, *Generate new token*. Name `shorts music`. Repository access: **only humiwell-music**.
-    Permissions: *Contents: Read-only*. Expiry: 1 year. Copy it, then in the `humiwell-reels` repo:
-    *Settings*, *Secrets and variables*, *Actions*, *New repository secret*, name `YT_MUSIC_REPO_TOKEN`, paste, save.
+10. **Let the robot read the music.** Done on 9 Dec 2026 with a **deploy key**: a read-only key that only opens
+    `humiwell-music` and never expires. Its public half is in humiwell-music, *Settings*, *Deploy keys*
+    ("Shorts robot (read-only)"). Its private half is the `YT_MUSIC_DEPLOY_KEY` secret in this repo.
+    To redo it (in Git Bash, from any folder):
+    `ssh-keygen -t ed25519 -N "" -C shorts-robot -f k && gh repo deploy-key add k.pub --repo humiwell/humiwell-music --title "Shorts robot (read-only)" && gh secret set YT_MUSIC_DEPLOY_KEY --repo humiwell/humiwell-reels < k && rm k k.pub`
+    (A fine-grained token in the `YT_MUSIC_REPO_TOKEN` secret also still works, but it expires.)
 11. **Notion (optional).** In the Notion databases *Reels*, *Talking heads* and *Songs*, add a property of type
     **URL** called exactly `YouTube`. The robot fills it with each Short's link. Without it, nothing happens.
 

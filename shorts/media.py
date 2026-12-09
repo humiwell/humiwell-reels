@@ -64,8 +64,33 @@ def clone_music_repo(repo, token, dest, run=subprocess.run):
     return Path(dest)
 
 
+def clone_music_repo_ssh(repo, private_key, dest, run=None):
+    """Shallow clone of the private music repo with a read-only deploy key (secret YT_MUSIC_DEPLOY_KEY).
+    The key is written to a private temp file for the clone only and deleted straight after."""
+    run = run or subprocess.run
+    keydir = Path(tempfile.mkdtemp(prefix="hw-key-"))
+    try:
+        keyfile = keydir / "id"
+        key = private_key.replace("﻿", "").replace("\r\n", "\n").strip() + "\n"
+        fd = os.open(keyfile, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, "w", newline="\n") as f:
+            f.write(key)
+        known = keydir / "known_hosts"
+        ssh = (f'ssh -i "{keyfile.as_posix()}" -o IdentitiesOnly=yes -o BatchMode=yes '
+               f'-o StrictHostKeyChecking=accept-new -o UserKnownHostsFile="{known.as_posix()}"')
+        env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_SSH_COMMAND=ssh)
+        r = run(["git", "clone", "--depth", "1", "--quiet", f"git@github.com:{repo}.git", str(dest)],
+                env=env, capture_output=True, text=True)
+        if r.returncode != 0:
+            raise MediaError(f"could not download the music repo {repo}: {(r.stderr or '').strip()[:200]}")
+        return Path(dest)
+    finally:
+        shutil.rmtree(keydir, ignore_errors=True)
+
+
 class Music:
-    """Finds the music folder once per run: config local_dir, then YT_MUSIC_DIR, then the private repo."""
+    """Finds the music folder once per run: config local_dir, then YT_MUSIC_DIR, then the private repo
+    (deploy key YT_MUSIC_DEPLOY_KEY first, else token YT_MUSIC_REPO_TOKEN)."""
 
     def __init__(self, y, root, log=print):
         self.y, self.root, self.log = y, Path(root), log
@@ -84,16 +109,21 @@ class Music:
                 folder = self.root / folder
         elif os.environ.get("YT_MUSIC_DIR"):
             folder = Path(os.environ["YT_MUSIC_DIR"])
-        elif os.environ.get("YT_MUSIC_REPO_TOKEN", "").strip() and m.get("repo"):
+        elif m.get("repo") and (os.environ.get("YT_MUSIC_DEPLOY_KEY", "").strip()
+                                or os.environ.get("YT_MUSIC_REPO_TOKEN", "").strip()):
             dest = Path(tempfile.mkdtemp(prefix="hw-music-"))
             self.cloned = dest
             try:
-                folder = clone_music_repo(m["repo"], os.environ["YT_MUSIC_REPO_TOKEN"].replace("﻿", "").strip(),
-                                          dest / "music")
+                if os.environ.get("YT_MUSIC_DEPLOY_KEY", "").strip():
+                    folder = clone_music_repo_ssh(m["repo"], os.environ["YT_MUSIC_DEPLOY_KEY"], dest / "music")
+                else:
+                    folder = clone_music_repo(m["repo"], os.environ["YT_MUSIC_REPO_TOKEN"].replace("﻿", "").strip(),
+                                              dest / "music")
             except MediaError as e:
                 self.problem = str(e)
         else:
-            self.problem = "no music folder: YT_MUSIC_REPO_TOKEN secret is not set and youtube.music.local_dir is empty"
+            self.problem = ("no music folder: the YT_MUSIC_DEPLOY_KEY secret is not set "
+                            "and youtube.music.local_dir is empty")
         self._tracks = list_tracks(folder) if folder else []
         if folder and not self._tracks:
             self.problem = f"no music files (mp3, m4a, wav) found in {m.get('repo') if not m.get('local_dir') else folder}"

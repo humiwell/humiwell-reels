@@ -6,7 +6,7 @@
                       table of the next N batches: lane, version, reason, time, title
                       (--from previews as if youtube.start_date were that date)
   titles              title and description for every batch (to read them over)
-  token-check         sign in to YouTube and show the channel (read-only)
+  token-check         sign in to YouTube, show the channel and the music tracks (read-only)
   auth <client.json>  one-time sign-in on the laptop; saves the 3 secrets to GitHub
 """
 import os
@@ -103,7 +103,26 @@ def token_check(cfg, y, log=print):
         return 1
     if not want:
         log(f"Tip: put  channel_id: \"{ch['id']}\"  under youtube: in config.yml.")
-    return 0
+    return music_check(y, log)
+
+
+def music_check(y, log=print):
+    """Downloads the music folder the same way a run does and lists the tracks (read-only)."""
+    from pathlib import Path
+
+    from . import media
+    m = media.Music(y, Path.cwd(), log=log)
+    try:
+        tracks = m.tracks()
+        if not tracks:
+            log(f"PROBLEM: music: {m.problem or 'no tracks found'}")
+            return 1
+        log(f"Music: {len(tracks)} tracks ready: " + ", ".join(t.name for t in tracks))
+        return 0
+    finally:
+        if m.cloned:
+            import shutil
+            shutil.rmtree(m.cloned, ignore_errors=True)
 
 
 def run(cfg, y, manifests, problems, log=print):

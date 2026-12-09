@@ -72,9 +72,32 @@ def test_music_from_local_dir(tmp_path):
 
 def test_music_missing_says_why(tmp_path, monkeypatch):
     monkeypatch.delenv("YT_MUSIC_REPO_TOKEN", raising=False)
+    monkeypatch.delenv("YT_MUSIC_DEPLOY_KEY", raising=False)
     monkeypatch.delenv("YT_MUSIC_DIR", raising=False)
     m = media.Music(Y, tmp_path)
-    assert m.tracks() == [] and "YT_MUSIC_REPO_TOKEN" in m.problem
+    assert m.tracks() == [] and "YT_MUSIC_DEPLOY_KEY" in m.problem
+
+
+def test_music_deploy_key_is_used_first_and_deleted(tmp_path, monkeypatch):
+    seen = {}
+
+    def fake_run(cmd, env=None, **kw):
+        keyfile = Path(env["GIT_SSH_COMMAND"].split('"')[1])
+        seen["cmd"], seen["key"], seen["keyfile"] = cmd, keyfile.read_text(), keyfile
+        Path(cmd[-1]).mkdir(parents=True)
+        (Path(cmd[-1]) / "a.mp3").write_bytes(b"x")
+        return subprocess.CompletedProcess(cmd, 0, "", "")
+    monkeypatch.setattr(media.subprocess, "run", fake_run)
+    monkeypatch.delenv("YT_MUSIC_DIR", raising=False)
+    monkeypatch.setenv("YT_MUSIC_DEPLOY_KEY", "﻿-----BEGIN KEY-----\r\nabc\r\n-----END KEY-----\r\n")
+    monkeypatch.setenv("YT_MUSIC_REPO_TOKEN", "tok")
+    m = media.Music(Y, tmp_path)
+    assert [t.name for t in m.tracks()] == ["a.mp3"] and m.problem is None
+    assert seen["cmd"][-2] == "git@github.com:humiwell/humiwell-music.git"
+    assert seen["key"] == "-----BEGIN KEY-----\nabc\n-----END KEY-----\n"
+    assert "abc" not in " ".join(seen["cmd"])
+    assert not seen["keyfile"].exists()                                  # key file removed after the clone
+    shutil.rmtree(m.cloned, ignore_errors=True)
 
 
 def test_music_repo_token_never_on_the_command_line(tmp_path):
