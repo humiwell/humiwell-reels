@@ -108,11 +108,15 @@
         "mode": "add",
         "track": "08-getaway-benjamin-andrews.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 daily mistakes that make you look tired",
-      "variant": "B"
+      "uploaded_at": "2026-12-09T23:05:14.581147+00:00",
+      "url": "https://youtube.com/shorts/cVoI13DvXFk",
+      "variant": "B",
+      "video_id": "cVoI13DvXFk"
     },
     "2026-12-01": {
       "attempts": 1,
