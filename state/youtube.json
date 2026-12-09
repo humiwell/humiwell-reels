@@ -272,15 +272,35 @@
         "mode": "add",
         "track": "04-fascination-gregory-allison.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "409f663523bd8160aa54d2ea3d8ebe06"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "A nutritionist on 7 habits nan got right",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:36:22.202345+00:00",
       "url": "https://youtube.com/shorts/CJ1Rcu50BnQ",
       "variant": "G",
       "video_id": "CJ1Rcu50BnQ"
+    },
+    "2026-11-24": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:36:53.304092+00:00",
+      "marker": "hw-2026-11-24-F",
+      "music": {
+        "mode": "add",
+        "track": "05-rain-over-kyoto-station-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "7 lazy wellness buys under £10 for winter",
+      "variant": "F"
     },
     "2026-12-01": {
       "attempts": 1,
