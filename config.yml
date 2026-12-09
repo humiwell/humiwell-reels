@@ -161,7 +161,7 @@ youtube:
   # Only batches with a trial date on or after this day go to YouTube.
   start_date: "2026-12-12"
   # The channel the robot may upload to (starts with UC). "python -m shorts auth" tells you what to put here.
-  channel_id: ""
+  channel_id: "UC0BJ6F7lB4jQb0LPcGUCjyQ"
   # Never more than this many uploads in one UK day.
   max_uploads_per_day: 4
   # Batches older than this many days are left out.
