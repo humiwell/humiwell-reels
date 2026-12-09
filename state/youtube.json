@@ -28,11 +28,15 @@
         "mode": "add",
         "track": "04-fascination-gregory-allison.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 night mistakes that show up on a man's face",
-      "variant": "B"
+      "uploaded_at": "2026-12-09T23:03:13.331795+00:00",
+      "url": "https://youtube.com/shorts/hVsS8DamvjA",
+      "variant": "B",
+      "video_id": "hVsS8DamvjA"
     },
     "2026-12-01": {
       "attempts": 1,
