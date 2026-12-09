@@ -224,15 +224,35 @@
         "mode": "add",
         "track": "02-the-swan-the-soundlings.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "409f663523bd815b9c12d59ce2ac29af"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
       "status": "uploaded",
       "title": "Brain fog in your 30s isn't just age",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-09T23:35:21.941889+00:00",
       "url": "https://youtube.com/shorts/Piv9rH12XNA",
       "variant": "C",
       "video_id": "Piv9rH12XNA"
+    },
+    "2026-11-22": {
+      "attempts": 1,
+      "claimed_at": "2026-12-09T23:35:51.392443+00:00",
+      "marker": "hw-2026-11-22-F",
+      "music": {
+        "mode": "add",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "7 lazy habits for couples to start tonight",
+      "variant": "F"
     },
     "2026-12-01": {
       "attempts": 1,
