@@ -2056,7 +2056,11 @@
       "variants": {
         "A": {
           "container_id": "17899921137683021",
-          "status": "container"
+          "media_id": "18152104327583815",
+          "permalink": "https://www.instagram.com/reel/DguxrrAkVOY/",
+          "posted_at": "2026-12-09T14:18:24.939473+00:00",
+          "slot": 2,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
