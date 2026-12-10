@@ -575,24 +575,6 @@
       "url": "https://youtube.com/shorts/67e1r58pu-g",
       "variant": "F",
       "video_id": "67e1r58pu-g"
-    },
-    "pod-2026-12-08": {
-      "attempts": 1,
-      "claimed_at": "2026-12-10T01:13:54.467318+00:00",
-      "marker": "hw-pod-2026-12-08-A",
-      "music": {
-        "mode": "bed",
-        "track": "09-aomori-wings-the-mini-vandals.mp3"
-      },
-      "privacy": "public",
-      "privacy_requested": "public",
-      "reason": "version A (set in config)",
-      "status": "uploaded",
-      "title": "Made of earth, made of stars",
-      "uploaded_at": "2026-12-10T01:13:54.467318+00:00",
-      "url": "https://youtube.com/shorts/_gNRa_lFSAo",
-      "variant": "A",
-      "video_id": "_gNRa_lFSAo"
     }
   },
   "channel": {
@@ -600,5 +582,12 @@
     "title": "Humiwell"
   },
   "issues": {},
-  "paused_until": null
+  "paused_until": null,
+  "replaced": [
+    {
+      "key": "pod-2026-12-08",
+      "old_video": "_gNRa_lFSAo",
+      "why": "deleted by Sajjad; re-upload with Snowfall"
+    }
+  ]
 }
