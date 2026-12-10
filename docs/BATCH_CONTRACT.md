@@ -129,6 +129,22 @@ gh release create day-song-2026-11-22 "2026-11-22_seven-cubes.mp4" --repo humiwe
 
 To post a song straight away, use `requests/post_now.json` with `"batch": "song-2026-11-22"`.
 
+## 2f. Podcast batches (1 version, main feed, from 10 Dec 2026)
+
+Podcasts skip trial reels. Send each finished edit with the helper, which does sections 1 and 2 for you:
+
+```bash
+.venv/Scripts/python tools/send_podcast.py --date 2026-12-14 --video "<full mp4>" --notion <row link>   --topic "<Topic>" --caption-file caption.txt [--freebie-link https://humiwell.co.uk/tools/x/] [--replace]
+```
+
+- Release tag `day-pod-<date>`, manifest `batches/pod-<date>/manifest.json`, `kind: podcast`, exactly one variant `A`.
+- File: 1080x1920, 3 to 90 s, with the voice track, under 100 MB, no music in it.
+- The robot posts at 11:45 UK on the date, to the main feed, with the `podcast.audio_ids` track
+  (Pearl of Wisdom) at volume 12 under the voice at 100.
+- Gate: it reads the Notion Podcasts row first. Approved or Scheduled: posts, using the caption in the page's
+  Caption code block. Posted: skips (done by hand). Anything else: waits, and an issue opens. Not posted by the
+  end of the date: skipped, with an issue. The YouTube Short follows at 12:15.
+
 ## 2c. Post one version now (outside the slots)
 
 To post a version straight away (a live test, or a day pushed late), add an entry to `requests/post_now.json` on main:
