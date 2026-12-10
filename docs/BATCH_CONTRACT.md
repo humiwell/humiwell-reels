@@ -147,6 +147,9 @@ Podcasts skip trial reels. Send each finished edit with the helper, which does s
   robot right after posting).
 - Already on Instagram (posted by hand)? Add `--posted-by-hand` (YouTube only, up to 180 s), `--kind song` for a
   song, `--key-suffix -2` for a second one on the same date. Use the Instagram caption as the caption file.
+- Facebook: once Instagram has posted it, the robot posts the same video and caption to the Humiwell Page as a
+  reel (`facebook:` in config.yml, FB_PAGE_TOKEN secret from `python tools/connect_facebook.py`). Never retried
+  blindly; a failure opens an issue. Don't also share it to Facebook by hand.
 - Test: Test reel, step `pod-post`, video_url `pod-<date>`, confirm `POST` publishes it once outside the robot.
 
 ## 2c. Post one version now (outside the slots)

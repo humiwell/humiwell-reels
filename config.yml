@@ -152,6 +152,16 @@ notion:
     data_source: "421f6635-23bd-81ba-90b6-000bf292bde7"   # Podcasts
     days_after_trial: 0
 
+# Facebook Page: after Instagram posts a batch in these lanes, the robot posts the same video and caption to the
+# Humiwell Page as a Facebook reel (Instagram never shares API posts to Facebook by itself). Needs the FB_PAGE_TOKEN
+# secret (python tools/connect_facebook.py). Until it is set, the robot only logs "not connected yet".
+# The DM bot already answers "Comment WORD" on Page posts. Don't also share these to Facebook by hand.
+facebook:
+  enabled: true
+  page_id: "1236642302860040"
+  lanes: [podcast]
+  max_days_after: 1        # a podcast Instagram posted more than this many days ago is left alone
+
 token:
   # Open a reminder issue this many days before the Instagram token runs out.
   warn_days_before_expiry: 10
