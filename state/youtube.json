@@ -699,11 +699,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Tired All the Time: sleep, iron and vitamin D in winter",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:40:06.505963+00:00",
+      "url": "https://youtube.com/shorts/BVWA_E0oRtg",
+      "variant": "A",
+      "video_id": "BVWA_E0oRtg"
     }
   },
   "channel": {
