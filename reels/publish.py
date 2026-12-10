@@ -1,7 +1,7 @@
 """Posts every trial reel that is due and not yet posted. Safe to run again and again."""
 from datetime import date, datetime, timedelta
 
-from .common import (KINDS, batch_kind, key_date, key_kind, lane, lane_slot_times, local_tz, open_issue,
+from .common import (trigger_shorts, KINDS, batch_kind, key_date, key_kind, lane, lane_slot_times, local_tz, open_issue,
                      save_state, video_url)
 from .graph import GraphError
 
@@ -356,7 +356,16 @@ def _run_lane(cfg, state, graph, manifests, now, today, kind, log, checkpoint):
             if checkpoint and not checkpoint():
                 log("  could not save this post to GitHub. Posting nothing more this run.")
                 return "stop"
+            if (kind == "podcast" and result == "ok"
+                    and state["days"][d]["variants"][vid].get("status") == "posted" and lane_cfg_trigger(cfg)):
+                # Saved to GitHub above, so the Shorts robot sees the post: start it now for YouTube.
+                trigger_shorts(log)
     return None
+
+
+def lane_cfg_trigger(cfg):
+    return (bool(((cfg.get("youtube") or {}).get("podcast") or {}).get("enabled", True))
+            and bool((cfg.get("youtube") or {}).get("enabled", True)))
 
 
 def post_one(cfg, state, graph, manifests, d, vid, now, log=print, checkpoint=None):

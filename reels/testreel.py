@@ -143,6 +143,39 @@ def pod_check(cfg, graph, video_url):
     _save(out)
 
 
+def pod_post(cfg, graph, batch, confirm):
+    """Publishes ONE podcast exactly as the robot will (main feed, no trial, podcast track and volumes, its
+    caption) but OUTSIDE the robot: the robot's state is not touched, so the real post still goes out on its
+    date. For checking the music level. Delete the test post in the Instagram app afterwards."""
+    from .common import load_manifests, video_url
+    if confirm != "POST":
+        print("Not posted. Type POST in the confirm box to publish the test podcast.")
+        return
+    manifests, _ = load_manifests()
+    m = manifests.get(batch)
+    if not m or m.get("kind") != "podcast":
+        print(f"Not posted. Put a podcast batch name in the video_url box, e.g. pod-2026-12-10 (got {batch!r}).")
+        return
+    url = video_url(cfg, batch, m["variants"][0]["file"])
+    track = choose_audio(cfg, graph, batch, manifest=m, kind="podcast")
+    aud = audio_config(cfg, track, "podcast")
+    print(f"Test post of {batch}: {url}")
+    print(f"Track: {track.get('title')} by {track.get('artist')} | settings {aud}")
+    cid = graph.create_reel_container(url, m["caption"], None, aud, upload="url")
+    status = graph.wait_for_container(cid, tries=30)
+    print(f"Container: {status}")
+    if status != "FINISHED":
+        return
+    media_id = graph.publish(cid)
+    graph.sleep(20)
+    info = graph.media_info(media_id)
+    print(f"POSTED (test, outside the robot): {info.get('permalink')} | media id {media_id} | "
+          f"audio type {info.get('media_audio_type')}")
+    out = _load()
+    out["pod_post"] = {"at": now_utc().isoformat(), "batch": batch, "media_id": media_id, "info": info, "audio": aud}
+    _save(out)
+
+
 def th_check(cfg, graph, video_url, audio_id=""):
     """Talking head: can a reel WITH voice take a trending track at a low volume? Upload only, never published."""
     out = _load()

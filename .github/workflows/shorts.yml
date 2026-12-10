@@ -1,4 +1,4 @@
-# The Shorts robot. Every hour at :20 it copies at most ONE due reel to YouTube Shorts. See docs/YOUTUBE.md.
+# The Shorts robot. Every hour at :20 (and straight after the Instagram robot posts a podcast) it copies at most ONE due reel to YouTube Shorts. See docs/YOUTUBE.md.
 # Until the YouTube secrets are set it only logs "YouTube not connected yet" and stops (green, no issues).
 name: Shorts robot
 
@@ -14,10 +14,10 @@ on:
       step:
         description: "run = normal robot run, token-check = sign in and show the channel, validate = check settings, test-upload = upload the batch below as PRIVATE"
         type: choice
-        options: [run, token-check, validate, test-upload, backfill]
+        options: [run, token-check, validate, test-upload, test-copy, backfill]
         default: run
       batch:
-        description: "test-upload: a batch folder name, e.g. 2026-12-01. backfill: a span, e.g. 2026-11-12..2026-12-06"
+        description: "test-upload / test-copy: a batch folder name, e.g. 2026-12-01 or pod-2026-12-10. backfill: a span, e.g. 2026-11-12..2026-12-06"
         type: string
         default: ""
 
@@ -62,7 +62,7 @@ jobs:
           BATCH: ${{ inputs.batch }}
         run: |
           case "$STEP" in
-            test-upload|backfill) python -m shorts "$STEP" "$BATCH" ;;
+            test-upload|test-copy|backfill) python -m shorts "$STEP" "$BATCH" ;;
             *) python -m shorts "$STEP" ;;
           esac
       - name: Save progress

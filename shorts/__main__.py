@@ -9,7 +9,9 @@
   token-check         sign in to YouTube, show the channel and the music tracks (read-only)
   auth <client.json>  one-time sign-in on the laptop; saves the 3 secrets to GitHub
   test-upload <batch> upload that one batch now as PRIVATE (checking the set-up)
-  backfill <from>..<to>  upload past B-roll batches in that span now (privacy from config.yml)
+  backfill <from>..<to>  upload past batches (any lane that is on) in that span now (privacy from config.yml)
+  test-copy <batch>   upload a PRIVATE test copy of that batch, outside the robot (no state, no marker tag);
+                      the real Short still goes up as normal. Delete the test copy in YouTube Studio.
 """
 import os
 import sys
@@ -182,11 +184,16 @@ def backfill(cfg, y, manifests, problems, span, max_n=30, gap_s=20, log=print, s
         log(f"PROBLEM: backfill needs a span like 2026-11-12..2026-12-06 (got {span!r}).")
         return 1
     lo, hi = mm.groups()
-    keys = {k: m for k, m in manifests.items() if re.fullmatch(r"\d{4}-\d{2}-\d{2}", k) and lo <= k <= hi}
+    keys = {k: m for k, m in manifests.items() if lo <= key_date(k) <= hi}
+    cap = int(y.get("backfill_daily_cap", 10))
     y = dict(y, dry_run=False, start_date=lo, max_age_days=10_000, max_uploads_per_day=10_000)
-    log(f"BACKFILL {lo} to {hi}: {len(keys)} B-roll batches, privacy={y.get('privacy')}, at most {max_n} uploads.")
+    log(f"BACKFILL {lo} to {hi}: {len(keys)} batches, privacy={y.get('privacy')}, at most {max_n} uploads, "
+        f"at most {cap} uploads per YouTube day (the rest of the quota stays free for new Shorts).")
     done = 0
     for i in range(max_n):
+        if quota_day_uploads(store.load(), now_utc()) >= cap:
+            log(f"BACKFILL: {cap} uploads already this YouTube day. The rest go after the 08:00 UK reset.")
+            break
         before = {k for k, r in store.load().get("batches", {}).items() if r.get("video_id")}
         rc = run(cfg, y, keys, problems, log=log)
         after_state = store.load()
@@ -204,6 +211,65 @@ def backfill(cfg, y, manifests, problems, span, max_n=30, gap_s=20, log=print, s
     left = [d.key for d in pick.plan(cfg, y, keys, load_state(), store.load(), now_utc()) if d.status == "due"]
     log(f"BACKFILL finished: {done} uploaded this time. Still to do: {', '.join(left) or 'nothing'}.")
     return 0
+
+
+def quota_day_uploads(ystate, now):
+    """Uploads since YouTube's last daily quota reset (midnight Pacific)."""
+    from datetime import datetime, timedelta
+    from .robot import next_quota_reset
+    start = next_quota_reset(now) - timedelta(days=1)
+    n = 0
+    for rec in (ystate.get("batches") or {}).values():
+        when = rec.get("uploaded_at") or rec.get("claimed_at")
+        if when and rec.get("status") != "pending" and datetime.fromisoformat(when) >= start:
+            n += 1
+    return n
+
+
+def test_copy(cfg, y, manifests, key, log=print):
+    """A PRIVATE test copy of one batch, made exactly like the real Short (title, description, music) but outside
+    the robot: no state, no hidden marker tag, so the robot still uploads the real Short later as normal."""
+    from reels.common import key_kind, video_url
+    from .media import Media, pick_track
+    if key not in manifests:
+        log(f"PROBLEM: test-copy needs a batch folder name that exists (got {key!r}).")
+        return 1
+    yt = make_youtube()
+    if yt is None:
+        log("YouTube not connected (secrets missing).")
+        return 1
+    m, kind = manifests[key], key_kind(key)
+    L = settings.lane_settings(y, kind)
+    pick_id = str(L.get("pick", "A"))
+    ids = [v["id"] for v in m["variants"]]
+    variant = pick_id if pick_id in ids else ids[0]
+    meta = text.build(m, variant, y, key)
+    tags = [t for t in meta["tags"] if t != text.marker(key, variant)]
+    v = next(x for x in m["variants"] if x["id"] == variant)
+    url = video_url(dict(cfg, hosting="release"), key, v["file"])
+    media = Media(y, store.ROOT, log)
+    try:
+        mode = L.get("music", "none")
+        track = pick_track(media.tracks(), key, None) if mode != "none" else None
+        if mode != "none" and track is None:
+            log("PROBLEM: no music tracks found.")
+            return 1
+        path = media.prepare(url, key, variant, mode, L, track)
+        body = {"snippet": {"title": ("TEST " + meta["title"])[:100], "description": meta["description"],
+                            "tags": tags, "categoryId": str(y.get("category_id", "26")),
+                            "defaultLanguage": y.get("language", "en-GB"),
+                            "defaultAudioLanguage": y.get("language", "en-GB")},
+                "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+                           "containsSyntheticMedia": bool(L.get("synthetic", False))}}
+        log(f"TEST COPY of {key} version {variant}, music: {getattr(track, 'name', None) or 'own sound'} "
+            f"(mode {mode}, bed volume {L.get('bed_volume')})")
+        log(f"  title: {body['snippet']['title']}")
+        log("  description:" + chr(10) + "    " + meta["description"].replace(chr(10), chr(10) + "    "))
+        video = yt.upload(path, body, False)
+        log(f"  uploaded PRIVATE: https://youtube.com/shorts/{video['id']} (delete it in YouTube Studio when done)")
+        return 0
+    finally:
+        media.cleanup()
 
 
 def main(argv):
@@ -245,6 +311,8 @@ def main(argv):
         return token_check(cfg, y)
     if cmd == "backfill":
         return backfill(cfg, y, manifests, problems, argv[2] if len(argv) > 2 else "")
+    if cmd == "test-copy":
+        return test_copy(cfg, y, manifests, argv[2] if len(argv) > 2 else "")
     if cmd == "test-upload":
         return test_upload(cfg, y, manifests, problems, argv[2] if len(argv) > 2 else "")
     print(f"Unknown command {cmd!r}.\n{__doc__}")

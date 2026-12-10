@@ -5,7 +5,8 @@ ONE Short per batch, never all the hook versions, and only a version Instagram r
   results are written (trial + 3, 17:00). No results by trial + fallback_after_days: the first posted version.
 - Talking head: the same, results at trial + 2 17:00, so it goes at 12:30 on trial + 3.
 - Song: version A, at 19:15 on the trial date, once Instagram has posted it.
-- Podcast: its only version (A), at 12:15 on its date, once Instagram has posted it at 11:45.
+- Podcast: its only version (A), at 11:45 on its date, as soon as Instagram has posted it (the Instagram robot
+  starts this robot right after posting).
 A batch is never due before its lane's slot time on the day, so uploads land at the same time each day.
 """
 import json
@@ -13,7 +14,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from reels.common import ROOT, batch_kind, key_date, local_tz
+from reels.common import ROOT, batch_kind, by_hand, key_date, local_tz
 from reels.results import issue_due
 
 from .settings import lane_settings
@@ -58,6 +59,8 @@ def results_report(key, root=ROOT):
 
 def posted_ids(manifest, ig_day):
     """Versions Instagram really posted, in manifest order (A first)."""
+    if by_hand(manifest):
+        return [v["id"] for v in manifest.get("variants", [])]   # Instagram has it already (posted by hand)
     variants = (ig_day or {}).get("variants") or {}
     return [v["id"] for v in manifest.get("variants", []) if (variants.get(v["id"]) or {}).get("status") == "posted"]
 
@@ -135,7 +138,8 @@ def decide(cfg, y, key, manifest, ig_day, rec, now, root=ROOT):
                 d.reason = f"waiting for Instagram results ({local} UK)"
             return d
     # Due once its first slot has come, and never before the lane's slot time on the day itself.
-    if now >= d.due_at and now >= slot_at(cfg, today, hhmm):
+    # (Catch-up of batches Instagram already has from earlier days: no need to wait for today's slot.)
+    if now >= d.due_at and (now >= slot_at(cfg, today, hhmm) or (by_hand(manifest) and trial < today)):
         d.status = "due"
     else:
         d.status = "waiting"

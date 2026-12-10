@@ -1,0 +1,57 @@
+"""Batches already posted by hand on Instagram: YouTube only."""
+from datetime import datetime, timedelta, timezone
+
+import pytest
+
+from reels.common import batch_key, by_hand, check_manifest, ig_manifests, key_date, load_config
+from shorts import pick
+from shorts.settings import youtube_settings
+import shorts.__main__ as M
+
+
+def hand(kind="podcast", date="2026-12-01", suffix="", length=70):
+    m = {"kind": kind, "reel": "x", "post_date": date, "caption": "Comment GUT for your free gut diary" + chr(10) * 2 + "Hi",
+         "instagram": "posted_by_hand",
+         "variants": [{"id": "A", "lever": kind, "hook": "Emotional stress and your gut", "file": "x.mp4",
+                       "length_s": length}]}
+    if suffix:
+        m["key_suffix"] = suffix
+    return m
+
+
+def test_suffix_keys_and_dates():
+    m = hand(suffix="-2")
+    assert batch_key(m) == "pod-2026-12-01-2"
+    assert key_date("pod-2026-12-01-2") == "2026-12-01" and key_date("2026-12-01") == "2026-12-01"
+    check_manifest(m, "pod-2026-12-01-2")
+    with pytest.raises(ValueError):
+        check_manifest(dict(m, key_suffix="2"), "pod-2026-12-012")
+
+
+def test_hand_posted_may_be_up_to_3_minutes_robot_reels_90_s():
+    check_manifest(hand(length=170), "pod-2026-12-01")
+    m = hand(length=170); m.pop("instagram")
+    with pytest.raises(ValueError):
+        check_manifest(m, "pod-2026-12-01")
+
+
+def test_instagram_robot_never_sees_hand_posted_batches():
+    ms = {"pod-2026-12-01": hand(), "2026-12-01": {"kind": "broll"}}
+    assert set(ig_manifests(ms)) == {"2026-12-01"} and by_hand(ms["pod-2026-12-01"])
+
+
+def test_youtube_treats_hand_posted_as_posted_and_backfill_makes_it_due():
+    cfg = load_config()
+    y = dict(youtube_settings(cfg), start_date="2026-11-15", max_age_days=10_000)
+    now = datetime(2026, 12, 10, 1, 0, tzinfo=timezone.utc)
+    d = pick.decide(cfg, y, "pod-2026-12-01", hand(), None, None, now)
+    assert d.status == "due" and d.variant == "A"
+    d = pick.decide(cfg, y, "song-2026-11-24", hand("song", "2026-11-24"), None, None, now)
+    assert d.status == "due"
+
+
+def test_backfill_cap_counts_uploads_since_the_quota_reset():
+    now = datetime(2026, 12, 10, 12, 0, tzinfo=timezone.utc)          # reset was 08:00 UTC today
+    st = {"batches": {"a": {"uploaded_at": (now - timedelta(hours=1)).isoformat(), "status": "uploaded"},
+                      "b": {"uploaded_at": (now - timedelta(hours=5)).isoformat(), "status": "uploaded"}}}
+    assert M.quota_day_uploads(st, now) == 1

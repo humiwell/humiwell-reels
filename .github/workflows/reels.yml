@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # to start the Shorts robot right after a podcast posts
 
 concurrency:
   group: reels-robot

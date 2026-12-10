@@ -39,7 +39,8 @@ def test_backfill_loops_until_nothing_new(monkeypatch):
     uploads = iter(["2026-11-12", "2026-11-13"])
 
     def fake_run(cfg, y, manifests, problems, log=print):
-        assert set(manifests) == {"2026-11-12", "2026-11-13"}          # th-/song- and out-of-span batches left out
+        # Every lane in the span (pick leaves out lanes that are off); out-of-span batches left out.
+        assert set(manifests) == {"2026-11-12", "2026-11-13", "th-2026-11-12"}
         assert y["dry_run"] is False and y["start_date"] == "2026-11-12"
         k = next(uploads, None)
         if k:

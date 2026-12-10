@@ -9,7 +9,7 @@ import time
 from datetime import timedelta
 
 from . import account, notion, publish, results, shortlist, testreel, tokencheck
-from .common import (commit_progress, key_date, load_config, load_manifests, load_post_now, load_state, now_utc,
+from .common import (ig_manifests, commit_progress, key_date, load_config, load_manifests, load_post_now, load_state, now_utc,
                      open_issue, save_state, video_url)
 from .graph import Graph
 
@@ -28,7 +28,9 @@ def make_graph(cfg):
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else "run"
     cfg = load_config()
-    manifests, problems = load_manifests()
+    all_manifests, problems = load_manifests()
+    # Batches already posted by hand on Instagram are only for the Shorts robot.
+    manifests = all_manifests if cmd == "validate" else ig_manifests(all_manifests)
     post_now, req_problems = load_post_now()
     problems += req_problems
     if cmd == "validate":
@@ -95,6 +97,8 @@ def main(argv):
                           audio_id=os.environ.get("TEST_AUDIO_ID", "").strip())
         elif cmd == "test-insights":
             testreel.insights(cfg, graph)
+        elif cmd == "test-pod-post":
+            testreel.pod_post(cfg, graph, os.environ.get("TEST_VIDEO_URL", "").strip(), os.environ.get("CONFIRM", ""))
         elif cmd == "test-pod-check":
             testreel.pod_check(cfg, graph, os.environ.get("TEST_VIDEO_URL", "").strip())
         elif cmd == "test-th-check":
@@ -130,7 +134,7 @@ def main(argv):
                 return _sync_failed("before posting", cfg)
             cfg = load_config()
             state = load_state()
-            manifests, _ = load_manifests()
+            manifests = ig_manifests(load_manifests()[0])
             post_now, _ = load_post_now()
         publish.run(cfg, state, graph, manifests, now, checkpoint=checkpoint if live else None, post_now=post_now)
         if graph is not None:

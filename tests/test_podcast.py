@@ -86,7 +86,8 @@ def test_song_and_talking_head_lanes_are_off():
     cfg = load_config()
     assert not lane(cfg, "song")["enabled"] and not lane(cfg, "talking-head")["enabled"]
     y = youtube_settings(cfg)
-    assert not y["song"]["enabled"] and not y["talking_head"]["enabled"] and y["podcast"]["enabled"]
+    # YouTube song lane stays on only for the songs already posted by hand (the catch-up).
+    assert y["song"]["enabled"] and not y["talking_head"]["enabled"] and y["podcast"]["enabled"]
     assert problems(y) == []
 
 
@@ -205,11 +206,11 @@ def test_youtube_description_drops_comment_line_and_adds_the_freebie():
     assert meta["title"].startswith("BMI was invented almost 200 years ago")
 
 
-def test_youtube_podcast_is_due_at_1215_once_instagram_posted():
+def test_youtube_podcast_is_due_at_1145_once_instagram_posted():
     cfg = load_config()
     y = youtube_settings(cfg)
     ig_day = {"variants": {"A": {"status": "posted"}}}
-    at_noon = datetime(2026, 12, 11, 12, 0, tzinfo=timezone.utc)
+    at_noon = datetime(2026, 12, 11, 11, 40, tzinfo=timezone.utc)      # GMT in December: UTC = UK time
     d = decide(cfg, y, KEY, pod_manifest(), ig_day, None, at_noon)
     assert d.status == "waiting" and d.variant == "A"
     d = decide(cfg, y, KEY, pod_manifest(), ig_day, None, at_noon + timedelta(minutes=20))

@@ -85,7 +85,20 @@ def batch_kind(m):
 
 def batch_key(m):
     """The folder name, release tag suffix and state key of a batch."""
-    return PREFIXES.get(batch_kind(m), "") + m["post_date"]
+    return PREFIXES.get(batch_kind(m), "") + m["post_date"] + str(m.get("key_suffix", ""))
+
+
+BY_HAND = "posted_by_hand"
+
+
+def by_hand(m):
+    """A batch Instagram already has (posted by hand in the app). Only the Shorts robot uses it."""
+    return (m or {}).get("instagram") == BY_HAND
+
+
+def ig_manifests(manifests):
+    """The batches the Instagram robot works on: all except the ones already posted by hand."""
+    return {k: m for k, m in manifests.items() if not by_hand(m)}
 
 
 def key_kind(key):
@@ -100,8 +113,8 @@ def key_date(key):
     """The trial date of a batch key: 'song-2026-11-16', 'th-2026-11-16' and '2026-11-16' all give '2026-11-16'."""
     for prefix in (SONG_PREFIX, TH_PREFIX, POD_PREFIX):
         if key.startswith(prefix):
-            return key[len(prefix):]
-    return key
+            return key[len(prefix):][:10]
+    return key[:10]
 
 
 def lane(cfg, kind):
@@ -218,6 +231,10 @@ def check_manifest(m, folder_name):
             raise ValueError("a song batch has exactly one version")
         if m.get("audio_id") is not None or m.get("audio_title") is not None:
             raise ValueError("a song batch can't set audio_id: the song in the video is the only sound")
+    if m.get("instagram") not in (None, BY_HAND):
+        raise ValueError(f"instagram can only be \"{BY_HAND}\"")
+    if m.get("key_suffix") is not None and not str(m["key_suffix"]).startswith("-"):
+        raise ValueError("key_suffix must start with '-', for example \"-2\"")
     if len(m["caption"]) > 2200:
         raise ValueError("caption is over 2,200 characters")
     # Optional: one chosen track for the whole day.
@@ -237,8 +254,9 @@ def check_manifest(m, folder_name):
         if v["id"] in ids:
             raise ValueError(f"variant id {v['id']} used twice")
         ids.add(v["id"])
-        if not 3 <= float(v["length_s"]) <= 90:
-            raise ValueError(f"variant {v['id']} length_s should be 3 to 90 seconds")
+        top = 180 if by_hand(m) else 90      # YouTube Shorts take up to 3 minutes; robot reels up to 90 s
+        if not 3 <= float(v["length_s"]) <= top:
+            raise ValueError(f"variant {v['id']} length_s should be 3 to {top} seconds")
 
 
 def release_tag(key):
@@ -322,3 +340,22 @@ def set_repo_secret(name, value):
     subprocess.run(["gh", "secret", "set", name, "--repo", REPO], input=value.encode(),
                    env=env, check=True, capture_output=True)
     return True
+
+
+def trigger_shorts(log=print):
+    """Starts the Shorts robot now (used right after a podcast posts, so YouTube follows within minutes
+    instead of at its next hourly run). Needs GITHUB_TOKEN with actions: write. Never raises."""
+    import requests
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        return False
+    try:
+        r = requests.post(f"https://api.github.com/repos/{REPO}/actions/workflows/shorts.yml/dispatches",
+                          headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+                          json={"ref": "main"}, timeout=30)
+        log(f"  Shorts robot started for YouTube ({r.status_code})." if r.ok
+            else f"  could not start the Shorts robot ({r.status_code}); it runs at :20 anyway.")
+        return r.ok
+    except Exception as e:  # noqa: BLE001
+        log(f"  could not start the Shorts robot ({e}); it runs at :20 anyway.")
+        return False
