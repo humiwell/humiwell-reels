@@ -793,11 +793,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Protein Everything: do you really need protein crisps?",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:41:55.627501+00:00",
+      "url": "https://youtube.com/shorts/miS3Qt1j8DE",
+      "variant": "A",
+      "video_id": "miS3Qt1j8DE"
     }
   },
   "channel": {
