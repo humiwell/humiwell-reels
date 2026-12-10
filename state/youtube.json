@@ -913,11 +913,16 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "42ef663523bd8117b042dcd68cb78f94"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Manifestation and the yellow cars",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-10T13:01:40.707597+00:00",
       "url": "https://youtube.com/shorts/LX9K2WC_Y58",
       "variant": "A",
