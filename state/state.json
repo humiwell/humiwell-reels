@@ -2134,9 +2134,21 @@
       }
     },
     "pod-2026-12-10": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Manifestation isn't magic. It's attention.\n\nTry this today: look out for yellow cars. You'll start seeing them everywhere. Nobody put more of them on the road, you've just told your brain they matter.\n\nNeuroscientists call it selective attention. Get really clear on what you want, and you start noticing the conversations, people and openings that were there all along. You still have to act on them, though.\n\nCount your yellow cars today and tell us how many you spot \ud83d\udc9b\n\nFollow @humiwell for more like this.\n\n#Manifestation #SelectiveAttention #Mindset #Neuroscience #UKWellness",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "42ef663523bd8117b042dcd68cb78f94"
+      },
       "order": [
         "A"
       ],
@@ -2144,7 +2156,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17900032419683021",
+          "status": "container"
         }
       }
     },
