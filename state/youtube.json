@@ -614,10 +614,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Black seed: the half of the story he missed",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:42:48.494020+00:00",
       "url": "https://youtube.com/shorts/olFzCqGVbQc",
       "variant": "A",
@@ -631,15 +632,35 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "423f663523bd81a99a02c077cf772ed4"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Emotional stress and your gut",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:43:18.773546+00:00",
       "url": "https://youtube.com/shorts/ksp_Id8Ht1A",
       "variant": "A",
       "video_id": "ksp_Id8Ht1A"
+    },
+    "pod-2026-11-27": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:43:50.800118+00:00",
+      "marker": "hw-pod-2026-11-27-A",
+      "music": {
+        "mode": "bed",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "5-4-3-2-1 grounding: why your mind worries when nothing's wrong",
+      "variant": "A"
     },
     "pod-2026-12-08": {
       "attempts": 1,
