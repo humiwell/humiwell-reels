@@ -1,7 +1,7 @@
 """Entry point.  python -m reels <command>
 
 Commands: run (token check + publish + results), validate, audio-shortlist, snapshot, account,
-          test-check, test-post, test-insights, test-th-check
+          test-check, test-post, test-insights, test-th-check, test-pod-check
 """
 import os
 import sys
@@ -95,6 +95,8 @@ def main(argv):
                           audio_id=os.environ.get("TEST_AUDIO_ID", "").strip())
         elif cmd == "test-insights":
             testreel.insights(cfg, graph)
+        elif cmd == "test-pod-check":
+            testreel.pod_check(cfg, graph, os.environ.get("TEST_VIDEO_URL", "").strip())
         elif cmd == "test-th-check":
             testreel.th_check(cfg, graph, os.environ.get("TEST_VIDEO_URL", "").strip(),
                               os.environ.get("TEST_AUDIO_ID", "").strip())

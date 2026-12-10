@@ -122,6 +122,27 @@ def check(cfg, graph):
     _save(out)
 
 
+def pod_check(cfg, graph, video_url):
+    """Podcast: does a main-feed reel (no trial) WITH voice take the podcast track at the podcast volume?
+    Upload only: the containers are never published, so nothing appears on Instagram."""
+    out = _load()
+    if not video_url:
+        print("Give a podcast video link in the video_url box (a GitHub Release file).")
+        return
+    track = choose_audio(cfg, graph, "pod-test", kind="podcast")
+    print(f"Track: {track.get('title')} by {track.get('artist')} (id {track.get('id')}, {track.get('note')})")
+    aud = audio_config(cfg, track, "podcast")
+    print(f"  audio settings: {aud}")
+    try:
+        cid = graph.create_reel_container(video_url, "check", None, aud, upload="url")
+        status = graph.wait_for_container(cid, tries=20)
+    except GraphError as e:
+        status = f"FAILED {e}"
+    print(f"  main feed (no trial), podcast track: {status}")
+    out["pod_check"] = {"at": now_utc().isoformat(), "video": video_url, "track": track, "status": status}
+    _save(out)
+
+
 def th_check(cfg, graph, video_url, audio_id=""):
     """Talking head: can a reel WITH voice take a trending track at a low volume? Upload only, never published."""
     out = _load()

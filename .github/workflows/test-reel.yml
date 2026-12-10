@@ -5,6 +5,7 @@
 #   audio-shortlist = lists trending music with every field, or search results (read-only)
 #   snapshot = today's numbers for every posted version (read-only)
 #   notion-check = can the robot see the 3 Notion databases (read-only)
+#   pod-check = podcast: one upload-only container (never published), main feed + podcast track + voice
 #   th-check = talking head: upload-only containers (never published) for a voice video + quiet track
 name: Test reel
 
@@ -13,7 +14,7 @@ on:
     inputs:
       step:
         type: choice
-        options: [check, post, insights, audio-shortlist, th-check, snapshot, notion-check]
+        options: [check, post, insights, audio-shortlist, th-check, pod-check, snapshot, notion-check]
         default: check
       host:
         description: "Video host for the post step"
@@ -30,7 +31,7 @@ on:
         description: "post / th-check: track id to use (empty = normal choice)"
         default: ""
       video_url:
-        description: "th-check only: link to a talking-head video in a GitHub Release"
+        description: "th-check / pod-check only: link to a video in a GitHub Release"
         default: ""
 
 permissions:

@@ -189,6 +189,10 @@ def check(cfg, manifests, client=None, log=print):
             if keys:
                 pid = find_row(client, lane_cfg, keys[0], manifests.get(keys[0]))
                 log(f"  next day {keys[0]} -> row {pid}")
+                if kind == "podcast":
+                    cap = page_caption(client, pid)
+                    log(f"  status {_status_of(client.page(pid))!r}; caption on the page: "
+                        + (f"{len(cap)} characters, starts {cap.splitlines()[0][:60]!r}" if cap else "NONE FOUND"))
             else:
                 log("  no upcoming batch to look up")
         except (NotionError, requests.RequestException) as e:
