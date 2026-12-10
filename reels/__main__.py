@@ -139,7 +139,7 @@ def main(argv):
         publish.run(cfg, state, graph, manifests, now, checkpoint=checkpoint if live else None, post_now=post_now)
         try:
             from . import facebook
-            facebook.run(cfg, state, manifests, now, checkpoint=checkpoint if live else None)
+            facebook.run(cfg, state, manifests, now, checkpoint=checkpoint if live else None, graph=graph)
         except Exception as e:  # noqa: BLE001 - Facebook must never stop Instagram posting
             print(f"Facebook step failed: {e}")
         if graph is not None:

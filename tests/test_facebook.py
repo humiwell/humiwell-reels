@@ -85,3 +85,18 @@ def test_no_token_means_instagram_only(monkeypatch):
     logs = []
     assert F.run(cfg, state, manifests, NOW, log=logs.append) == 0
     assert "not connected" in logs[0] and "facebook" not in state["days"]["pod-2026-12-10"]
+
+
+def test_facebook_gets_instagrams_copy_with_music(monkeypatch):
+    cfg, state, manifests, _ = setup(monkeypatch)
+    state["days"]["pod-2026-12-10"]["variants"]["A"]["media_id"] = "IG1"
+    got = []
+    monkeypatch.setattr(F.requests, "get", lambda url, timeout=0: got.append(url) or Resp({}, content=b"12345"))
+
+    class G:
+        def _call(self, method, path, params=None):
+            assert path == "IG1" and params == {"fields": "media_url"}
+            return {"media_url": "https://cdn.instagram/ig.mp4"}
+    page = F.FacebookPage("1", "TOKEN", "v27.0", FakeHttp())
+    assert F.run(cfg, state, manifests, NOW, log=lambda *a: None, checkpoint=lambda: True, page=page, graph=G()) == 1
+    assert got == ["https://cdn.instagram/ig.mp4"]

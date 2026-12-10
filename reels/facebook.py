@@ -97,7 +97,18 @@ def due_days(cfg, state, manifests, now):
     return out
 
 
-def run(cfg, state, manifests, now, log=print, checkpoint=None, page=None):
+def instagram_copy_url(graph, media_id):
+    """Instagram's finished copy of the reel. It has the Instagram library music mixed in (our own file only has
+    the voice), so Facebook gets the same sound as Instagram. None if it can't be read."""
+    if graph is None or not media_id:
+        return None
+    try:
+        return graph._call("GET", str(media_id), {"fields": "media_url"}).get("media_url")
+    except Exception:  # noqa: BLE001 - fall back to our own file
+        return None
+
+
+def run(cfg, state, manifests, now, log=print, checkpoint=None, page=None, graph=None):
     """Posts every due batch to the Facebook Page. Returns how many went out."""
     dry = cfg.get("dry_run", True)
     todo = due_days(cfg, state, manifests, now)
@@ -114,6 +125,12 @@ def run(cfg, state, manifests, now, log=print, checkpoint=None, page=None):
         caption = day.get("caption") or m["caption"]
         v = next(x for x in m["variants"] if x["id"] == vid)
         url = video_url(cfg, d, v["file"])
+        ig_copy = instagram_copy_url(graph, day["variants"][vid].get("media_id"))
+        if ig_copy:
+            url = ig_copy
+            log(f"  Facebook: using Instagram's finished copy of {d} (with its music).")
+        else:
+            log(f"  Facebook: Instagram's copy of {d} could not be read, so the original file goes (no music).")
         if dry:
             log(f"Facebook (dry run): would post {d} version {vid} to the Page.")
             continue
