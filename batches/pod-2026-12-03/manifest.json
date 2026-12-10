@@ -1,0 +1,19 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "perimenopause-track-your-symptoms",
+  "post_date": "2026-12-03",
+  "caption": "Comment MENOPAUSE to get your free perimenopause symptom diary, with a summary ready for your GP 🌸\n\nForgetting words, waking at 3am, snapping over the smallest things. It might be your hormones.\n\nPerimenopause typically begins in your 40s, sometimes earlier. The NHS symptom list goes far beyond hot flushes: memory and concentration, sleep, mood, energy and aching joints.\n\nSymptoms come and go, so by the time you’re in the GP’s chair it’s easy to forget half of them. A 30-second check-in each day shows you the pattern and turns it into a summary you can copy straight into an email or the NHS App. Free, and you don’t need an account.\n\nSave this for your next GP appointment, and send it to the women you care about.\n\n#perimenopause #menopausesupport #womenshealth #womenswellnessuk #UKWellness",
+  "notion_page": "https://www.notion.so/42af663523bd818fbb5bd4bec354ce4d",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Perimenopause: track your symptoms",
+      "file": "2026-12-03_perimenopause-track-your-symptoms.mp4",
+      "length_s": 50.56
+    }
+  ],
+  "freebie_link": "https://humiwell.co.uk/tools/meno/",
+  "instagram": "posted_by_hand"
+}
