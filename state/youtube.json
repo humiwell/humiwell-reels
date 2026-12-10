@@ -710,10 +710,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "We are shutting down (60+ free tools)",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:46:30.522122+00:00",
       "url": "https://youtube.com/shorts/OJ_DlTURL0M",
       "variant": "A",
@@ -751,15 +752,34 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "42af663523bd818fbb5bd4bec354ce4d"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Perimenopause: track your symptoms",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-10T01:47:32.207864+00:00",
       "url": "https://youtube.com/shorts/V_XZdlTIft4",
       "variant": "A",
       "video_id": "V_XZdlTIft4"
+    },
+    "pod-2026-12-05": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:48:02.685525+00:00",
+      "marker": "hw-pod-2026-12-05-A",
+      "music": {
+        "mode": "bed",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Worry time: worry today, but only for 15 minutes",
+      "variant": "A"
     },
     "pod-2026-12-08": {
       "attempts": 1,
