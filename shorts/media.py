@@ -41,7 +41,7 @@ def list_tracks(folder):
 def pick_track(tracks, key, remembered=None, fixed=None):
     """One track per batch, rotating by trial date so neighbouring days differ. A track already chosen
     for this batch (remembered, a file name) is kept, so a retry uses the same music.
-    fixed: a lane's own track (file name, e.g. podcasts always use 03-snowfall-asher-fulero.mp3). If it is
+    fixed: a lane's own track (file name, e.g. every Short uses 06-akatsuki-rising-the-mini-vandals.mp3). If it is
     not in the music repo, None (the robot waits and opens an issue rather than using another track)."""
     if not tracks:
         return None

@@ -221,13 +221,14 @@ youtube:
   extra_tags: [Humiwell]
   # Each lane: slot = UK upload time. pick = winner (from the Instagram results) or one version letter.
   # music = add (music only, for silent B-roll) | bed (quiet music under the voice) | none (upload as it is).
-  broll:        {enabled: true, slot: "18:00", pick: winner, music: add}
+  # Every Short uses Akatsuki Rising (The Mini Vandals), picked by Sajjad on 10 Dec 2026: calm, instrumental,
+  # no voice anywhere (checked with Demucs), 2:09 long so it covers 60-70 s videos. Instrumental tracks only.
+  broll:        {enabled: true, slot: "18:00", pick: winner, music: add, track: "06-akatsuki-rising-the-mini-vandals.mp3"}
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: bed, bed_volume: 0.10}
   song:         {enabled: true, slot: "19:15", pick: A, music: none, synthetic: true}   # songs stopped; on for the hand-posted catch-up
   # Podcast: the same video Instagram posted at 11:45, with a quiet calm track from our music repo under the
   # voice (Instagram's music can't be used on YouTube). "Comment WORD for ..." becomes "Get ...: <freebie link>".
-  # Podcasts always use Snowfall (Asher Fulero), the track Sajjad picked from the 2 Dec skin Short.
-  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.10, track: "03-snowfall-asher-fulero.mp3"}
+  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.10, track: "06-akatsuki-rising-the-mini-vandals.mp3"}
   # Music comes only from our own private repo of tracks (needs the YT_MUSIC_REPO_TOKEN secret),
   # or from local_dir on a laptop for testing. Loudness target in LUFS, fades in seconds.
   music: {repo: "humiwell/humiwell-music", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}

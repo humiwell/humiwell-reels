@@ -57,14 +57,14 @@ def test_backfill_cap_counts_uploads_since_the_quota_reset():
     assert M.quota_day_uploads(st, now) == 1
 
 
-def test_podcast_lane_always_uses_its_fixed_track():
+def test_every_short_uses_akatsuki_rising():
     from pathlib import Path as P
     from shorts.media import pick_track
-    tracks = [P("01-a.mp3"), P("03-snowfall-asher-fulero.mp3"), P("09-b.mp3")]
+    want = "06-akatsuki-rising-the-mini-vandals.mp3"
+    tracks = [P("01-a.mp3"), P(want), P("09-b.mp3")]
     y = youtube_settings(load_config())
-    fixed = y["podcast"]["track"]
-    assert fixed == "03-snowfall-asher-fulero.mp3"
-    for key in ("pod-2026-12-01", "pod-2026-12-02", "pod-2026-12-08"):
-        assert pick_track(tracks, key, "09-b.mp3", fixed).name == fixed
-    assert pick_track([P("01-a.mp3")], "pod-2026-12-01", None, fixed) is None   # missing: wait, never swap
-    assert pick_track(tracks, "2026-12-01", None, None) in tracks                # B-roll still rotates
+    assert y["podcast"]["track"] == want and y["broll"]["track"] == want
+    for key in ("pod-2026-12-01", "pod-2026-12-02", "2026-12-08"):
+        assert pick_track(tracks, key, "09-b.mp3", want).name == want
+    assert pick_track([P("01-a.mp3")], "pod-2026-12-01", None, want) is None   # missing: wait, never swap
+    assert pick_track(tracks, "2026-12-01", None, None) in tracks                # no fixed track: rotates
