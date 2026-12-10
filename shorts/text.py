@@ -157,7 +157,8 @@ def freebie_line(caption, link):
     for line in str(caption or "").splitlines():
         m = _FREEBIE.search(line)
         if m:
-            what = re.sub(r"[^\w\s'&,()-]+", "", m.group(1)).strip(" .,")
+            what = re.sub(r"\s*:\s*", ", ", m.group(1))        # "free guide: easy ways" -> "free guide, easy ways"
+            what = re.sub(r"[^\w\s'&,()+-]+", "", what).strip(" .,")
             what = re.split(r"\s*\(", what)[0].strip()
             what = re.sub(r"^my\b", "our", what)
             if what:
@@ -174,7 +175,8 @@ def make_description(caption, y, manifest=None):
     free = freebie_line(caption, (manifest or {}).get("freebie_link"))
     if free:
         tail.append(free)
-    if y.get("link"):
+    link = (manifest or {}).get("freebie_link") or ""
+    if y.get("link") and link.rstrip("/") != str(y["link"]).rstrip("/"):     # not twice when the freebie IS that page
         tail.append(f"Free tools and guides: {y['link']}")
     tags = hashtags(caption)[:3]
     if tags:
