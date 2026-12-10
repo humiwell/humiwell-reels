@@ -149,13 +149,31 @@
     },
     "song-2026-11-24": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-song-2026-11-24-A",
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd8112adb3c7f5b1bcd884"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Protein Everything: do you really need protein crisps?",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:55:58.754185+00:00",
       "url": "https://youtube.com/shorts/miS3Qt1j8DE",
       "variant": "A",
       "video_id": "miS3Qt1j8DE"
+    },
+    "song-2026-11-25": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-25-A",
+      "status": "uploaded",
+      "title": "Frozen Aisle: frozen veg counts towards your 5 A Day",
+      "uploaded_at": "2026-12-10T12:56:22.570230+00:00",
+      "url": "https://youtube.com/shorts/y5-d2OXUrbs",
+      "variant": "A",
+      "video_id": "y5-d2OXUrbs"
     }
   },
   "channel": {
