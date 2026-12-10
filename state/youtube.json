@@ -800,11 +800,15 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Sleep: you're ignoring your body clock",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:48:33.338040+00:00",
+      "url": "https://youtube.com/shorts/hlXaRYXQe7k",
+      "variant": "A",
+      "video_id": "hlXaRYXQe7k"
     },
     "pod-2026-12-08": {
       "attempts": 1,
