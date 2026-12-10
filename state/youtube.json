@@ -656,11 +656,17 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "423f663523bd81839889f6c6082567fc"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "5-4-3-2-1 grounding: why your mind worries when nothing's wrong",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:43:50.800118+00:00",
       "url": "https://youtube.com/shorts/w72XILZFPj8",
       "variant": "A",
