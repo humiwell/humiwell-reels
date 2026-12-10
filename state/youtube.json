@@ -60,6 +60,7 @@
     },
     "pod-2026-11-27": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-pod-2026-11-27-A",
       "status": "uploaded",
       "title": "5-4-3-2-1 grounding: why your mind worries when nothing's wrong",
