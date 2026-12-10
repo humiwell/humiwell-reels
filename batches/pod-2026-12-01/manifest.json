@@ -1,0 +1,19 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "we-are-shutting-down-60-free-tools",
+  "post_date": "2026-12-01",
+  "caption": "Comment HUMIWELL to get all 60+ of our free tools 🌿\n\nNo, we’re not shutting down. We just think you should know what you actually need before you spend money on anything.\n\nGuided meditations for when your brain won’t switch off. A protein calculator, a 30g fibre tracker, a perimenopause symptom diary, and loads of tools based on techniques used in therapy. Built with Humaira, our nutrition scientist (MSc).\n\nAll free, and you don’t need an account.\n\nSave this for the next night you can’t switch off, and send it to someone who’d use it.\n\n #anxietytips #guidedmeditation #perimenopause #UKWellness",
+  "notion_page": "https://www.notion.so/429f663523bd810d9092c6d757508f3d",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "We are shutting down (60+ free tools)",
+      "file": "2026-12-01_we-are-shutting-down-60-free-tools.mp4",
+      "length_s": 47.47
+    }
+  ],
+  "freebie_link": "https://humiwell.co.uk/tools/",
+  "instagram": "posted_by_hand"
+}
