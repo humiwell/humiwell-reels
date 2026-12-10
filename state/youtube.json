@@ -680,15 +680,34 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "423f663523bd81179ce7d3a653e3b896"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Fibre foods rated out of 10",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-10T01:45:59.413533+00:00",
       "url": "https://youtube.com/shorts/sAgsDp7oYM8",
       "variant": "A",
       "video_id": "sAgsDp7oYM8"
+    },
+    "pod-2026-12-01": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:46:30.522122+00:00",
+      "marker": "hw-pod-2026-12-01-A",
+      "music": {
+        "mode": "bed",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "We are shutting down (60+ free tools)",
+      "variant": "A"
     },
     "pod-2026-12-08": {
       "attempts": 1,
@@ -935,10 +954,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Best Before: it's about quality, not safety",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:45:34.229657+00:00",
       "url": "https://youtube.com/shorts/R_XH0HE4R94",
       "variant": "A",
