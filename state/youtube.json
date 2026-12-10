@@ -584,15 +584,35 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "42ef663523bd8179b88bf1bf087cb034"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Made of earth, made of stars",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:26:33.847569+00:00",
       "url": "https://youtube.com/shorts/EQcvBN2tPYY",
       "variant": "A",
       "video_id": "EQcvBN2tPYY"
+    },
+    "pod-2026-12-09": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:38:34.784400+00:00",
+      "marker": "hw-pod-2026-12-09-A",
+      "music": {
+        "mode": "bed",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Our grandparents moved more than us",
+      "variant": "A"
     }
   },
   "channel": {
