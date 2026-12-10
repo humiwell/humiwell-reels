@@ -41,13 +41,31 @@
     },
     "song-2026-11-17": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-song-2026-11-17-A",
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd81c1a049e211b296e4ec"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Cortisol Belly: what cortisol really is",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:53:37.188971+00:00",
       "url": "https://youtube.com/shorts/bRRRwBAy0sk",
       "variant": "A",
       "video_id": "bRRRwBAy0sk"
+    },
+    "song-2026-11-20": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-20-A",
+      "status": "uploaded",
+      "title": "Does My Brew Count? Tea, coffee and your daily drinks",
+      "uploaded_at": "2026-12-10T12:53:59.923553+00:00",
+      "url": "https://youtube.com/shorts/UMLAjlG-LM0",
+      "variant": "A",
+      "video_id": "UMLAjlG-LM0"
     }
   },
   "channel": {
