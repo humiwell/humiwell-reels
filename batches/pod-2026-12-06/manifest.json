@@ -1,0 +1,19 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "sleep-you-re-ignoring-your-body-clock",
+  "post_date": "2026-12-06",
+  "caption": "Comment SLEEP for your free bedtime calculator 🌙\n\nYou’re counting your hours of sleep. But what time are you going to bed?\n\nYour body runs on a 24-hour clock called the circadian rhythm. In a UK Biobank study of over 88,000 people, falling asleep between 10 and 11 pm was linked to the lowest risk of heart disease (European Heart Journal Digital Health, 2021).\n\nIt matters for children too. Two UK studies of 7-year-olds linked irregular bedtimes to behavioural difficulties (Pediatrics, 2013) and lower cognitive test scores (Journal of Epidemiology and Community Health, 2013).\n\nSo pick a bedtime and a wake-up time, and keep them steady. Yes, even at weekends.\n\nSave this for tonight, and send it to the person who’s still up at 1 am.\n\n#sleep #circadianrhythm #sleeptips #bodyclock #UKWellness",
+  "notion_page": "https://www.notion.so/42ef663523bd8141955acb6584e2aac0",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Sleep: you're ignoring your body clock",
+      "file": "2026-12-06_sleep-you-re-ignoring-your-body-clock.mp4",
+      "length_s": 69.83
+    }
+  ],
+  "freebie_link": "https://humiwell.co.uk/tools/sleep/",
+  "instagram": "posted_by_hand"
+}
