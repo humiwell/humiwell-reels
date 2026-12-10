@@ -1,0 +1,17 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "is-it-anxiety-or-excitement",
+  "post_date": "2026-12-16",
+  "caption": "What if the anxiety you're trying so hard to get rid of could work in your favour?\n\nFaster heart. Different breathing. Butterflies. Your body does almost the same thing before a job interview as it does on a rollercoaster. On one of them, you paid for the feeling.\n\nIn 2014, Alison Wood Brooks at Harvard Business School published a set of studies on exactly this. People who told themselves they were excited did better at public speaking and maths than people who tried to calm down. Psychologists call it cognitive reappraisal.\n\nSo before your next nervous moment, ask yourself: what if I'm actually excited about this?\n\nSave this for your next interview, and send it to someone who has a big day coming up.\n\n#Anxiety #Mindset #PublicSpeaking #MentalWellbeing #UKWellness",
+  "notion_page": "https://www.notion.so/42ef663523bd8199b3dbfaca2118000c",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Is it anxiety or excitement?",
+      "file": "2026-12-16_is-it-anxiety-or-excitement.mp4",
+      "length_s": 61.86
+    }
+  ]
+}
