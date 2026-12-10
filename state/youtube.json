@@ -608,15 +608,33 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "42ef663523bd81a5b599eaea70f159bc"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Our grandparents moved more than us",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-10T01:38:34.784400+00:00",
       "url": "https://youtube.com/shorts/f5EZmahpuAk",
       "variant": "A",
       "video_id": "f5EZmahpuAk"
+    },
+    "song-2026-11-16": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:38:46.177632+00:00",
+      "marker": "hw-song-2026-11-16-A",
+      "music": {
+        "mode": "none"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Seven Cubes: how fast a normal day hits the NHS sugar limit",
+      "variant": "A"
     }
   },
   "channel": {
