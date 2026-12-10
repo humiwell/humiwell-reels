@@ -608,11 +608,15 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Black seed: the half of the story he missed",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:42:48.494020+00:00",
+      "url": "https://youtube.com/shorts/olFzCqGVbQc",
+      "variant": "A",
+      "video_id": "olFzCqGVbQc"
     },
     "pod-2026-12-08": {
       "attempts": 1,
