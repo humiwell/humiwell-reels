@@ -2,6 +2,7 @@
   "batches": {
     "2026-11-12": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:02:41.288739+00:00",
       "marker": "hw-2026-11-12-A",
       "music": {
@@ -22,11 +23,11 @@
       "uploaded_at": "2026-12-09T23:02:41.288739+00:00",
       "url": "https://youtube.com/shorts/KCWnfa8kRBo",
       "variant": "A",
-      "video_id": "KCWnfa8kRBo",
-      "backfill": true
+      "video_id": "KCWnfa8kRBo"
     },
     "2026-11-13": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:03:13.331795+00:00",
       "marker": "hw-2026-11-13-B",
       "music": {
@@ -47,11 +48,11 @@
       "uploaded_at": "2026-12-09T23:03:13.331795+00:00",
       "url": "https://youtube.com/shorts/hVsS8DamvjA",
       "variant": "B",
-      "video_id": "hVsS8DamvjA",
-      "backfill": true
+      "video_id": "hVsS8DamvjA"
     },
     "2026-11-14": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:03:44.888118+00:00",
       "marker": "hw-2026-11-14-A",
       "music": {
@@ -72,11 +73,11 @@
       "uploaded_at": "2026-12-09T23:03:44.888118+00:00",
       "url": "https://youtube.com/shorts/n8WTIi5JwI4",
       "variant": "A",
-      "video_id": "n8WTIi5JwI4",
-      "backfill": true
+      "video_id": "n8WTIi5JwI4"
     },
     "2026-11-15": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:04:14.623466+00:00",
       "marker": "hw-2026-11-15-A",
       "music": {
@@ -97,11 +98,11 @@
       "uploaded_at": "2026-12-09T23:04:14.623466+00:00",
       "url": "https://youtube.com/shorts/p9wyXHoHAcM",
       "variant": "A",
-      "video_id": "p9wyXHoHAcM",
-      "backfill": true
+      "video_id": "p9wyXHoHAcM"
     },
     "2026-11-16": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:04:45.002267+00:00",
       "marker": "hw-2026-11-16-B",
       "music": {
@@ -122,11 +123,11 @@
       "uploaded_at": "2026-12-09T23:04:45.002267+00:00",
       "url": "https://youtube.com/shorts/AqBf6Cvd9Lo",
       "variant": "B",
-      "video_id": "AqBf6Cvd9Lo",
-      "backfill": true
+      "video_id": "AqBf6Cvd9Lo"
     },
     "2026-11-17": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:05:14.581147+00:00",
       "marker": "hw-2026-11-17-B",
       "music": {
@@ -147,11 +148,11 @@
       "uploaded_at": "2026-12-09T23:05:14.581147+00:00",
       "url": "https://youtube.com/shorts/cVoI13DvXFk",
       "variant": "B",
-      "video_id": "cVoI13DvXFk",
-      "backfill": true
+      "video_id": "cVoI13DvXFk"
     },
     "2026-11-18": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:05:44.297328+00:00",
       "marker": "hw-2026-11-18-F",
       "music": {
@@ -172,11 +173,11 @@
       "uploaded_at": "2026-12-09T23:05:44.297328+00:00",
       "url": "https://youtube.com/shorts/Xj-IkXVukdw",
       "variant": "F",
-      "video_id": "Xj-IkXVukdw",
-      "backfill": true
+      "video_id": "Xj-IkXVukdw"
     },
     "2026-11-19": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:06:14.892786+00:00",
       "marker": "hw-2026-11-19-A",
       "music": {
@@ -197,11 +198,11 @@
       "uploaded_at": "2026-12-09T23:06:14.892786+00:00",
       "url": "https://youtube.com/shorts/LbVolkN0COs",
       "variant": "A",
-      "video_id": "LbVolkN0COs",
-      "backfill": true
+      "video_id": "LbVolkN0COs"
     },
     "2026-11-20": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:06:46.402009+00:00",
       "marker": "hw-2026-11-20-E",
       "music": {
@@ -222,11 +223,11 @@
       "uploaded_at": "2026-12-09T23:06:46.402009+00:00",
       "url": "https://youtube.com/shorts/k_ezaiNKTBE",
       "variant": "E",
-      "video_id": "k_ezaiNKTBE",
-      "backfill": true
+      "video_id": "k_ezaiNKTBE"
     },
     "2026-11-21": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:35:21.941889+00:00",
       "marker": "hw-2026-11-21-C",
       "music": {
@@ -247,11 +248,11 @@
       "uploaded_at": "2026-12-09T23:35:21.941889+00:00",
       "url": "https://youtube.com/shorts/Piv9rH12XNA",
       "variant": "C",
-      "video_id": "Piv9rH12XNA",
-      "backfill": true
+      "video_id": "Piv9rH12XNA"
     },
     "2026-11-22": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:35:51.392443+00:00",
       "marker": "hw-2026-11-22-F",
       "music": {
@@ -272,11 +273,11 @@
       "uploaded_at": "2026-12-09T23:35:51.392443+00:00",
       "url": "https://youtube.com/shorts/6KeXg4H-ALs",
       "variant": "F",
-      "video_id": "6KeXg4H-ALs",
-      "backfill": true
+      "video_id": "6KeXg4H-ALs"
     },
     "2026-11-23": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:36:22.202345+00:00",
       "marker": "hw-2026-11-23-G",
       "music": {
@@ -297,11 +298,11 @@
       "uploaded_at": "2026-12-09T23:36:22.202345+00:00",
       "url": "https://youtube.com/shorts/CJ1Rcu50BnQ",
       "variant": "G",
-      "video_id": "CJ1Rcu50BnQ",
-      "backfill": true
+      "video_id": "CJ1Rcu50BnQ"
     },
     "2026-11-24": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:36:53.304092+00:00",
       "marker": "hw-2026-11-24-F",
       "music": {
@@ -322,11 +323,11 @@
       "uploaded_at": "2026-12-09T23:36:53.304092+00:00",
       "url": "https://youtube.com/shorts/-yoPYZvmR3I",
       "variant": "F",
-      "video_id": "-yoPYZvmR3I",
-      "backfill": true
+      "video_id": "-yoPYZvmR3I"
     },
     "2026-11-25": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:37:24.681111+00:00",
       "marker": "hw-2026-11-25-A",
       "music": {
@@ -347,11 +348,11 @@
       "uploaded_at": "2026-12-09T23:37:24.681111+00:00",
       "url": "https://youtube.com/shorts/RL9EUQBvkG0",
       "variant": "A",
-      "video_id": "RL9EUQBvkG0",
-      "backfill": true
+      "video_id": "RL9EUQBvkG0"
     },
     "2026-11-26": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:37:54.957890+00:00",
       "marker": "hw-2026-11-26-B",
       "music": {
@@ -372,11 +373,11 @@
       "uploaded_at": "2026-12-09T23:37:54.957890+00:00",
       "url": "https://youtube.com/shorts/PS47chQVjbo",
       "variant": "B",
-      "video_id": "PS47chQVjbo",
-      "backfill": true
+      "video_id": "PS47chQVjbo"
     },
     "2026-11-28": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:38:26.148619+00:00",
       "marker": "hw-2026-11-28-G",
       "music": {
@@ -397,11 +398,11 @@
       "uploaded_at": "2026-12-09T23:38:26.148619+00:00",
       "url": "https://youtube.com/shorts/2n0N_0RQc8c",
       "variant": "G",
-      "video_id": "2n0N_0RQc8c",
-      "backfill": true
+      "video_id": "2n0N_0RQc8c"
     },
     "2026-11-29": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:38:57.183164+00:00",
       "marker": "hw-2026-11-29-F",
       "music": {
@@ -422,11 +423,11 @@
       "uploaded_at": "2026-12-09T23:38:57.183164+00:00",
       "url": "https://youtube.com/shorts/ma-95--kp80",
       "variant": "F",
-      "video_id": "ma-95--kp80",
-      "backfill": true
+      "video_id": "ma-95--kp80"
     },
     "2026-11-30": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:39:28.078061+00:00",
       "marker": "hw-2026-11-30-D",
       "music": {
@@ -447,11 +448,11 @@
       "uploaded_at": "2026-12-09T23:39:28.078061+00:00",
       "url": "https://youtube.com/shorts/goqADQxivAc",
       "variant": "D",
-      "video_id": "goqADQxivAc",
-      "backfill": true
+      "video_id": "goqADQxivAc"
     },
     "2026-12-01": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T22:55:41.128273+00:00",
       "marker": "hw-2026-12-01-F",
       "music": {
@@ -472,11 +473,11 @@
       "uploaded_at": "2026-12-09T22:55:41.128273+00:00",
       "url": "https://youtube.com/shorts/xegNzTyIh0o",
       "variant": "F",
-      "video_id": "xegNzTyIh0o",
-      "backfill": true
+      "video_id": "xegNzTyIh0o"
     },
     "2026-12-02": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:39:57.784754+00:00",
       "marker": "hw-2026-12-02-F",
       "music": {
@@ -497,11 +498,11 @@
       "uploaded_at": "2026-12-09T23:39:57.784754+00:00",
       "url": "https://youtube.com/shorts/F54ltHp44QU",
       "variant": "F",
-      "video_id": "F54ltHp44QU",
-      "backfill": true
+      "video_id": "F54ltHp44QU"
     },
     "2026-12-03": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:40:27.808755+00:00",
       "marker": "hw-2026-12-03-H",
       "music": {
@@ -522,11 +523,11 @@
       "uploaded_at": "2026-12-09T23:40:27.808755+00:00",
       "url": "https://youtube.com/shorts/c6lUiWae_yY",
       "variant": "H",
-      "video_id": "c6lUiWae_yY",
-      "backfill": true
+      "video_id": "c6lUiWae_yY"
     },
     "2026-12-04": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:40:58.369592+00:00",
       "marker": "hw-2026-12-04-A",
       "music": {
@@ -547,11 +548,11 @@
       "uploaded_at": "2026-12-09T23:40:58.369592+00:00",
       "url": "https://youtube.com/shorts/p87JGSLWgFQ",
       "variant": "A",
-      "video_id": "p87JGSLWgFQ",
-      "backfill": true
+      "video_id": "p87JGSLWgFQ"
     },
     "2026-12-05": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:41:28.401454+00:00",
       "marker": "hw-2026-12-05-B",
       "music": {
@@ -572,11 +573,11 @@
       "uploaded_at": "2026-12-09T23:41:28.401454+00:00",
       "url": "https://youtube.com/shorts/iZtCiXmuQl8",
       "variant": "B",
-      "video_id": "iZtCiXmuQl8",
-      "backfill": true
+      "video_id": "iZtCiXmuQl8"
     },
     "2026-12-06": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-09T23:41:58.089039+00:00",
       "marker": "hw-2026-12-06-F",
       "music": {
@@ -597,11 +598,12 @@
       "uploaded_at": "2026-12-09T23:41:58.089039+00:00",
       "url": "https://youtube.com/shorts/67e1r58pu-g",
       "variant": "F",
-      "video_id": "67e1r58pu-g",
-      "backfill": true
+      "video_id": "67e1r58pu-g"
     },
     "pod-2026-11-22": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:40:59.117075+00:00",
       "marker": "hw-pod-2026-11-22-A",
       "music": {
@@ -622,12 +624,12 @@
       "uploaded_at": "2026-12-10T12:55:09.169888+00:00",
       "url": "https://youtube.com/shorts/8A6G6U8GKGI",
       "variant": "A",
-      "video_id": "8A6G6U8GKGI",
-      "adopted": true,
-      "backfill": true
+      "video_id": "8A6G6U8GKGI"
     },
     "pod-2026-11-25": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:42:48.494020+00:00",
       "marker": "hw-pod-2026-11-25-A",
       "music": {
@@ -648,12 +650,12 @@
       "uploaded_at": "2026-12-10T12:56:45.472444+00:00",
       "url": "https://youtube.com/shorts/olFzCqGVbQc",
       "variant": "A",
-      "video_id": "olFzCqGVbQc",
-      "adopted": true,
-      "backfill": true
+      "video_id": "olFzCqGVbQc"
     },
     "pod-2026-11-26": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:43:18.773546+00:00",
       "marker": "hw-pod-2026-11-26-A",
       "music": {
@@ -674,12 +676,12 @@
       "uploaded_at": "2026-12-10T12:57:11.760648+00:00",
       "url": "https://youtube.com/shorts/ksp_Id8Ht1A",
       "variant": "A",
-      "video_id": "ksp_Id8Ht1A",
-      "adopted": true,
-      "backfill": true
+      "video_id": "ksp_Id8Ht1A"
     },
     "pod-2026-11-27": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:43:50.800118+00:00",
       "marker": "hw-pod-2026-11-27-A",
       "music": {
@@ -700,12 +702,11 @@
       "uploaded_at": "2026-12-10T12:57:38.310540+00:00",
       "url": "https://youtube.com/shorts/w72XILZFPj8",
       "variant": "A",
-      "video_id": "w72XILZFPj8",
-      "adopted": true,
-      "backfill": true
+      "video_id": "w72XILZFPj8"
     },
     "pod-2026-11-29": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:45:59.413533+00:00",
       "marker": "hw-pod-2026-11-29-A",
       "music": {
@@ -726,11 +727,11 @@
       "uploaded_at": "2026-12-10T01:45:59.413533+00:00",
       "url": "https://youtube.com/shorts/sAgsDp7oYM8",
       "variant": "A",
-      "video_id": "sAgsDp7oYM8",
-      "backfill": true
+      "video_id": "sAgsDp7oYM8"
     },
     "pod-2026-12-01": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:46:30.522122+00:00",
       "marker": "hw-pod-2026-12-01-A",
       "music": {
@@ -751,11 +752,11 @@
       "uploaded_at": "2026-12-10T01:46:30.522122+00:00",
       "url": "https://youtube.com/shorts/OJ_DlTURL0M",
       "variant": "A",
-      "video_id": "OJ_DlTURL0M",
-      "backfill": true
+      "video_id": "OJ_DlTURL0M"
     },
     "pod-2026-12-01-2": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:47:00.830129+00:00",
       "marker": "hw-pod-2026-12-01-2-A",
       "music": {
@@ -776,11 +777,11 @@
       "uploaded_at": "2026-12-10T01:47:00.830129+00:00",
       "url": "https://youtube.com/shorts/Ai_78858FTo",
       "variant": "A",
-      "video_id": "Ai_78858FTo",
-      "backfill": true
+      "video_id": "Ai_78858FTo"
     },
     "pod-2026-12-03": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:47:32.207864+00:00",
       "marker": "hw-pod-2026-12-03-A",
       "music": {
@@ -801,11 +802,11 @@
       "uploaded_at": "2026-12-10T01:47:32.207864+00:00",
       "url": "https://youtube.com/shorts/V_XZdlTIft4",
       "variant": "A",
-      "video_id": "V_XZdlTIft4",
-      "backfill": true
+      "video_id": "V_XZdlTIft4"
     },
     "pod-2026-12-05": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:48:02.685525+00:00",
       "marker": "hw-pod-2026-12-05-A",
       "music": {
@@ -826,11 +827,11 @@
       "uploaded_at": "2026-12-10T01:48:02.685525+00:00",
       "url": "https://youtube.com/shorts/ucS2pNSVyuc",
       "variant": "A",
-      "video_id": "ucS2pNSVyuc",
-      "backfill": true
+      "video_id": "ucS2pNSVyuc"
     },
     "pod-2026-12-06": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:48:33.338040+00:00",
       "marker": "hw-pod-2026-12-06-A",
       "music": {
@@ -851,11 +852,12 @@
       "uploaded_at": "2026-12-10T01:48:33.338040+00:00",
       "url": "https://youtube.com/shorts/hlXaRYXQe7k",
       "variant": "A",
-      "video_id": "hlXaRYXQe7k",
-      "backfill": true
+      "video_id": "hlXaRYXQe7k"
     },
     "pod-2026-12-08": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:26:33.847569+00:00",
       "marker": "hw-pod-2026-12-08-A",
       "music": {
@@ -876,12 +878,11 @@
       "uploaded_at": "2026-12-10T12:53:07.171070+00:00",
       "url": "https://youtube.com/shorts/EQcvBN2tPYY",
       "variant": "A",
-      "video_id": "EQcvBN2tPYY",
-      "adopted": true,
-      "backfill": true
+      "video_id": "EQcvBN2tPYY"
     },
     "pod-2026-12-09": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:38:34.784400+00:00",
       "marker": "hw-pod-2026-12-09-A",
       "music": {
@@ -902,11 +903,26 @@
       "uploaded_at": "2026-12-10T01:38:34.784400+00:00",
       "url": "https://youtube.com/shorts/f5EZmahpuAk",
       "variant": "A",
-      "video_id": "f5EZmahpuAk",
-      "backfill": true
+      "video_id": "f5EZmahpuAk"
+    },
+    "pod-2026-12-10": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T13:01:40.707597+00:00",
+      "marker": "hw-pod-2026-12-10-A",
+      "music": {
+        "mode": "bed",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Manifestation and the yellow cars",
+      "variant": "A"
     },
     "song-2026-11-16": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:38:46.177632+00:00",
       "marker": "hw-song-2026-11-16-A",
       "music": {
@@ -926,12 +942,12 @@
       "uploaded_at": "2026-12-10T12:53:14.267155+00:00",
       "url": "https://youtube.com/shorts/hEhVc-0cvyM",
       "variant": "A",
-      "video_id": "hEhVc-0cvyM",
-      "adopted": true,
-      "backfill": true
+      "video_id": "hEhVc-0cvyM"
     },
     "song-2026-11-17": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:39:14.237271+00:00",
       "marker": "hw-song-2026-11-17-A",
       "music": {
@@ -951,12 +967,12 @@
       "uploaded_at": "2026-12-10T12:53:37.188971+00:00",
       "url": "https://youtube.com/shorts/bRRRwBAy0sk",
       "variant": "A",
-      "video_id": "bRRRwBAy0sk",
-      "adopted": true,
-      "backfill": true
+      "video_id": "bRRRwBAy0sk"
     },
     "song-2026-11-20": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:39:40.223902+00:00",
       "marker": "hw-song-2026-11-20-A",
       "music": {
@@ -976,12 +992,12 @@
       "uploaded_at": "2026-12-10T12:53:59.923553+00:00",
       "url": "https://youtube.com/shorts/UMLAjlG-LM0",
       "variant": "A",
-      "video_id": "UMLAjlG-LM0",
-      "adopted": true,
-      "backfill": true
+      "video_id": "UMLAjlG-LM0"
     },
     "song-2026-11-20-2": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:40:06.505963+00:00",
       "marker": "hw-song-2026-11-20-2-A",
       "music": {
@@ -1001,12 +1017,12 @@
       "uploaded_at": "2026-12-10T12:54:22.927271+00:00",
       "url": "https://youtube.com/shorts/BVWA_E0oRtg",
       "variant": "A",
-      "video_id": "BVWA_E0oRtg",
-      "adopted": true,
-      "backfill": true
+      "video_id": "BVWA_E0oRtg"
     },
     "song-2026-11-22": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:40:33.120502+00:00",
       "marker": "hw-song-2026-11-22-A",
       "music": {
@@ -1026,12 +1042,12 @@
       "uploaded_at": "2026-12-10T12:54:46.106302+00:00",
       "url": "https://youtube.com/shorts/XusH15eItFY",
       "variant": "A",
-      "video_id": "XusH15eItFY",
-      "adopted": true,
-      "backfill": true
+      "video_id": "XusH15eItFY"
     },
     "song-2026-11-23": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:41:29.055714+00:00",
       "marker": "hw-song-2026-11-23-A",
       "music": {
@@ -1051,12 +1067,12 @@
       "uploaded_at": "2026-12-10T12:55:35.451879+00:00",
       "url": "https://youtube.com/shorts/i9UsWbZHMfk",
       "variant": "A",
-      "video_id": "i9UsWbZHMfk",
-      "adopted": true,
-      "backfill": true
+      "video_id": "i9UsWbZHMfk"
     },
     "song-2026-11-24": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:41:55.627501+00:00",
       "marker": "hw-song-2026-11-24-A",
       "music": {
@@ -1076,12 +1092,12 @@
       "uploaded_at": "2026-12-10T12:55:58.754185+00:00",
       "url": "https://youtube.com/shorts/miS3Qt1j8DE",
       "variant": "A",
-      "video_id": "miS3Qt1j8DE",
-      "adopted": true,
-      "backfill": true
+      "video_id": "miS3Qt1j8DE"
     },
     "song-2026-11-25": {
+      "adopted": true,
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:42:22.437581+00:00",
       "marker": "hw-song-2026-11-25-A",
       "music": {
@@ -1101,12 +1117,11 @@
       "uploaded_at": "2026-12-10T12:56:22.570230+00:00",
       "url": "https://youtube.com/shorts/y5-d2OXUrbs",
       "variant": "A",
-      "video_id": "y5-d2OXUrbs",
-      "adopted": true,
-      "backfill": true
+      "video_id": "y5-d2OXUrbs"
     },
     "song-2026-11-29": {
       "attempts": 1,
+      "backfill": true,
       "claimed_at": "2026-12-10T01:45:34.229657+00:00",
       "marker": "hw-song-2026-11-29-A",
       "music": {
@@ -1126,8 +1141,7 @@
       "uploaded_at": "2026-12-10T01:45:34.229657+00:00",
       "url": "https://youtube.com/shorts/R_XH0HE4R94",
       "variant": "A",
-      "video_id": "R_XH0HE4R94",
-      "backfill": true
+      "video_id": "R_XH0HE4R94"
     }
   },
   "channel": {
