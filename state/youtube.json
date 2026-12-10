@@ -614,10 +614,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Our grandparents moved more than us",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:38:34.784400+00:00",
       "url": "https://youtube.com/shorts/f5EZmahpuAk",
       "variant": "A",
@@ -630,15 +631,34 @@
       "music": {
         "mode": "none"
       },
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd8153a0b6e2b5e033c030"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Seven Cubes: how fast a normal day hits the NHS sugar limit",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:38:46.177632+00:00",
       "url": "https://youtube.com/shorts/hEhVc-0cvyM",
       "variant": "A",
       "video_id": "hEhVc-0cvyM"
+    },
+    "song-2026-11-17": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:39:14.237271+00:00",
+      "marker": "hw-song-2026-11-17-A",
+      "music": {
+        "mode": "none"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Cortisol Belly: what cortisol really is",
+      "variant": "A"
     }
   },
   "channel": {
