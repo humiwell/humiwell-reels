@@ -293,6 +293,13 @@ class Robot:
 
     def _upload(self, d, L, mode, track):
         m = self.manifests[d.key]
+        # Podcasts: Instagram posted the caption from Notion (it may have been edited after the video was sent),
+        # and the Notion freebie link replaces the "Comment WORD" line on YouTube.
+        ig_day = (self.ig_state.get("days") or {}).get(d.key) or {}
+        if ig_day.get("caption"):
+            m = dict(m, caption=ig_day["caption"])
+        if ig_day.get("freebie_link") and not m.get("freebie_link"):
+            m = dict(m, freebie_link=ig_day["freebie_link"])
         meta = text.build(m, d.variant, self.y, d.key)
         v = next(x for x in m["variants"] if x["id"] == d.variant)
         url = video_url(dict(self.cfg, hosting="release"), d.key, v["file"])

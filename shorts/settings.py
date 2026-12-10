@@ -6,7 +6,7 @@ import re
 from reels.common import load_config
 
 # Each kind of batch (reels.common.KINDS) has its own block under youtube:.
-LANE_KEYS = {"broll": "broll", "talking-head": "talking_head", "song": "song"}
+LANE_KEYS = {"broll": "broll", "talking-head": "talking_head", "song": "song", "podcast": "podcast"}
 
 DEFAULTS = {
     "enabled": True,
@@ -31,6 +31,7 @@ DEFAULTS = {
     "broll": {"enabled": True, "slot": "18:00", "pick": "winner", "music": "add"},
     "talking_head": {"enabled": True, "slot": "12:30", "pick": "winner", "music": "bed", "bed_volume": 0.10},
     "song": {"enabled": True, "slot": "19:15", "pick": "A", "music": "none", "synthetic": True},
+    "podcast": {"enabled": True, "slot": "12:15", "pick": "A", "music": "bed", "bed_volume": 0.10},
     "music": {"repo": "humiwell/humiwell-music", "local_dir": "", "lufs": -14, "fade_in": 0.3, "fade_out": 0.8},
 }
 

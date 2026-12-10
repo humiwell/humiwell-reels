@@ -5,6 +5,7 @@ ONE Short per batch, never all the hook versions, and only a version Instagram r
   results are written (trial + 3, 17:00). No results by trial + fallback_after_days: the first posted version.
 - Talking head: the same, results at trial + 2 17:00, so it goes at 12:30 on trial + 3.
 - Song: version A, at 19:15 on the trial date, once Instagram has posted it.
+- Podcast: its only version (A), at 12:15 on its date, once Instagram has posted it at 11:45.
 A batch is never due before its lane's slot time on the day, so uploads land at the same time each day.
 """
 import json
@@ -17,8 +18,8 @@ from reels.results import issue_due
 
 from .settings import lane_settings
 
-KIND_ORDER = {"broll": 0, "talking-head": 1, "song": 2}
-LANE_NAMES = {"broll": "B-roll", "talking-head": "talking head", "song": "song"}
+KIND_ORDER = {"broll": 0, "talking-head": 1, "song": 2, "podcast": 3}
+LANE_NAMES = {"broll": "B-roll", "talking-head": "talking head", "song": "song", "podcast": "podcast"}
 
 
 @dataclass

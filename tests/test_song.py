@@ -27,6 +27,8 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setattr(results, "ROOT", tmp_path)
     monkeypatch.delenv("GITHUB_TOKEN", raising=False)
     cfg = load_config()
+    # These lanes were switched off on 10 Dec 2026; the tests still cover them.
+    cfg["song"]["enabled"] = cfg["talking_head"]["enabled"] = True
     cfg["dry_run"] = False
     cfg["audio"]["block_ids"] = ["111"]
     # The tests check the full 4-version talking-head day, whatever the live slot count is.

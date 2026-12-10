@@ -146,12 +146,34 @@ def hashtags(caption):
     return out
 
 
+_FREEBIE = re.compile(r"[Cc]omment\s+[\"'“‘]?[A-Z0-9]{2,}[\"'”’]?\s+(?:and I'll send you|for|to get)\s+(.+)")
+
+
+def freebie_line(caption, link):
+    """On YouTube the comment-to-DM bot doesn't work, so "Comment WAIST for your free waist check" becomes
+    "Get your free waist check: <link>" (the freebie link from the manifest or Notion)."""
+    if not link:
+        return None
+    for line in str(caption or "").splitlines():
+        m = _FREEBIE.search(line)
+        if m:
+            what = re.sub(r"[^\w\s'&,()-]+", "", m.group(1)).strip(" .,")
+            what = re.split(r"\s*\(", what)[0].strip()
+            what = re.sub(r"^my\b", "our", what)
+            if what:
+                return f"Get {what}: {link}"
+    return f"Free tool from this video: {link}"
+
+
 def make_description(caption, y, manifest=None):
     yt = (manifest or {}).get("youtube") or {}
     if yt.get("description"):
         return clean(yt["description"]).strip()[:DESCRIPTION_MAX]
     body = strip_instagram_lines(caption)
     tail = []
+    free = freebie_line(caption, (manifest or {}).get("freebie_link"))
+    if free:
+        tail.append(free)
     if y.get("link"):
         tail.append(f"Free tools and guides: {y['link']}")
     tags = hashtags(caption)[:3]

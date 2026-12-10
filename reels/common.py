@@ -69,10 +69,14 @@ REQUIRED_VARIANT_KEYS = ("id", "lever", "hook", "file", "length_s")
 #   broll         batches/YYYY-MM-DD/        silent B-roll list reels, 8 hooks (the original robot)
 #   talking-head  batches/th-YYYY-MM-DD/     talking-head reels with voice, 4 hooks
 #   song          batches/song-YYYY-MM-DD/   song reels: one version, the song is the only sound
-KINDS = ("broll", "talking-head", "song")
+#   podcast       batches/pod-YYYY-MM-DD/    podcast reels (from 10 Dec 2026): one version, straight to the
+#                                            main feed (not a trial) with a quiet track under the voice,
+#                                            and only if its Notion row says Approved
+KINDS = ("broll", "talking-head", "song", "podcast")
 TH_PREFIX = "th-"
 SONG_PREFIX = "song-"
-PREFIXES = {"broll": "", "talking-head": TH_PREFIX, "song": SONG_PREFIX}
+POD_PREFIX = "pod-"
+PREFIXES = {"broll": "", "talking-head": TH_PREFIX, "song": SONG_PREFIX, "podcast": POD_PREFIX}
 
 
 def batch_kind(m):
@@ -87,12 +91,14 @@ def batch_key(m):
 def key_kind(key):
     if key.startswith(SONG_PREFIX):
         return "song"
+    if key.startswith(POD_PREFIX):
+        return "podcast"
     return "talking-head" if key.startswith(TH_PREFIX) else "broll"
 
 
 def key_date(key):
     """The trial date of a batch key: 'song-2026-11-16', 'th-2026-11-16' and '2026-11-16' all give '2026-11-16'."""
-    for prefix in (SONG_PREFIX, TH_PREFIX):
+    for prefix in (SONG_PREFIX, TH_PREFIX, POD_PREFIX):
         if key.startswith(prefix):
             return key[len(prefix):]
     return key
@@ -118,6 +124,19 @@ def lane(cfg, kind):
                 "video_volume": 100,
                 "issue_days_after": int(so.get("issue_days_after", 2)),
                 "audio": False}
+    if kind == "podcast":
+        po = cfg.get("podcast") or {}
+        return {"enabled": po.get("enabled", True),
+                "slots": po.get("slots", ["11:45"]),
+                "audio_volume": int(po.get("audio_volume", 12)),
+                "video_volume": int(po.get("video_volume", 100)),
+                "issue_days_after": int(po.get("issue_days_after", 2)),
+                "audio": True,
+                # Straight to the main feed, not a trial reel.
+                "feed": True,
+                # The only tracks a podcast may use (Instagram's own ids), rotated by date.
+                "audio_ids": [str(x) for x in (po.get("audio_ids") or []) if str(x).strip()],
+                "needs_approval": po.get("needs_approval", True)}
     th = cfg.get("talking_head") or {}
     return {"enabled": th.get("enabled", True),
             "slots": th.get("slots", []),
@@ -192,6 +211,8 @@ def check_manifest(m, folder_name):
         raise ValueError(f"folder should be {batch_key(m)} for this post_date and kind, not {folder_name}")
     if not 1 <= len(m["variants"]) <= 8:
         raise ValueError("needs 1 to 8 variants")
+    if batch_kind(m) == "podcast" and len(m["variants"]) != 1:
+        raise ValueError("a podcast batch has exactly one version")
     if batch_kind(m) == "song":
         if len(m["variants"]) != 1:
             raise ValueError("a song batch has exactly one version")

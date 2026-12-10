@@ -82,7 +82,8 @@ audio:
 # Talking-head reels (batches/th-YYYY-MM-DD/): 4 hook versions with the speaker's voice.
 # They post in their own slots, so B-roll timing does not change.
 talking_head:
-  enabled: true
+  # Off since 10 Dec 2026: Sajjad now makes only B-roll and podcasts.
+  enabled: false
   # Cut to 2 a day on 17 Nov 2026 to stay under Instagram's trial reel cap (8 B-roll + 2 = 10 a day).
   slots: ["13:00", "18:00"]
   # One trending instrumental track for all 4 versions, quiet under the voice (1 to 100). 12 approved 16 Nov 2026.
@@ -95,10 +96,28 @@ talking_head:
 # Song reels (batches/song-YYYY-MM-DD/): ONE version a day, lip-synced to our own AI song.
 # The song in the video is the only sound: the robot never adds a track and keeps the video's volume.
 song:
-  enabled: true
+  # Off since 10 Dec 2026: songs stopped (podcasts took their place).
+  enabled: false
   slots: ["18:30"]
   # Scorecard issue this many days after the trial date (at results: issue_time).
   issue_days_after: 2
+
+# Podcast reels (batches/pod-YYYY-MM-DD/, from 10 Dec 2026): ONE version on its Notion date, straight to the
+# main feed (not a trial reel). Before posting, the robot reads the Podcasts row in Notion: it posts only if
+# Status is Approved (or Scheduled), uses the caption written on the page, then sets the row to Posted.
+# Not approved by the end of the day = not posted (an issue says so). Send a podcast with tools/send_podcast.py.
+podcast:
+  enabled: true
+  slots: ["11:45"]
+  # Instagram track ids (the robot's own ids). Pearl of Wisdom (Lyle Workman), picked by Sajjad on 10 Dec 2026:
+  #   https://www.instagram.com/reels/audio/373762533071591/
+  # Add more ids to rotate them by date. His usual "Trust The Process" (slowheal0) is not in the robot's library.
+  audio_ids: ["373762533071591"]
+  # Quiet under the voice, like the talking heads (1 to 100), and the voice at full volume.
+  audio_volume: 12
+  video_volume: 100
+  # true = only post when the Notion row says Approved.
+  needs_approval: true
 
 results:
   # The winner issue opens at this UK time, this many days after the trial date
@@ -128,6 +147,9 @@ notion:
     days_after_trial: 0
   song:
     data_source: "41bf6635-23bd-8168-aac1-000b28cdafb6"   # Songs
+    days_after_trial: 0
+  podcast:
+    data_source: "421f6635-23bd-81ba-90b6-000bf292bde7"   # Podcasts
     days_after_trial: 0
 
 token:
@@ -189,8 +211,11 @@ youtube:
   # Each lane: slot = UK upload time. pick = winner (from the Instagram results) or one version letter.
   # music = add (music only, for silent B-roll) | bed (quiet music under the voice) | none (upload as it is).
   broll:        {enabled: true, slot: "18:00", pick: winner, music: add}
-  talking_head: {enabled: true, slot: "12:30", pick: winner, music: bed, bed_volume: 0.10}
-  song:         {enabled: true, slot: "19:15", pick: A, music: none, synthetic: true}
+  talking_head: {enabled: false, slot: "12:30", pick: winner, music: bed, bed_volume: 0.10}
+  song:         {enabled: false, slot: "19:15", pick: A, music: none, synthetic: true}
+  # Podcast: the same video Instagram posted at 11:45, with a quiet calm track from our music repo under the
+  # voice (Instagram's music can't be used on YouTube). "Comment WORD for ..." becomes "Get ...: <freebie link>".
+  podcast:      {enabled: true, slot: "12:15", pick: A, music: bed, bed_volume: 0.10}
   # Music comes only from our own private repo of tracks (needs the YT_MUSIC_REPO_TOKEN secret),
   # or from local_dir on a laptop for testing. Loudness target in LUFS, fades in seconds.
   music: {repo: "humiwell/humiwell-music", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}

@@ -92,8 +92,9 @@ def run(cfg, state, graph, manifests, now, log=print):
             log(f"  could not read insights yet: {e}")
             continue
         write_report(d, report)
-        title, body = issue_text(report)
-        open_issue(title, body, dry, labels=("robot", "results"))
+        if key_kind(d) != "podcast":   # podcasts go straight to the feed: nothing to decide, so no issue
+            title, body = issue_text(report)
+            open_issue(title, body, dry, labels=("robot", "results"))
         day["results_done"] = True
         save_state(state)
 

@@ -23,7 +23,7 @@ API = "https://api.notion.com/v1"
 VERSION = "2025-09-03"
 # When a date has more than one row, these statuses mark the one the robot is posting.
 LIVE_STATUSES = ("Approved", "Scheduled", "Posted", "Hooks approved")
-LANE_KEYS = {"broll": "broll", "talking-head": "talking_head", "song": "song"}
+LANE_KEYS = {"broll": "broll", "talking-head": "talking_head", "song": "song", "podcast": "podcast"}
 
 
 class NotionError(Exception):
@@ -59,6 +59,17 @@ class Notion:
     def page(self, page_id):
         return self._call("GET", f"pages/{page_id}")
 
+    def blocks(self, block_id):
+        out, cursor = [], None
+        for _ in range(5):
+            q = f"blocks/{block_id}/children?page_size=100" + (f"&start_cursor={cursor}" if cursor else "")
+            body = self._call("GET", q)
+            out += body.get("results", [])
+            cursor = body.get("next_cursor")
+            if not body.get("has_more") or not cursor:
+                break
+        return out
+
     def update(self, page_id, properties):
         return self._call("PATCH", f"pages/{page_id}", {"properties": properties})
 
@@ -74,6 +85,25 @@ def page_id(text):
     found = re.findall(r"(?<![0-9a-fA-F])([0-9a-fA-F]{8}-?[0-9a-fA-F]{4}-?[0-9a-fA-F]{4}-?[0-9a-fA-F]{4}-?"
                        r"[0-9a-fA-F]{12})(?![0-9a-fA-F])", str(text or ""))
     return found[-1].replace("-", "").lower() if found else None
+
+
+def _plain(block):
+    data = block.get(block.get("type", ""), {}) or {}
+    return "".join(t.get("plain_text", "") for t in data.get("rich_text", []))
+
+
+def page_caption(client, page_id):
+    """The Instagram caption written on a podcast page: the first code block under a "Caption" heading."""
+    seen_heading = False
+    for b in client.blocks(page_id):
+        t = b.get("type", "")
+        if t.startswith("heading_"):
+            if seen_heading:
+                return None
+            seen_heading = "caption" in _plain(b).lower() and "youtube" not in _plain(b).lower()
+        elif seen_heading and t == "code":
+            return _plain(b).strip() or None
+    return None
 
 
 def _status_of(page):

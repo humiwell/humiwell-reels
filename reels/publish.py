@@ -51,7 +51,15 @@ def choose_audio(cfg, graph, post_date, log=print, refused=(), manifest=None, ki
     if not a.get("enabled", True):
         return {"id": None, "note": "audio turned off in config"}
     manifest = manifest or {}
-    approved = [str(x) for x in (a.get("approved_ids") or []) if str(x).strip()] if kind == "broll" else []
+    if kind == "broll":
+        approved = [str(x) for x in (a.get("approved_ids") or []) if str(x).strip()]
+    elif kind == "podcast":
+        # Podcasts only ever use podcast.audio_ids (Pearl of Wisdom, picked by Sajjad on 10 Dec 2026).
+        approved = lane(cfg, "podcast")["audio_ids"]
+        if not approved:
+            return {"id": None, "note": "no track set in podcast: audio_ids"}
+    else:
+        approved = []
     by_date = {str(k): str(v) for k, v in (a.get("pin_by_date") or {}).items()}
     pins = [(by_date.get(post_date), "pinned for this day in config", ""),
             (str(manifest.get("audio_id") or ""), "set in manifest", manifest.get("audio_title") or ""),
@@ -113,7 +121,69 @@ def _retry_key(kind):
     return {"broll": "audio_retry_after", "talking-head": "th_audio_retry_after"}.get(kind, f"{kind}_audio_retry_after")
 
 
-LANE_TAGS = {"broll": "", "talking-head": "[talking head] ", "song": "[song] "}
+LANE_TAGS = {"broll": "", "talking-head": "[talking head] ", "song": "[song] ", "podcast": "[podcast] "}
+APPROVED = ("Approved", "Scheduled")
+
+
+def podcast_gate(cfg, state, day, d, now, log=print, client=None, manifest=None):
+    """A podcast goes out only on its own date and only if its Notion row says Approved (or Scheduled).
+
+    Returns "ok" (post it) or "waiting" (not now). On "ok" the day keeps the Notion caption (so edits made in
+    Notion after the video was sent still count) and the freebie link, for the YouTube description too.
+    A row already set to Posted means it went out by hand, so the robot never posts it again."""
+    from . import notion as N
+    dry = cfg.get("dry_run", True)
+    today = now.astimezone(local_tz(cfg)).date().isoformat()
+    open_ids = [i for i, v in day["variants"].items() if v["status"] in OPEN]
+    if key_date(d) < today:
+        for i in open_ids:
+            day["variants"][i].update(status="skipped", skip_reason="not approved on its date")
+        open_issue(f"Podcast {key_date(d)} was not posted",
+                   f"The podcast '{day['reel']}' was due at 11:45 on {key_date(d)} but its Notion row was not "
+                   "Approved that day, so the robot did not post it. To post it on another day, send it to the "
+                   "robot again with the new date.", dry)
+        return "waiting"
+    lane_cfg = (cfg.get("notion") or {}).get("podcast") or {}
+    client = client if client is not None else N.make_client()
+    if client is None or not lane_cfg.get("data_source"):
+        if dry:
+            log(f"[podcast] (dry run) would check that the Notion row for {d} is Approved")
+            return "ok"
+        log(f"[podcast] {d}: can't read Notion (NOTION_TOKEN or notion: podcast missing), so not posting.")
+        open_issue("Podcast robot can't read Notion",
+                   "The podcast lane only posts a podcast whose Notion row says Approved, and the robot could not "
+                   "read the Podcasts database (NOTION_TOKEN secret or notion: podcast: data_source missing).", dry)
+        return "waiting"
+    try:
+        rec = day.setdefault("notion", {})
+        if not rec.get("page"):
+            rec["page"] = N.find_row(client, lane_cfg, d, manifest)
+        page = client.page(rec["page"])
+        status = N._status_of(page)
+        if status == (cfg.get("notion") or {}).get("posted_status", "Posted"):
+            for i in open_ids:
+                day["variants"][i].update(status="skipped", skip_reason="already posted (Notion says Posted)")
+            log(f"[podcast] {d}: Notion says Posted already (posted by hand?), so the robot leaves it.")
+            return "waiting"
+        if status not in APPROVED:
+            log(f"[podcast] {d}: Notion status is {status!r}, not Approved. Not posting.")
+            open_issue(f"Podcast {key_date(d)} is waiting for approval",
+                       f"'{day['reel']}' is due at 11:45 today but its Notion row says **{status}**. Set it to "
+                       "**Approved** and the robot posts it within about 5 minutes (today only). "
+                       f"Row: https://www.notion.so/{rec['page']}", dry)
+            return "waiting"
+        caption = N.page_caption(client, rec["page"])
+        if caption and len(caption) <= 2200:
+            day["caption"] = caption
+        link = ((page.get("properties") or {}).get("Freebie link") or {}).get("url")
+        if link:
+            day["freebie_link"] = link
+        log(f"[podcast] {d}: Notion says {status}. Caption from "
+            f"{'Notion' if day.get('caption') else 'the manifest'}.")
+        return "ok"
+    except Exception as e:  # noqa: BLE001 - never post on a failed check
+        log(f"[podcast] {d}: could not check Notion ({e}), so not posting. Trying again next run.")
+        return "waiting"
 
 
 def wake_time(nxt, now, nap_minutes):
@@ -279,7 +349,7 @@ def _run_lane(cfg, state, graph, manifests, now, today, kind, log, checkpoint):
         if result == "limit":
             _limit_reached(state, today, state["days"][d]["variants"][vid].get("error", ""), dry)
             return "stop"
-        if result in ("busy", "error", "audio"):
+        if result in ("busy", "error", "audio", "waiting"):
             return None
         if not dry:
             save_state(state)
@@ -301,6 +371,14 @@ def post_one(cfg, state, graph, manifests, d, vid, now, log=print, checkpoint=No
     url = video_url(cfg, d, v["file"])
     slot_no = day["order"].index(vid) + 1
 
+    if (day.get("kind") == "podcast" and rec["status"] == "pending"
+            and lane(cfg, "podcast").get("needs_approval", True)):
+        gate = podcast_gate(cfg, state, day, d, now, log, manifest=manifest)
+        if not dry:
+            save_state(state)
+        if gate != "ok":
+            return "waiting"
+    caption = day.get("caption") or manifest["caption"]
     adds_audio = lane(cfg, day.get("kind", "broll")).get("audio", True)
     required = adds_audio and cfg["audio"].get("required", True) and cfg["audio"].get("enabled", True)
     if day["audio"] is None and not adds_audio:
@@ -335,7 +413,7 @@ def post_one(cfg, state, graph, manifests, d, vid, now, log=print, checkpoint=No
             status = None
             while status is None:
                 try:
-                    status = _upload(cfg, state, graph, rec, url, manifest["caption"], day["audio"],
+                    status = _upload(cfg, state, graph, rec, url, caption, day["audio"],
                                      day.get("kind", "broll"))
                 except GraphError as e:
                     nobody_posted = all(x["status"] != "posted" for x in day["variants"].values())
@@ -453,6 +531,12 @@ def _audio_blocked(state, now, d, why, dry):
                    f"{why}\n\nOn {d} nothing was posted, because posting without audio is turned off "
                    "(`audio: required: true`). The robot tries again every hour, and the queue waits. "
                    "See 'Audio problems' in the README.", dry)
+    elif kind == "podcast":
+        open_issue("Podcast audio is not attaching",
+                   f"{why}\n\nThe podcast {d} was not posted. Podcasts keep the voice on (video_volume 100) under "
+                   "a quiet track from podcast: audio_ids in config.yml, and Instagram refused it. The robot tries "
+                   "again every hour (today only). To post it by hand, download the video from its GitHub Release.",
+                   dry)
     else:
         open_issue("Talking-head audio is not attaching",
                    f"{why}\n\nNothing from talking-head batch {d} was posted. Talking-head reels keep the "
@@ -467,7 +551,8 @@ def _audio_blocked(state, now, d, why, dry):
 def _upload(cfg, state, graph, rec, url, caption, audio, kind="broll"):
     """Hands the video to Instagram and waits for it to be processed."""
     # Only "url" keeps the trial setting. Resumable uploads drop trial and audio (tested 2026-11-10).
-    cid = graph.create_reel_container(url, caption, cfg.get("graduation_strategy", "MANUAL"),
+    trial = None if lane(cfg, kind).get("feed") else cfg.get("graduation_strategy", "MANUAL")
+    cid = graph.create_reel_container(url, caption, trial,
                                       audio_config(cfg, audio, kind), upload="url")
     rec.update(status="container", container_id=cid)
     save_state(state)
