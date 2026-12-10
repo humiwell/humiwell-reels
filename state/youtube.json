@@ -727,15 +727,35 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "429f663523bd814ea357c9090ccad8c1"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Leaves on a stream: the pink elephant problem",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:47:00.830129+00:00",
       "url": "https://youtube.com/shorts/Ai_78858FTo",
       "variant": "A",
       "video_id": "Ai_78858FTo"
+    },
+    "pod-2026-12-03": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:47:32.207864+00:00",
+      "marker": "hw-pod-2026-12-03-A",
+      "music": {
+        "mode": "bed",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Perimenopause: track your symptoms",
+      "variant": "A"
     },
     "pod-2026-12-08": {
       "attempts": 1,
