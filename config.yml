@@ -195,7 +195,7 @@ youtube:
   # Past B-roll batches to catch up on (asked for on 9 Dec 2026). Each hourly run uploads whatever of these is
   # still missing, after the normal Shorts. All 24 were up by 9 Dec 2026 (after ID verification), so it is off.
   backfill: "2026-11-15..2026-12-09"
-  backfill_daily_cap: 10
+  backfill_daily_cap: 50   # own safety cap only; ID-verified channel did 23 in an hour on 9 Dec. YouTube quota errors still pause till reset.
   # The channel the robot may upload to (starts with UC). "python -m shorts auth" tells you what to put here.
   channel_id: "UC0BJ6F7lB4jQb0LPcGUCjyQ"
   # Never more than this many uploads in one UK day.
