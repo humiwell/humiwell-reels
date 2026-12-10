@@ -2154,7 +2154,8 @@
       },
       "kind": "podcast",
       "notion": {
-        "page": "42ef663523bd8117b042dcd68cb78f94"
+        "page": "42ef663523bd8117b042dcd68cb78f94",
+        "posted": true
       },
       "order": [
         "A"
