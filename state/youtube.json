@@ -77,13 +77,31 @@
     },
     "song-2026-11-20-2": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-song-2026-11-20-2-A",
+      "notion": {
+        "done": true,
+        "page": "41ef663523bd81aeb376cdbb7a87524e"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Tired All the Time: sleep, iron and vitamin D in winter",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:54:22.927271+00:00",
       "url": "https://youtube.com/shorts/BVWA_E0oRtg",
       "variant": "A",
       "video_id": "BVWA_E0oRtg"
+    },
+    "song-2026-11-22": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-22-A",
+      "status": "uploaded",
+      "title": "Three Sugars: five brews and the NHS sugar limit",
+      "uploaded_at": "2026-12-10T12:54:46.106302+00:00",
+      "url": "https://youtube.com/shorts/XusH15eItFY",
+      "variant": "A",
+      "video_id": "XusH15eItFY"
     }
   },
   "channel": {
