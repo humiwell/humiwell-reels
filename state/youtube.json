@@ -584,11 +584,15 @@
         "mode": "bed",
         "track": "09-aomori-wings-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Made of earth, made of stars",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:13:54.467318+00:00",
+      "url": "https://youtube.com/shorts/_gNRa_lFSAo",
+      "variant": "A",
+      "video_id": "_gNRa_lFSAo"
     }
   },
   "channel": {
