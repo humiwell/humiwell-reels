@@ -630,11 +630,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Seven Cubes: how fast a normal day hits the NHS sugar limit",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:38:46.177632+00:00",
+      "url": "https://youtube.com/shorts/hEhVc-0cvyM",
+      "variant": "A",
+      "video_id": "hEhVc-0cvyM"
     }
   },
   "channel": {
