@@ -107,5 +107,20 @@
       "music, audio_volume 3, video_volume 0 (voice muted, for comparison)": "FINISHED",
       "no track, voice only": "FINISHED"
     }
+  },
+  "pod_check": {
+    "at": "2026-12-10T00:43:38.698605+00:00",
+    "video": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-10/2026-12-10_manifestation-and-the-yellow-cars.mp4",
+    "track": {
+      "id": "373762533071591",
+      "title": "Pearl of Wisdom",
+      "artist": "Lyle Workman",
+      "type": "music",
+      "duration_ms": 148081,
+      "ads_eligible": null,
+      "note": "approved list",
+      "pinned": true
+    },
+    "status": "FINISHED"
   }
 }
