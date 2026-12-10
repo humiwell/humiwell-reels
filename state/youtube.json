@@ -758,10 +758,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Perimenopause: track your symptoms",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:47:32.207864+00:00",
       "url": "https://youtube.com/shorts/V_XZdlTIft4",
       "variant": "A",
@@ -775,15 +776,35 @@
         "mode": "bed",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "done": true,
+        "page": "429f663523bd81cabb69f21f4fdaae2b"
+      },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Worry time: worry today, but only for 15 minutes",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:48:02.685525+00:00",
       "url": "https://youtube.com/shorts/ucS2pNSVyuc",
       "variant": "A",
       "video_id": "ucS2pNSVyuc"
+    },
+    "pod-2026-12-06": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:48:33.338040+00:00",
+      "marker": "hw-pod-2026-12-06-A",
+      "music": {
+        "mode": "bed",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Sleep: you're ignoring your body clock",
+      "variant": "A"
     },
     "pod-2026-12-08": {
       "attempts": 1,
