@@ -654,11 +654,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Cortisol Belly: what cortisol really is",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:39:14.237271+00:00",
+      "url": "https://youtube.com/shorts/bRRRwBAy0sk",
+      "variant": "A",
+      "video_id": "bRRRwBAy0sk"
     }
   },
   "channel": {
