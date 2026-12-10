@@ -677,11 +677,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Does My Brew Count? Tea, coffee and your daily drinks",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:39:40.223902+00:00",
+      "url": "https://youtube.com/shorts/UMLAjlG-LM0",
+      "variant": "A",
+      "video_id": "UMLAjlG-LM0"
     }
   },
   "channel": {
