@@ -608,11 +608,15 @@
         "mode": "add",
         "track": "05-rain-over-kyoto-station-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "6 winter mistakes that strain your heart",
-      "variant": "B"
+      "uploaded_at": "2026-12-10T18:41:46.866393+00:00",
+      "url": "https://youtube.com/shorts/s4tSAVbN9tk",
+      "variant": "B",
+      "video_id": "s4tSAVbN9tk"
     },
     "pod-2026-11-22": {
       "adopted": true,
