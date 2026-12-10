@@ -23,13 +23,31 @@
     },
     "song-2026-11-16": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-song-2026-11-16-A",
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd8153a0b6e2b5e033c030"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Seven Cubes: how fast a normal day hits the NHS sugar limit",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:53:14.267155+00:00",
       "url": "https://youtube.com/shorts/hEhVc-0cvyM",
       "variant": "A",
       "video_id": "hEhVc-0cvyM"
+    },
+    "song-2026-11-17": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-17-A",
+      "status": "uploaded",
+      "title": "Cortisol Belly: what cortisol really is",
+      "uploaded_at": "2026-12-10T12:53:37.188971+00:00",
+      "url": "https://youtube.com/shorts/bRRRwBAy0sk",
+      "variant": "A",
+      "video_id": "bRRRwBAy0sk"
     }
   },
   "channel": {
