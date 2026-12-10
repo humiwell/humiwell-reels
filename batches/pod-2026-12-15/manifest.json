@@ -1,0 +1,18 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "is-milk-upsetting-your-stomach",
+  "post_date": "2026-12-15",
+  "caption": "Comment GUT for your free gut diary 🥛\n\nMilk can be good for you and still not agree with you.\n\nAs we get older, many of us make less lactase, the enzyme that breaks down lactose (the sugar in milk). What's left over gets fermented by your gut bacteria, and that's where the bloating and cramps can come from.\n\nYou might still be fine with yoghurt, because its live bacteria help with the lactose.\n\nIf this sounds like you:\n• Write down what you eat and how you feel after\n• Ask your GP about a hydrogen breath test or a supervised dietary trial\n• Try lactose-free milk, or calcium-fortified soya, oat or almond\n\nDoes milk agree with you? 👇\n\n#lactoseintolerance #guthealth #bloating #humiwell",
+  "notion_page": "https://www.notion.so/42ef663523bd815bb946d91da5e3021b",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Is milk upsetting your stomach?",
+      "file": "2026-12-15_is-milk-upsetting-your-stomach.mp4",
+      "length_s": 64.57
+    }
+  ],
+  "freebie_link": "https://humiwell.co.uk/tools/gut/"
+}
