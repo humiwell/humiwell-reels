@@ -6,9 +6,17 @@
     },
     "pod-2026-11-22": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-pod-2026-11-22-A",
+      "notion": {
+        "done": true,
+        "page": "421f663523bd81408ce9c844daed7054"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Banana in warm milk vs magnesium supplements",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:55:09.169888+00:00",
       "url": "https://youtube.com/shorts/8A6G6U8GKGI",
       "variant": "A",
@@ -120,6 +128,16 @@
       "url": "https://youtube.com/shorts/XusH15eItFY",
       "variant": "A",
       "video_id": "XusH15eItFY"
+    },
+    "song-2026-11-23": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-23-A",
+      "status": "uploaded",
+      "title": "Ten Minutes After Dinner: the walk you'll actually do",
+      "uploaded_at": "2026-12-10T12:55:35.451879+00:00",
+      "url": "https://youtube.com/shorts/i9UsWbZHMfk",
+      "variant": "A",
+      "video_id": "i9UsWbZHMfk"
     }
   },
   "channel": {
