@@ -1926,7 +1926,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd81fb80d6c369fab04164",
-        "posted": true
+        "posted": true,
+        "winner": "B"
       },
       "order": [
         "B",
@@ -1935,7 +1936,7 @@
         "A"
       ],
       "reel": "cold-home-heart",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899721703683021",
