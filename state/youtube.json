@@ -600,6 +600,20 @@
       "variant": "A",
       "video_id": "8A6G6U8GKGI"
     },
+    "pod-2026-11-25": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:42:48.494020+00:00",
+      "marker": "hw-pod-2026-11-25-A",
+      "music": {
+        "mode": "bed",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Black seed: the half of the story he missed",
+      "variant": "A"
+    },
     "pod-2026-12-08": {
       "attempts": 1,
       "claimed_at": "2026-12-10T01:26:33.847569+00:00",
@@ -799,10 +813,11 @@
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Protein Everything: do you really need protein crisps?",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T01:41:55.627501+00:00",
       "url": "https://youtube.com/shorts/miS3Qt1j8DE",
       "variant": "A",
@@ -815,11 +830,16 @@
       "music": {
         "mode": "none"
       },
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd81578e05cf9d8ee762f3"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Frozen Aisle: frozen veg counts towards your 5 A Day",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-10T01:42:22.437581+00:00",
       "url": "https://youtube.com/shorts/y5-d2OXUrbs",
       "variant": "A",
