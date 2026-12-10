@@ -1,0 +1,18 @@
+{
+  "contract_version": 1,
+  "kind": "song",
+  "reel": "seven-cubes-how-fast-a-normal-day-hits-the-nhs-sug",
+  "post_date": "2026-11-16",
+  "caption": "Think you’re eating healthy? Your sugar intake might surprise you! 👀🍬\n\nThat morning granola, ketchup with lunch, syrup in your coffee and a fizzy drink… it all adds up faster than you think.\n\nThe NHS recommends no more than 30g of free sugars a day for adults. That’s roughly 7 sugar cubes!\n\nThe good news? Small swaps can make a big difference. Start by checking those labels.\n\nSend this to someone who thinks their granola is always the healthy option! 😂\n\n#HealthyEatingUK #SugarAwareness #UKNutrition #HealthyHabits #NutritionFacts",
+  "notion_page": "https://www.notion.so/41bf663523bd8153a0b6e2b5e033c030",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "song",
+      "hook": "Seven Cubes: how fast a normal day hits the NHS sugar limit",
+      "file": "2026-11-16_seven-cubes-how-fast-a-normal-day-hits-the-nhs-sug.mp4",
+      "length_s": 69.3
+    }
+  ],
+  "instagram": "posted_by_hand"
+}
