@@ -131,13 +131,31 @@
     },
     "song-2026-11-23": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-song-2026-11-23-A",
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd81299b78d56372c57f98"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Ten Minutes After Dinner: the walk you'll actually do",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:55:35.451879+00:00",
       "url": "https://youtube.com/shorts/i9UsWbZHMfk",
       "variant": "A",
       "video_id": "i9UsWbZHMfk"
+    },
+    "song-2026-11-24": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-24-A",
+      "status": "uploaded",
+      "title": "Protein Everything: do you really need protein crisps?",
+      "uploaded_at": "2026-12-10T12:55:58.754185+00:00",
+      "url": "https://youtube.com/shorts/miS3Qt1j8DE",
+      "variant": "A",
+      "video_id": "miS3Qt1j8DE"
     }
   },
   "channel": {
