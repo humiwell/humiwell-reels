@@ -7,12 +7,29 @@
     "pod-2026-12-08": {
       "adopted": true,
       "marker": "hw-pod-2026-12-08-A",
+      "notion": {
+        "done": true,
+        "page": "42ef663523bd8179b88bf1bf087cb034"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Made of earth, made of stars",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:53:07.171070+00:00",
       "url": "https://youtube.com/shorts/EQcvBN2tPYY",
       "variant": "A",
       "video_id": "EQcvBN2tPYY"
+    },
+    "song-2026-11-16": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-16-A",
+      "status": "uploaded",
+      "title": "Seven Cubes: how fast a normal day hits the NHS sugar limit",
+      "uploaded_at": "2026-12-10T12:53:14.267155+00:00",
+      "url": "https://youtube.com/shorts/hEhVc-0cvyM",
+      "variant": "A",
+      "video_id": "hEhVc-0cvyM"
     }
   },
   "channel": {
