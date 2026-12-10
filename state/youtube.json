@@ -770,11 +770,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Ten Minutes After Dinner: the walk you'll actually do",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:41:29.055714+00:00",
+      "url": "https://youtube.com/shorts/i9UsWbZHMfk",
+      "variant": "A",
+      "video_id": "i9UsWbZHMfk"
     }
   },
   "channel": {
