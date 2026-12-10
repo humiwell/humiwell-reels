@@ -1,0 +1,18 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "banana-in-warm-milk-vs-magnesium-supplements",
+  "post_date": "2026-11-22",
+  "caption": "Can a banana simmered in warm milk replace your magnesium supplement? We asked our nutrition scientist.\n\nThe viral recipe is partly right. Milk and bananas both contain magnesium, and two cups of semi-skimmed milk give you about 50mg (McCance and Widdowson’s UK food tables). The peel claim doesn’t hold up though: in a published composition study, banana peel and flesh came out about the same, roughly 28.6mg vs 29.4mg per 100g.\n\nThe NHS and SACN guide is 300mg a day for men and 270mg for women. That’s around six pans of banana milk, or you can spread magnesium foods like pumpkin seeds and spinach through your day. And if you’d rather skip the daily pan, that’s who our magnesium glycinate is for.\n\nSave this for the next time a recipe promises to replace your supplements, and send it to the friend who forwards you every wellness hack.\n\n#magnesiumglycinate #healthymindhealthybody #MythBusting #HealthyHabits #UKWellness",
+  "notion_page": "https://www.notion.so/421f663523bd81408ce9c844daed7054",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Banana in warm milk vs magnesium supplements",
+      "file": "2026-11-22_banana-in-warm-milk-vs-magnesium-supplements.mp4",
+      "length_s": 47.93
+    }
+  ],
+  "instagram": "posted_by_hand"
+}
