@@ -31,7 +31,7 @@ DEFAULTS = {
     "broll": {"enabled": True, "slot": "18:00", "pick": "winner", "music": "add"},
     "talking_head": {"enabled": True, "slot": "12:30", "pick": "winner", "music": "bed", "bed_volume": 0.10},
     "song": {"enabled": True, "slot": "19:15", "pick": "A", "music": "none", "synthetic": True},
-    "podcast": {"enabled": True, "slot": "11:45", "track": "06-akatsuki-rising-the-mini-vandals.mp3", "pick": "A", "music": "bed", "bed_volume": 0.10},
+    "podcast": {"enabled": True, "slot": "11:45", "track": "06-akatsuki-rising-the-mini-vandals.mp3", "pick": "A", "music": "bed", "bed_volume": 0.07},
     "music": {"repo": "humiwell/humiwell-music", "local_dir": "", "lufs": -14, "fade_in": 0.3, "fade_out": 0.8},
 }
 
