@@ -722,11 +722,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Three Sugars: five brews and the NHS sugar limit",
-      "variant": "A"
+      "uploaded_at": "2026-12-10T01:40:33.120502+00:00",
+      "url": "https://youtube.com/shorts/XusH15eItFY",
+      "variant": "A",
+      "video_id": "XusH15eItFY"
     }
   },
   "channel": {
