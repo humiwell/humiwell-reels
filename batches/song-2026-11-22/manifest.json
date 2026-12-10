@@ -1,0 +1,18 @@
+{
+  "contract_version": 1,
+  "kind": "song",
+  "reel": "three-sugars-five-brews-and-the-nhs-sugar-limit",
+  "post_date": "2026-11-22",
+  "caption": "Three sugars in every brew, and five brews before lunch. Sound familiar?\n\nThe NHS says adults should have no more than 30g of free sugars a day, roughly 7 sugar cubes. Three sugars in each of five brews is about 15, over double, and the day has barely started.\n\nDropping one sugar at a time is an easy place to start.\n\nSave this for your next brew, and send it to the one who takes three sugars.\n\n#SugarSwaps #CuppaTea #BritishTea #HealthyEatingUK #UKWellness",
+  "notion_page": "https://www.notion.so/41ef663523bd819a893dcbb83b3d8963",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "song",
+      "hook": "Three Sugars: five brews and the NHS sugar limit",
+      "file": "2026-11-22_three-sugars-five-brews-and-the-nhs-sugar-limit.mp4",
+      "length_s": 39.4
+    }
+  ],
+  "instagram": "posted_by_hand"
+}
