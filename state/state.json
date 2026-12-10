@@ -2116,6 +2116,21 @@
         }
       }
     },
+    "pod-2026-12-10": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "manifestation-and-the-yellow-cars",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        }
+      }
+    },
     "th-2026-11-16": {
       "audio": {
         "ads_eligible": null,
