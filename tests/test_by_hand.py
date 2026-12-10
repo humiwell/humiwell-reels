@@ -68,3 +68,16 @@ def test_podcast_shorts_use_akatsuki_rising_broll_rotates():
         assert pick_track(tracks, key, "09-b.mp3", want).name == want
     assert pick_track([P("01-a.mp3")], "pod-2026-12-01", None, want) is None   # missing: wait, never swap
     assert pick_track(tracks, "2026-12-01", None, None) in tracks                # B-roll: no fixed track, rotates
+
+
+def test_catch_up_uploads_do_not_use_the_daily_allowance():
+    from datetime import datetime, timezone
+    from shorts.robot import Robot
+    r = Robot.__new__(Robot)
+    r.cfg = load_config()
+    r.now = datetime(2026, 12, 10, 12, 30, tzinfo=timezone.utc)
+    recs = {f"pod-2026-12-0{i}": {"status": "uploaded", "uploaded_at": "2026-12-10T01:00:00+00:00", "backfill": True}
+            for i in range(1, 9)}
+    recs["2026-12-09"] = {"status": "uploaded", "uploaded_at": "2026-12-10T10:00:00+00:00"}
+    r.recs = lambda *a: list(recs.items())
+    assert r.uploads_today() == 1

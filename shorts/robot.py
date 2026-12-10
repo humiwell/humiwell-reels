@@ -242,6 +242,8 @@ class Robot:
         n = 0
         for _, rec in self.recs():
             when = rec.get("uploaded_at") or rec.get("claimed_at")
+            if rec.get("backfill"):
+                continue                   # catch-up uploads never use up the normal daily allowance
             if when and datetime.fromisoformat(when).astimezone(tz).date() == today and rec.get("status") != "pending":
                 n += 1
         return n

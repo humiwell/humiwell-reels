@@ -199,6 +199,10 @@ def backfill(cfg, y, manifests, problems, span, max_n=30, gap_s=20, log=print, s
         after_state = store.load()
         after = {k for k, r in after_state.get("batches", {}).items() if r.get("video_id")}
         new = after - before
+        for k in new:                      # mark them so they never count towards max_uploads_per_day
+            after_state["batches"][k]["backfill"] = True
+        if new:
+            store.save(after_state)
         if rc != 0 or not new:
             if after_state.get("paused_until"):
                 log(f"YouTube's daily upload limit was reached. Run the backfill again after {after_state['paused_until']}.")
