@@ -59,13 +59,31 @@
     },
     "song-2026-11-20": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-song-2026-11-20-A",
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd810db842e2a8bf66e5bb"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Does My Brew Count? Tea, coffee and your daily drinks",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:53:59.923553+00:00",
       "url": "https://youtube.com/shorts/UMLAjlG-LM0",
       "variant": "A",
       "video_id": "UMLAjlG-LM0"
+    },
+    "song-2026-11-20-2": {
+      "adopted": true,
+      "marker": "hw-song-2026-11-20-2-A",
+      "status": "uploaded",
+      "title": "Tired All the Time: sleep, iron and vitamin D in winter",
+      "uploaded_at": "2026-12-10T12:54:22.927271+00:00",
+      "url": "https://youtube.com/shorts/BVWA_E0oRtg",
+      "variant": "A",
+      "video_id": "BVWA_E0oRtg"
     }
   },
   "channel": {
