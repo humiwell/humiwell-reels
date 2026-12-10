@@ -22,6 +22,16 @@
       "variant": "A",
       "video_id": "8A6G6U8GKGI"
     },
+    "pod-2026-11-25": {
+      "adopted": true,
+      "marker": "hw-pod-2026-11-25-A",
+      "status": "uploaded",
+      "title": "Black seed: the half of the story he missed",
+      "uploaded_at": "2026-12-10T12:56:45.472444+00:00",
+      "url": "https://youtube.com/shorts/olFzCqGVbQc",
+      "variant": "A",
+      "video_id": "olFzCqGVbQc"
+    },
     "pod-2026-12-08": {
       "adopted": true,
       "marker": "hw-pod-2026-12-08-A",
@@ -167,9 +177,17 @@
     },
     "song-2026-11-25": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-song-2026-11-25-A",
+      "notion": {
+        "done": true,
+        "page": "41bf663523bd81578e05cf9d8ee762f3"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Frozen Aisle: frozen veg counts towards your 5 A Day",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:56:22.570230+00:00",
       "url": "https://youtube.com/shorts/y5-d2OXUrbs",
       "variant": "A",
