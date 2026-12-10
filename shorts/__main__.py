@@ -250,7 +250,7 @@ def test_copy(cfg, y, manifests, key, log=print):
     media = Media(y, store.ROOT, log)
     try:
         mode = L.get("music", "none")
-        track = pick_track(media.tracks(), key, None) if mode != "none" else None
+        track = pick_track(media.tracks(), key, None, L.get("track")) if mode != "none" else None
         if mode != "none" and track is None:
             log("PROBLEM: no music tracks found.")
             return 1

@@ -269,10 +269,11 @@ class Robot:
             track = None
             if mode != "none":
                 rec = self.state["batches"].get(d.key) or {}
-                track = self._track(d.key, rec)
+                track = self._track(d.key, rec, L)
                 if track is None:
                     why = (getattr(getattr(self.media, "music", None), "problem", None)
-                           or "no music tracks were found")
+                           or (f"its track {L['track']} is not in the music repo" if L.get("track")
+                               and self.media and self.media.tracks() else "no music tracks were found"))
                     self.log(f"{d.key}: needs music but {why}. Not uploading it silent; waiting.")
                     if not self.dry:
                         self.issue_once("YouTube music tracks missing",
@@ -287,9 +288,9 @@ class Robot:
             return self._upload(d, L, mode, track)
         return None
 
-    def _track(self, key, rec):
+    def _track(self, key, rec, L=None):
         tracks = self.media.tracks() if self.media else []
-        return pick_track(tracks, key, (rec.get("music") or {}).get("track"))
+        return pick_track(tracks, key, (rec.get("music") or {}).get("track"), (L or {}).get("track"))
 
     def _upload(self, d, L, mode, track):
         m = self.manifests[d.key]

@@ -123,6 +123,7 @@ def test_every_real_manifest(capsys):
         if key_date(key) <= "2026-12-27":
             for gone in ("Comment ", "Save this", "send it to", "Tag them", "link in bio"):
                 assert gone not in d, (key, gone)
-        assert "Free tools and guides: https://humiwell.co.uk/tools/" in d
+        # The tools page is always linked (as the freebie line itself when the freebie IS the tools page).
+        assert "Free tools and guides: https://humiwell.co.uk/tools/" in d or "tools: https://humiwell.co.uk/tools/" in d
         assert d.splitlines()[-1].count("#") <= 3
         print("  " + d.replace("\n", "\n  "))

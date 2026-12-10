@@ -216,7 +216,8 @@ youtube:
   song:         {enabled: true, slot: "19:15", pick: A, music: none, synthetic: true}   # songs stopped; on for the hand-posted catch-up
   # Podcast: the same video Instagram posted at 11:45, with a quiet calm track from our music repo under the
   # voice (Instagram's music can't be used on YouTube). "Comment WORD for ..." becomes "Get ...: <freebie link>".
-  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.10}
+  # Podcasts always use Snowfall (Asher Fulero), the track Sajjad picked from the 2 Dec skin Short.
+  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.10, track: "03-snowfall-asher-fulero.mp3"}
   # Music comes only from our own private repo of tracks (needs the YT_MUSIC_REPO_TOKEN secret),
   # or from local_dir on a laptop for testing. Loudness target in LUFS, fades in seconds.
   music: {repo: "humiwell/humiwell-music", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}

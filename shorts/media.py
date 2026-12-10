@@ -38,11 +38,15 @@ def list_tracks(folder):
                    and ".git" not in p.parts), key=lambda p: p.name.lower())
 
 
-def pick_track(tracks, key, remembered=None):
+def pick_track(tracks, key, remembered=None, fixed=None):
     """One track per batch, rotating by trial date so neighbouring days differ. A track already chosen
-    for this batch (remembered, a file name) is kept, so a retry uses the same music."""
+    for this batch (remembered, a file name) is kept, so a retry uses the same music.
+    fixed: a lane's own track (file name, e.g. podcasts always use 03-snowfall-asher-fulero.mp3). If it is
+    not in the music repo, None (the robot waits and opens an issue rather than using another track)."""
     if not tracks:
         return None
+    if fixed:
+        return next((t for t in tracks if t.name == fixed), None)
     if remembered:
         for t in tracks:
             if t.name == remembered:
