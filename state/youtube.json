@@ -903,6 +903,19 @@
       "url": "https://youtube.com/shorts/y5-d2OXUrbs",
       "variant": "A",
       "video_id": "y5-d2OXUrbs"
+    },
+    "song-2026-11-29": {
+      "attempts": 1,
+      "claimed_at": "2026-12-10T01:45:34.229657+00:00",
+      "marker": "hw-song-2026-11-29-A",
+      "music": {
+        "mode": "none"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Best Before: it's about quality, not safety",
+      "variant": "A"
     }
   },
   "channel": {
