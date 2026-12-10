@@ -24,13 +24,31 @@
     },
     "pod-2026-11-25": {
       "adopted": true,
+      "backfill": true,
       "marker": "hw-pod-2026-11-25-A",
+      "notion": {
+        "done": true,
+        "page": "421f663523bd81d98301d93f23820a98"
+      },
+      "privacy": "public",
+      "processed": true,
       "status": "uploaded",
       "title": "Black seed: the half of the story he missed",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-10T12:56:45.472444+00:00",
       "url": "https://youtube.com/shorts/olFzCqGVbQc",
       "variant": "A",
       "video_id": "olFzCqGVbQc"
+    },
+    "pod-2026-11-26": {
+      "adopted": true,
+      "marker": "hw-pod-2026-11-26-A",
+      "status": "uploaded",
+      "title": "Emotional stress and your gut",
+      "uploaded_at": "2026-12-10T12:57:11.760648+00:00",
+      "url": "https://youtube.com/shorts/ksp_Id8Ht1A",
+      "variant": "A",
+      "video_id": "ksp_Id8Ht1A"
     },
     "pod-2026-12-08": {
       "adopted": true,
