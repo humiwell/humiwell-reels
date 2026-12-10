@@ -2123,7 +2123,8 @@
           "status": "posted"
         },
         "B": {
-          "status": "pending"
+          "container_id": "17900047146683021",
+          "status": "container"
         },
         "C": {
           "status": "pending"
