@@ -10,9 +10,15 @@ It runs on GitHub every hour (Actions tab, "Shorts robot").
   3 days after the trial. The Short goes up at 18:00 that day.
   If there are no results 5 days after the trial, it uses the first version Instagram posted.
 - **Talking head:** the winner too. Results come 2 days after the trial, so the Short goes up at 12:30 the day after.
-- **Podcast:** the one version, at 12:15 on its date, once Instagram has posted it (Instagram posts at 11:45).
+- **Podcast:** the one version, at 11:45 on its date: the Instagram robot starts this robot as soon as it has posted
+  the podcast, so the Short follows within a few minutes.
   A quiet music bed goes under the voice (volume 0.10). Caption and freebie link come from the Notion page.
   "Comment WORD for X" becomes "Get X: <freebie link>", since the DM bot does not work on YouTube.
+- **Already posted by hand** (`"instagram": "posted_by_hand"` in the manifest, sent with
+  `tools/send_podcast.py --posted-by-hand`): YouTube only, any time of day; the Instagram robot never sees them.
+  `backfill` in config.yml lists the span; at most `backfill_daily_cap` (10) uploads per YouTube day.
+- **Test copy:** Shorts robot, step `test-copy`, batch e.g. `pod-2026-12-10`: a PRIVATE copy made like the real
+  Short (no state, no marker), so the real one still goes up. Delete it in YouTube Studio.
 - **Song:** version A, at 19:15 on the trial day, once Instagram has posted it. It is marked as
   made with AI ("altered or synthetic content").
 - **Music:** B-roll videos are silent, so the robot adds one calm track (fade in, fade out, normal YouTube loudness).

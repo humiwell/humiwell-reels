@@ -143,7 +143,11 @@ Podcasts skip trial reels. Send each finished edit with the helper, which does s
   (Pearl of Wisdom) at volume 12 under the voice at 100.
 - Gate: it reads the Notion Podcasts row first. Approved or Scheduled: posts, using the caption in the page's
   Caption code block. Posted: skips (done by hand). Anything else: waits, and an issue opens. Not posted by the
-  end of the date: skipped, with an issue. The YouTube Short follows at 12:15.
+  end of the date: skipped, with an issue. The YouTube Short follows within minutes (the robot starts the Shorts
+  robot right after posting).
+- Already on Instagram (posted by hand)? Add `--posted-by-hand` (YouTube only, up to 180 s), `--kind song` for a
+  song, `--key-suffix -2` for a second one on the same date. Use the Instagram caption as the caption file.
+- Test: Test reel, step `pod-post`, video_url `pod-<date>`, confirm `POST` publishes it once outside the robot.
 
 ## 2c. Post one version now (outside the slots)
 
