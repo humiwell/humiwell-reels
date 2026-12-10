@@ -1,0 +1,18 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "bmi-was-invented-almost-200-years-ago",
+  "post_date": "2026-12-11",
+  "caption": "Comment WAIST for your free waist check 📏\n\nThe number you use to judge your health is almost 200 years old.\n\nIn 1832 a Belgian mathematician, Adolphe Quetelet, came up with what we now call BMI. He was studying the average person across whole populations, not checking one person's health.\n\nIt only knows your height and weight. It can't tell muscle from fat, so someone who lifts weights and someone carrying extra body fat can have exactly the same BMI.\n\nYour background matters too. In one study, South Asians had more body fat than Europeans at the same BMI (Obesity, 2007).\n\nSo look at the whole picture: your body composition, your muscle, your waist and your fitness. BMI is a starting point. It was never the whole story.\n\nSave this for the next time the scales ruin your morning, and send it to someone who worries about their BMI.\n\n#BMI #bodycomposition #strengthtraining #southasianhealth #UKWellness",
+  "notion_page": "https://www.notion.so/42ef663523bd812e839df144e587c00f",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "BMI was invented almost 200 years ago",
+      "file": "2026-12-11_bmi-was-invented-almost-200-years-ago.mp4",
+      "length_s": 62.13
+    }
+  ],
+  "freebie_link": "https://humiwell.co.uk/tools/waist/"
+}
