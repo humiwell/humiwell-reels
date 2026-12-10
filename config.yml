@@ -155,9 +155,12 @@ notion:
 # Facebook Page: after Instagram posts a batch in these lanes, the robot posts the same video and caption to the
 # Humiwell Page as a Facebook reel (Instagram never shares API posts to Facebook by itself). Needs the FB_PAGE_TOKEN
 # secret (python tools/connect_facebook.py). Until it is set, the robot only logs "not connected yet".
-# The DM bot already answers "Comment WORD" on Page posts. Don't also share these to Facebook by hand.
+# The DM bot already answers "Comment WORD" on Page posts.
+# PAUSED 10 Dec 2026: Sajjad shares each robot reel to Facebook by hand from the Instagram app, so views and likes stay
+# linked to the Instagram post. The API has no linked "Share to Facebook" option (Meta's docs list none), and an API
+# post to the Page is a separate video without Instagram's music. Set enabled: true to switch it back on.
 facebook:
-  enabled: true
+  enabled: false
   page_id: "1236642302860040"
   lanes: [podcast]
   max_days_after: 1        # a podcast Instagram posted more than this many days ago is left alone

@@ -36,7 +36,8 @@ NOW = datetime(2026, 12, 10, 11, 50, tzinfo=timezone.utc)
 
 
 def setup(monkeypatch, status="posted"):
-    cfg = dict(load_config(), dry_run=False)
+    base = load_config()
+    cfg = dict(base, dry_run=False, facebook=dict(base["facebook"], enabled=True))
     state = {"days": {"pod-2026-12-10": {"kind": "podcast", "reel": "m", "caption": "From Notion",
                                          "variants": {"A": {"status": status}}}}}
     manifests = {"pod-2026-12-10": {"kind": "podcast", "caption": "c", "variants": [{"id": "A", "file": "x.mp4"}]}}
@@ -100,3 +101,13 @@ def test_facebook_gets_instagrams_copy_with_music(monkeypatch):
     page = F.FacebookPage("1", "TOKEN", "v27.0", FakeHttp())
     assert F.run(cfg, state, manifests, NOW, log=lambda *a: None, checkpoint=lambda: True, page=page, graph=G()) == 1
     assert got == ["https://cdn.instagram/ig.mp4"]
+
+
+def test_facebook_is_paused_in_config_and_posts_nothing(monkeypatch):
+    """10 Dec 2026: Sajjad shares to Facebook by hand from Instagram so the posts stay linked."""
+    assert load_config()["facebook"]["enabled"] is False
+    _, state, manifests, _ = setup(monkeypatch)
+    page = F.FacebookPage("1", "TOKEN", "v27.0", FakeHttp())
+    assert F.run(dict(load_config(), dry_run=False), state, manifests, NOW, log=lambda *a: None,
+                 checkpoint=lambda: True, page=page) == 0
+    assert "facebook" not in state["days"]["pod-2026-12-10"]
