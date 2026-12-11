@@ -2149,6 +2149,42 @@
         }
       }
     },
+    "2026-12-11": {
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Ruby Amanfu",
+        "duration_ms": 160684,
+        "id": "2269234066500713",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Beautiful, You Are",
+        "type": "music"
+      },
+      "kind": "broll",
+      "order": [
+        "B",
+        "F",
+        "H",
+        "A"
+      ],
+      "reel": "men-blame-their-age",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "container_id": "17900173461683021",
+          "status": "container"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "H": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -2186,6 +2222,20 @@
           "posted_at": "2026-12-10T12:02:44.872311+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-11": {
+      "audio": null,
+      "kind": "podcast",
+      "order": [
+        "A"
+      ],
+      "reel": "bmi-was-invented-almost-200-years-ago",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
