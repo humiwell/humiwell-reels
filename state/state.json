@@ -2161,6 +2161,10 @@
         "type": "music"
       },
       "kind": "broll",
+      "notion": {
+        "page": "421f663523bd8196a895ff4ecd1217c9",
+        "posted": true
+      },
       "order": [
         "B",
         "F",
@@ -2249,7 +2253,8 @@
       "freebie_link": "https://humiwell.co.uk/tools/waist/",
       "kind": "podcast",
       "notion": {
-        "page": "42ef663523bd812e839df144e587c00f"
+        "page": "42ef663523bd812e839df144e587c00f",
+        "posted": true
       },
       "order": [
         "A"
