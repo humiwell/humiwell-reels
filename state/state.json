@@ -2235,8 +2235,22 @@
       }
     },
     "pod-2026-12-11": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment WAIST for your free waist check \ud83d\udccf\n\nThe number you use to judge your health is almost 200 years old.\n\nIn 1832 a Belgian mathematician, Adolphe Quetelet, came up with what we now call BMI. He was studying the average person across whole populations, not checking one person's health.\n\nIt only knows your height and weight. It can't tell muscle from fat, so someone who lifts weights and someone carrying extra body fat can have exactly the same BMI.\n\nYour background matters too. In one study, South Asians had more body fat than Europeans at the same BMI (Obesity, 2007).\n\nSo look at the whole picture: your body composition, your muscle, your waist and your fitness. BMI is a starting point. It was never the whole story.\n\nSave this for the next time the scales ruin your morning, and send it to someone who worries about their BMI.\n\n#BMI #bodycomposition #strengthtraining #southasianhealth #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/waist/",
       "kind": "podcast",
+      "notion": {
+        "page": "42ef663523bd812e839df144e587c00f"
+      },
       "order": [
         "A"
       ],
@@ -2244,7 +2258,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17900173509683021",
+          "status": "container"
         }
       }
     },
