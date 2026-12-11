@@ -954,6 +954,20 @@
       "variant": "A",
       "video_id": "LX9K2WC_Y58"
     },
+    "pod-2026-12-11": {
+      "attempts": 1,
+      "claimed_at": "2026-12-11T13:15:06.421825+00:00",
+      "marker": "hw-pod-2026-12-11-A",
+      "music": {
+        "mode": "bed",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "BMI was invented almost 200 years ago",
+      "variant": "A"
+    },
     "song-2026-11-16": {
       "adopted": true,
       "attempts": 1,
