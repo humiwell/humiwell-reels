@@ -1986,7 +1986,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd8154a550d63ee1709064",
-        "posted": true
+        "posted": true,
+        "winner": "B"
       },
       "order": [
         "F",
@@ -1995,7 +1996,7 @@
         "B"
       ],
       "reel": "fibre-swaps-not-protein",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899826760683021",
@@ -2194,6 +2195,33 @@
           "status": "posted"
         },
         "H": {
+          "status": "pending"
+        }
+      }
+    },
+    "2026-12-12": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "F",
+        "E",
+        "A",
+        "B"
+      ],
+      "reel": "expensive-skincare-tired-face",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "E": {
+          "status": "pending"
+        },
+        "F": {
           "status": "pending"
         }
       }
