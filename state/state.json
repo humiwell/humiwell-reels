@@ -2046,7 +2046,8 @@
       "kind": "broll",
       "notion": {
         "page": "421f663523bd810ba7e8db05c9012778",
-        "posted": true
+        "posted": true,
+        "winner": "B"
       },
       "order": [
         "D",
@@ -2055,7 +2056,7 @@
         "F"
       ],
       "reel": "partner-habits",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17899921137683021",
@@ -2221,7 +2222,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd81ed991bcbd85811e8c6",
+        "posted": true
+      },
       "order": [
         "F",
         "E",
@@ -2283,7 +2287,7 @@
         "A"
       ],
       "reel": "manifestation-and-the-yellow-cars",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900032419683021",

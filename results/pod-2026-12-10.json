@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-10",
+  "key": "pod-2026-12-10",
+  "kind": "podcast",
+  "reel": "manifestation-and-the-yellow-cars",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Manifestation and the yellow cars",
+      "length_s": 58.22,
+      "slot": 1,
+      "posted_at": "2026-12-10T12:02:44.872311+00:00",
+      "media_id": "18459964954133526",
+      "permalink": "https://www.instagram.com/reel/DgxG_X5Jtti/",
+      "raw": {
+        "reach": 183,
+        "views": 240,
+        "ig_reels_avg_watch_time": 6831,
+        "shares": 0,
+        "saved": 1,
+        "likes": 22,
+        "comments": 1,
+        "reels_skip_rate": 79,
+        "total_interactions": 24,
+        "follows": null
+      },
+      "reach": 183,
+      "views": 240,
+      "avg_watch_s": 6.83,
+      "watch_pct": 11.7,
+      "shares": 0,
+      "saved": 1,
+      "likes": 22,
+      "comments": 1,
+      "follows": null,
+      "skip_rate": 79,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 5.5,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
