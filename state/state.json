@@ -2177,7 +2177,11 @@
       "variants": {
         "A": {
           "container_id": "17900323293683021",
-          "status": "container"
+          "media_id": "18156890554543787",
+          "permalink": "https://www.instagram.com/reel/Dg2U-GquLM-/",
+          "posted_at": "2026-12-12T12:40:37.160007+00:00",
+          "slot": 4,
+          "status": "posted"
         },
         "B": {
           "container_id": "17900173461683021",
