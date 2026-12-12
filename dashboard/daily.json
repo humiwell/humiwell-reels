@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T08:40:46+00:00",
+ "updated_at": "2026-12-12T22:45:14+00:00",
  "missing_days": 0,
  "days": [
   {
@@ -1810,7 +1810,7 @@
    "views": 8332,
    "profile_views": 12,
    "accounts_engaged": 112,
-   "total_interactions": 156,
+   "total_interactions": 139,
    "follows": 6,
    "unfollows": 1,
    "net_follows": 5,
@@ -1819,7 +1819,7 @@
    "followers": 812,
    "followers_estimated": false,
    "partial": false,
-   "fetched_at": "2026-12-11T08:40:46+00:00"
+   "fetched_at": "2026-12-12T22:45:14+00:00"
   },
   {
    "date": "2026-12-10",
@@ -1827,33 +1827,50 @@
    "views": 2456,
    "profile_views": 14,
    "accounts_engaged": 40,
-   "total_interactions": 56,
-   "follows": 0,
+   "total_interactions": 54,
+   "follows": 5,
    "unfollows": 0,
-   "net_follows": 0,
-   "new_followers": 0,
+   "net_follows": 5,
+   "new_followers": 5,
    "website_clicks": 0,
    "followers": 817,
    "followers_estimated": false,
    "partial": false,
-   "fetched_at": "2026-12-11T08:40:46+00:00"
+   "fetched_at": "2026-12-12T22:45:14+00:00"
   },
   {
    "date": "2026-12-11",
-   "reach": 7,
-   "views": 12,
-   "profile_views": 0,
-   "accounts_engaged": 0,
-   "total_interactions": 0,
+   "reach": 2559,
+   "views": 3908,
+   "profile_views": 10,
+   "accounts_engaged": 51,
+   "total_interactions": 70,
+   "follows": 2,
+   "unfollows": 0,
+   "net_follows": 2,
+   "new_followers": 2,
+   "website_clicks": 0,
+   "followers": 822,
+   "followers_estimated": false,
+   "partial": false,
+   "fetched_at": "2026-12-12T22:45:14+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "reach": 1424,
+   "views": 1943,
+   "profile_views": 4,
+   "accounts_engaged": 6,
+   "total_interactions": 7,
    "follows": 0,
    "unfollows": 0,
    "net_follows": 0,
    "new_followers": 0,
    "website_clicks": 0,
-   "followers": 822,
+   "followers": 824,
    "followers_estimated": false,
    "partial": true,
-   "fetched_at": "2026-12-11T08:40:46+00:00"
+   "fetched_at": "2026-12-12T22:45:14+00:00"
   }
  ]
 }
