@@ -1,0 +1,15 @@
+# Humiwell clock: a tiny Cloudflare Worker that starts the GitHub robots on time.
+# GitHub's own schedule is best-effort and skipped most runs on 11-12 Dec 2026 (one Reels run on 11 Dec instead of 96).
+# Cloudflare's timer fires reliably, so this starts each workflow with a workflow_dispatch call.
+# The GitHub schedules stay in the workflow files as a backup; the robots' queues and claims stop double posts.
+# Secret: GH_DISPATCH_TOKEN (fine-grained token, humiwell-reels only, Actions: read and write).
+name = "humiwell-clock"
+main = "src/clock.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[observability]
+enabled = true

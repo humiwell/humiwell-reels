@@ -1,0 +1,15 @@
+import assert from "node:assert";
+import { due, dispatch } from "./src/clock.js";
+const at = (s) => new Date(s);
+assert.deepStrictEqual(due(at("2026-12-12T11:45:00Z")), ["reels.yml"]);
+assert.deepStrictEqual(due(at("2026-12-12T11:15:00Z")), ["reels.yml", "shorts.yml"]);
+assert.deepStrictEqual(due(at("2026-12-12T11:16:30Z")), ["reels.yml", "shorts.yml"]);
+assert.deepStrictEqual(due(at("2026-12-12T06:45:00Z")), ["reels.yml", "dashboard.yml"]);
+assert.deepStrictEqual(due(at("2026-12-14T06:00:00Z")), ["reels.yml"]);
+let seen;
+const status = await dispatch("reels.yml", "T", async (url, init) => { seen = { url, init }; return { status: 204 }; });
+assert.strictEqual(status, 204);
+assert.strictEqual(seen.url, "https://api.github.com/repos/humiwell/humiwell-reels/actions/workflows/reels.yml/dispatches");
+assert.strictEqual(JSON.parse(seen.init.body).ref, "main");
+assert.strictEqual(seen.init.headers.Authorization, "Bearer T");
+console.log("clock tests pass");
