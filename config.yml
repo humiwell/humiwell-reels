@@ -335,7 +335,7 @@ x:
   dry_run: true
   start_date: "2026-12-14"
   username: humiwell
-  account_id: ""            # from python -m x check, once X is connected in Zernio
+  account_id: "6b1e907661e263d4a2b50b5b"   # @humiwell, connected in Zernio 13 Dec 2026
   max_posts_per_day: 2
   max_age_days: 3
   fallback_after_days: 5
