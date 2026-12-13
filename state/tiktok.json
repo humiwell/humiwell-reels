@@ -3,6 +3,39 @@
     "id": "6b1ddf3b53e04e9e49d1b0c1",
     "username": "humiwell"
   },
-  "batches": {},
+  "batches": {
+    "2026-12-09": {
+      "attempts": 1,
+      "claimed_at": "2026-12-13T00:16:20.376966+00:00",
+      "marker": "hw-tt-2026-12-09-B",
+      "music": {
+        "sound": "7437199130570967057"
+      },
+      "post_id": "6b1de3d40a6798631645504e",
+      "posted_at": "2026-12-13T00:16:57.467Z",
+      "reason": "posted by hand (winner from Instagram results)",
+      "scheduled_for": "2026-12-13T00:16:20.376966+00:00",
+      "status": "posted",
+      "url": "https://www.tiktok.com/@humiwell/video/7718575850802646305",
+      "variant": "B",
+      "video_id": "6b1de3d40a6798631645504e"
+    },
+    "pod-2026-12-11": {
+      "attempts": 1,
+      "claimed_at": "2026-12-13T00:16:28.861164+00:00",
+      "marker": "hw-tt-pod-2026-12-11-A",
+      "music": {
+        "sound": "7315740140126685185"
+      },
+      "post_id": "6b1de3ddf5efd5aa10680116",
+      "posted_at": "2026-12-13T00:17:02.186Z",
+      "reason": "posted by hand (set in config)",
+      "scheduled_for": "2026-12-13T00:16:28.861164+00:00",
+      "status": "posted",
+      "url": "https://www.tiktok.com/@humiwell/video/7718575902816210215",
+      "variant": "A",
+      "video_id": "6b1de3ddf5efd5aa10680116"
+    }
+  },
   "issues": {}
 }
