@@ -62,5 +62,9 @@
       "file": "2026-11-12_H.mp4",
       "length_s": 9.9
     }
-  ]
+  ],
+  "linkedin": {
+    "skip": true,
+    "skip_reason": "video says 'grey November days' (Sajjad 13 Dec: skip videos that mention a past month)"
+  }
 }

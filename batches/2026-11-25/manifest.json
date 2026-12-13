@@ -62,5 +62,9 @@
       "file": "2026-11-25_H.mp4",
       "length_s": 9.9
     }
-  ]
+  ],
+  "linkedin": {
+    "skip": true,
+    "skip_reason": "hook says 'Christmas party season starts now' (dated, Sajjad 13 Dec)"
+  }
 }
