@@ -5,34 +5,21 @@
   },
   "batches": {
     "pod-2026-12-11": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
       "marker": "hw-x-pod-2026-12-11-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b1e97e178e9cc94bac8cb0c",
+      "posted_at": "2026-12-13T13:04:44.235Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "The number you use to judge your health is almost 200 years old.\n\nIn 1832 a Belgian mathematician, Adolphe Quetelet, came up with what we now call BMI.\n\n#BMI #bodycomposition\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-11-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797167069794_1596b14e98ff8dc8_pod-2026-12-11_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-13T13:03:50.466944+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2132099399438197034",
+      "variant": "A",
+      "video_id": "6b1e97e178e9cc94bac8cb0c"
     }
   },
   "blocked": null,
