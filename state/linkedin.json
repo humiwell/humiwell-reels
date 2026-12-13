@@ -1,5 +1,19 @@
 {
   "batches": {
+    "2026-11-13": {
+      "caption_source": "manifest linkedin.caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-13T08:01:11.451289+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "status": "posting",
+      "title": "7 night mistakes that show up on a man's face",
+      "variant": "B",
+      "video_urn": "urn:li:video:D4E10AQHTwW3yMLhstg"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -19,7 +33,7 @@
     }
   },
   "calls": {
-    "count": 11,
+    "count": 17,
     "day": "2026-12-13"
   },
   "issues": {},
