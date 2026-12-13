@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { due, dispatch } from "./src/clock.js";
 const at = (s) => new Date(s);
-const ALL = ["reels.yml", "shorts.yml", "tiktok.yml", "linkedin.yml"];
+const ALL = ["reels.yml", "shorts.yml", "tiktok.yml", "linkedin.yml", "x.yml", "pinterest.yml"];
 assert.deepStrictEqual(due(at("2026-12-12T11:45:00Z")), ALL);
 assert.deepStrictEqual(due(at("2026-12-12T11:30:00Z")), ALL);
 assert.deepStrictEqual(due(at("2026-12-12T11:15:00Z")), ALL);
