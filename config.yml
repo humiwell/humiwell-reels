@@ -332,8 +332,8 @@ linkedin:
 # Waiting on: the @humiwell X account, connected in Zernio (then account_id from `python -m x check`).
 x:
   enabled: true
-  dry_run: true
-  start_date: "2026-12-14"
+  dry_run: false          # live since 13 Dec 2026
+  start_date: "2026-12-11"
   username: humiwell
   account_id: "6b1e907661e263d4a2b50b5b"   # @humiwell, connected in Zernio 13 Dec 2026
   max_posts_per_day: 2
