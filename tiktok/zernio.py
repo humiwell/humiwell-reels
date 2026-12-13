@@ -27,7 +27,7 @@ class ZernioError(Exception):
 
 
 def key_from_env():
-    return (os.environ.get("ZERNIO_API_KEY") or "").strip() or None
+    return (os.environ.get("ZERNIO_API_KEY") or "").replace("\ufeff", "").strip() or None
 
 
 class Zernio:
