@@ -2259,6 +2259,33 @@
         }
       }
     },
+    "2026-12-13": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "G",
+        "A",
+        "B",
+        "F"
+      ],
+      "reel": "over-65-protein",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "G": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
