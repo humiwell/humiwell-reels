@@ -296,7 +296,7 @@ linkedin:
   # true = practice mode: it shows what it WOULD post (video, music, caption), and posts nothing.
   dry_run: true
   # The Humiwell Page's number, from linkedin.com/company/<number>/admin (docs/LINKEDIN.md, step 5).
-  org_id: ""
+  org_id: "146507009"
   # Empty = the day of the first live run, so nothing older is posted (no backfill).
   start_date: ""
   max_posts_per_day: 2
