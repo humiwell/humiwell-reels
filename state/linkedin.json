@@ -44,10 +44,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7537856844657020928",
+      "posted_at": "2026-12-13T12:31:32.437751+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Half of Brits don't know this NHS winter advice",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537856844657020928/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7537856844657020928",
       "video_urn": "urn:li:video:D4E10AQGQOJj3ssY_dg"
     },
     "pod-2026-12-11": {
@@ -69,7 +73,7 @@
     }
   },
   "calls": {
-    "count": 32,
+    "count": 33,
     "day": "2026-12-13"
   },
   "issues": {},
