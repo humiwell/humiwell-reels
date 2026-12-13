@@ -216,6 +216,9 @@ class Robot:
             m = self.manifests.get(d.key) or {}
             if (m.get("tiktok") or {}).get("skip") and d.status in ("due", "waiting"):
                 d.status, d.reason = "skip", "the manifest says \"tiktok\": {\"skip\": true}"
+            lane_start = str(lane_settings(self.t, d.kind).get("start_date") or "")
+            if lane_start and key_date(d.key) < lane_start and d.status in ("due", "waiting"):
+                d.status, d.reason = "skip", f"trial date is before the {d.lane} lane's start_date {lane_start}"
             d.reason = as_tiktok(d.reason)
             out.append(d)
         return out
@@ -339,3 +342,17 @@ class Robot:
             self.post_next()
         self.persist()
         return 0
+
+
+def choose_variant(t, key, manifest, ig_day, root=None):
+    """The version the robot would post for this batch: the lane's letter, or the Instagram winner
+    (the first posted version when there are no results yet)."""
+    from reels.common import batch_kind
+    L = lane_settings(t, batch_kind(manifest))
+    posted = pick.posted_ids(manifest, ig_day)
+    if L.get("pick", "winner") != "winner":
+        return L["pick"] if L["pick"] in posted else None, "set in config"
+    rep = pick.results_report(key, root or store.ROOT) or {}
+    if rep.get("winner") in posted:
+        return rep["winner"], "winner from Instagram results"
+    return (posted[0], "first version Instagram posted") if posted else (None, "not posted on Instagram")

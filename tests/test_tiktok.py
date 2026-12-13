@@ -229,3 +229,21 @@ def test_pick_sound_rotates_by_date_and_remembers():
 def test_config_tiktok_block_is_valid():
     t = settings.tiktok_settings(load_config())
     assert settings.problems(t) == []
+
+
+def test_lane_start_date_keeps_older_podcasts_off(env):
+    make, issues, events = env
+    z = FakeZernio()
+    now = datetime(2026, 12, 14, 11, 50, tzinfo=UTC)
+    robot, st = make(z, now=now, manifests={P: manifest(P, kind="podcast", ids="A")}, ig=ig_state(P),
+                     t_over={"podcast": {"start_date": "2026-12-15"}})
+    robot.run()
+    assert z.posts == []
+
+
+def test_choose_variant_uses_winner_then_first_posted(tmp_path):
+    t = settings.tiktok_settings({})
+    (tmp_path / "results").mkdir()
+    assert R.choose_variant(t, T, manifest(), ig_state(T)[ "days"][T], tmp_path)[0] == "A"
+    (tmp_path / "results" / f"{T}.json").write_text(json.dumps({"winner": "F"}))
+    assert R.choose_variant(t, T, manifest(), ig_state(T)["days"][T], tmp_path)[0] == "F"

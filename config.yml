@@ -240,17 +240,18 @@ youtube:
 
 # TikTok robot (Actions tab, "TikTok robot"). Posts the same video as the Shorts robot, at the same time, to
 # TikTok @humiwell through Zernio (TikTok won't approve an own-account app). Guide: docs/TIKTOK.md.
-# Needs the ZERNIO_API_KEY secret. Live from 13 Dec 2026: first post is the 14 Dec podcast at 11:45.
+# Needs the ZERNIO_API_KEY secret. Live from 13 Dec 2026 (test posts by hand: 2026-12-09 B-roll, pod-2026-12-11).
 tiktok:
   enabled: true
   # true = practice mode: it shows what it WOULD post, and posts nothing.
   dry_run: false
-  # Only batches with a trial date on or after this day go to TikTok.
-  start_date: "2026-12-13"
+  # Only batches with a trial date on or after this day go to TikTok (B-roll winners post 3 days after the
+  # trial, so 10 Dec gives the 13 Dec 18:00 post, the same as YouTube). Podcasts start later, see below.
+  start_date: "2026-12-10"
   username: humiwell
   account_id: "6b1ddf3b53e04e9e49d1b0c1"
   max_posts_per_day: 4
-  max_age_days: 4
+  max_age_days: 5
   fallback_after_days: 5
   # Plain text under each caption (TikTok captions have no links).
   link: "humiwell.co.uk/tools"
@@ -278,6 +279,7 @@ tiktok:
   # Podcast: one calm piano track quietly under the voice, like Pearl of Wisdom at 12 on Instagram.
   podcast:
     enabled: true
+    start_date: "2026-12-12"   # older podcasts stay off TikTok (pod-2026-12-11 went up by hand as the test)
     slot: "11:45"
     pick: A
     music: sound

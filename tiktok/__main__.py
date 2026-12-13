@@ -6,6 +6,7 @@
   sounds [GB]         calm-looking tracks from TikTok's Commercial Music Library (clip ids for config.yml)
   preview <batch>     ask TikTok (through Zernio's dryRun) whether that batch could post now; posts nothing
   draft <batch>       send that batch's video to the Humiwell TikTok inbox as a DRAFT (nothing is published)
+  post-now <batch>    post that batch to TikTok NOW (public), through the normal robot path (state, never twice)
 
 Secret: ZERNIO_API_KEY. Settings: the tiktok: block in config.yml. See docs/TIKTOK.md.
 """
@@ -127,6 +128,40 @@ def one_batch(cfg, t, manifests, key, mode, log=print):
     return 0
 
 
+def post_now(cfg, t, manifests, key, log=print):
+    """Posts one batch now, public, through the robot (claim, Idempotency-Key, state). Ignores slot times."""
+    from reels.common import batch_kind
+    from shorts.pick import Decision
+    from .robot import choose_variant, pick_sound
+    from .settings import lane_settings
+    if key not in manifests:
+        log(f"No batch called {key!r}.")
+        return 1
+    st = store.load()
+    if (st["batches"].get(key) or {}).get("post_id"):
+        log(f"{key} is already on TikTok ({st['batches'][key].get('url') or st['batches'][key]['post_id']}).")
+        return 1
+    m = manifests[key]
+    ig = load_state()
+    variant, why = choose_variant(t, key, m, (ig.get("days") or {}).get(key))
+    if not variant:
+        log(f"{key}: nothing to post ({why}).")
+        return 1
+    robot = Robot(cfg, dict(t, dry_run=False), make_zernio(), manifests, ig, st, now_utc(), log=log)
+    if robot.check_account() is False:
+        return 1
+    kind = batch_kind(m)
+    L = lane_settings(t, kind)
+    sound = pick_sound(L.get("sounds"), key) if L.get("music") == "sound" else None
+    if L.get("music") == "sound" and not sound:
+        log(f"{key}: no sound set for this lane. Not posting silent.")
+        return 1
+    result = robot._post(Decision(key, kind, "due", variant, f"posted by hand ({why})"), L, sound)
+    rec = st["batches"].get(key) or {}
+    log(f"Result: {result} | {rec.get('url') or rec.get('post_id')}")
+    return 0 if result in ("posted", "publishing", "scheduled") else 1
+
+
 def main(argv):
     if len(argv) < 2 or argv[1] in ("-h", "--help", "help"):
         print(__doc__)
@@ -142,6 +177,8 @@ def main(argv):
         return check(t)
     if cmd == "sounds":
         return sounds(t, argv[2] if len(argv) > 2 else "GB")
+    if cmd == "post-now":
+        return post_now(cfg, t, manifests, argv[2] if len(argv) > 2 else "")
     if cmd in ("preview", "draft"):
         return one_batch(cfg, t, manifests, argv[2] if len(argv) > 2 else "", cmd)
     print(f"Unknown command {cmd!r}.\n{__doc__}")
