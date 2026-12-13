@@ -8,10 +8,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7537788811175456768",
+      "posted_at": "2026-12-13T08:01:11.451289+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 night mistakes that show up on a man's face",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537788811175456768/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7537788811175456768",
       "video_urn": "urn:li:video:D4E10AQHTwW3yMLhstg"
     },
     "pod-2026-12-11": {
@@ -33,7 +37,7 @@
     }
   },
   "calls": {
-    "count": 17,
+    "count": 18,
     "day": "2026-12-13"
   },
   "issues": {},
