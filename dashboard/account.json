@@ -1,44 +1,159 @@
 {
-  "generated_at": "2026-12-13T06:46:03+00:00",
+  "generated_at": "2026-12-13T22:19:18+00:00",
   "profile": {
     "id": "17841480490600627",
     "followers_count": 825,
     "follows_count": 12,
-    "media_count": 156,
+    "media_count": 157,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-12T00:00:00+00:00",
     "until": "2026-12-13T00:00:00+00:00",
-    "reach": 2556,
-    "views": 3559,
+    "reach": 2616,
+    "views": 3660,
     "profile_views": 7,
     "accounts_engaged": 18,
     "total_interactions": 21,
     "follows_and_unfollows": {
       "total": null,
-      "follows": null,
-      "unfollows": null,
-      "net": null
+      "follows": 2,
+      "unfollows": 1,
+      "net": 1
     }
   },
-  "follows_1d": null,
+  "follows_1d": 1,
   "account_28d": {
     "since": "2026-11-15T00:00:00+00:00",
     "until": "2026-12-13T00:00:00+00:00",
     "reach": 133858,
-    "views": 265360,
+    "views": 265461,
     "profile_views": 580,
     "accounts_engaged": 1487,
     "total_interactions": 2823,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 140,
-      "unfollows": 30,
-      "net": 110
+      "follows": 142,
+      "unfollows": 31,
+      "net": 111
     }
   },
   "media": [
+    {
+      "id": "18356521711250642",
+      "caption": "Comment PROTEIN for your free protein calculator 🥚\n\nEveryone in their 20s is drinking protein shakes. The people who might need more protein",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dg5viowBFYZ/",
+      "timestamp": "2026-12-13T20:32:03+0000",
+      "like_count": 4,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1009,
+        "reach": 485,
+        "saved": 0,
+        "shares": 0,
+        "likes": 4,
+        "comments": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 8304,
+        "follows": null
+      },
+      "insights_at": "2026-12-13T22:19:18+00:00"
+    },
+    {
+      "id": "17984286144133455",
+      "caption": "Comment PROTEIN for your free protein calculator 🥚\n\nEveryone in their 20s is drinking protein shakes. The people who might need more protein",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dg5Xc6DTKnU/",
+      "timestamp": "2026-12-13T17:01:28+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 173,
+        "reach": 127,
+        "saved": 0,
+        "shares": 1,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5983,
+        "follows": null
+      },
+      "insights_at": "2026-12-13T22:19:18+00:00"
+    },
+    {
+      "id": "18117669587622485",
+      "caption": "Would you like a nutrition plan written around the food you already eat?\n\nWe now offer personal nutrition plans, written by Humaira Shah, ou",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "permalink": "https://www.instagram.com/p/Dg5NNzcgIyo/",
+      "timestamp": "2026-12-13T15:31:30+0000",
+      "like_count": 10,
+      "comments_count": 2,
+      "is_trial": false,
+      "insights": {
+        "views": 365,
+        "reach": 163,
+        "saved": 0,
+        "shares": 3,
+        "likes": 10,
+        "comments": 2,
+        "total_interactions": 15,
+        "ig_reels_avg_watch_time": null,
+        "follows": 0
+      },
+      "insights_at": "2026-12-13T22:19:18+00:00"
+    },
+    {
+      "id": "18120350822033534",
+      "caption": "Comment GLOW for your free look-less-tired picks ✨\n\nThe most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dg44kZcBlOl/",
+      "timestamp": "2026-12-13T12:31:37+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 150,
+        "reach": 112,
+        "saved": 1,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6204,
+        "follows": null
+      },
+      "insights_at": "2026-12-13T22:19:18+00:00"
+    },
+    {
+      "id": "18123395243050738",
+      "caption": "Comment GLOW for your free look-less-tired picks ✨\n\nThe most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dg4Zulzh9KI/",
+      "timestamp": "2026-12-13T08:02:28+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 163,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6212,
+        "follows": null
+      },
+      "insights_at": "2026-12-13T22:19:18+00:00"
+    },
     {
       "id": "18108925874161465",
       "caption": "Comment GLOW for your free look-less-tired picks ✨\n\nThe most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought",
@@ -50,17 +165,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1274,
-        "reach": 953,
+        "views": 1371,
+        "reach": 1031,
         "saved": 2,
         "shares": 0,
         "likes": 4,
         "comments": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 5032,
+        "ig_reels_avg_watch_time": 5189,
         "follows": null
       },
-      "insights_at": "2026-12-13T06:46:03+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18004090109826423",
@@ -83,7 +198,7 @@
         "ig_reels_avg_watch_time": 3507,
         "follows": null
       },
-      "insights_at": "2026-12-13T06:46:03+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18156890554543787",
@@ -106,7 +221,7 @@
         "ig_reels_avg_watch_time": 4741,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17892682422689192",
@@ -119,17 +234,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1348,
-        "reach": 1089,
+        "views": 1350,
+        "reach": 1091,
         "saved": 0,
         "shares": 0,
         "likes": 1,
         "comments": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4617,
+        "ig_reels_avg_watch_time": 4616,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18041153231907598",
@@ -142,17 +257,17 @@
       "comments_count": 2,
       "is_trial": true,
       "insights": {
-        "views": 248,
-        "reach": 197,
+        "views": 267,
+        "reach": 212,
         "saved": 2,
         "shares": 0,
         "likes": 18,
         "comments": 2,
         "total_interactions": 22,
-        "ig_reels_avg_watch_time": 6677,
+        "ig_reels_avg_watch_time": 6555,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17949096540367655",
@@ -175,7 +290,7 @@
         "ig_reels_avg_watch_time": 6705,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18204436282391198",
@@ -198,7 +313,7 @@
         "ig_reels_avg_watch_time": 6901,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18658795639048756",
@@ -221,7 +336,7 @@
         "ig_reels_avg_watch_time": 5664,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17889318888626733",
@@ -244,7 +359,7 @@
         "ig_reels_avg_watch_time": 7181,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18136182883894184",
@@ -267,7 +382,7 @@
         "ig_reels_avg_watch_time": 6693,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18459964954133526",
@@ -276,21 +391,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DgxG_X5Jtti/",
       "timestamp": "2026-12-10T12:03:57+0000",
-      "like_count": 22,
-      "comments_count": 1,
+      "like_count": 23,
+      "comments_count": 2,
       "is_trial": true,
       "insights": {
-        "views": 240,
-        "reach": 183,
+        "views": 246,
+        "reach": 189,
         "saved": 1,
         "shares": 0,
-        "likes": 22,
-        "comments": 1,
-        "total_interactions": 24,
-        "ig_reels_avg_watch_time": 6831,
+        "likes": 23,
+        "comments": 2,
+        "total_interactions": 26,
+        "ig_reels_avg_watch_time": 7300,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18006449925046434",
@@ -313,7 +428,7 @@
         "ig_reels_avg_watch_time": 6629,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17924099724524922",
@@ -326,17 +441,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2027,
-        "reach": 1191,
+        "views": 2039,
+        "reach": 1196,
         "saved": 8,
         "shares": 4,
         "likes": 15,
         "comments": 0,
         "total_interactions": 28,
-        "ig_reels_avg_watch_time": 9697,
+        "ig_reels_avg_watch_time": 9706,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18123427327998283",
@@ -349,17 +464,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2438,
-        "reach": 1349,
+        "views": 2450,
+        "reach": 1355,
         "saved": 10,
         "shares": 9,
         "likes": 7,
         "comments": 0,
         "total_interactions": 26,
-        "ig_reels_avg_watch_time": 21234,
+        "ig_reels_avg_watch_time": 21204,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18152104327583815",
@@ -382,7 +497,7 @@
         "ig_reels_avg_watch_time": 9998,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17890587837506078",
@@ -395,17 +510,17 @@
       "comments_count": 6,
       "is_trial": false,
       "insights": {
-        "views": 615,
-        "reach": 484,
+        "views": 620,
+        "reach": 486,
         "saved": 1,
         "shares": 0,
         "likes": 33,
         "comments": 6,
         "total_interactions": 42,
-        "ig_reels_avg_watch_time": 9207,
+        "ig_reels_avg_watch_time": 9219,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18111772790206512",
@@ -428,7 +543,7 @@
         "ig_reels_avg_watch_time": 9339,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18121353140155429",
@@ -441,17 +556,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2201,
-        "reach": 1233,
+        "views": 2209,
+        "reach": 1238,
         "saved": 1,
         "shares": 2,
         "likes": 17,
         "comments": 0,
         "total_interactions": 20,
-        "ig_reels_avg_watch_time": 13294,
+        "ig_reels_avg_watch_time": 13257,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18205911865377329",
@@ -474,7 +589,7 @@
         "ig_reels_avg_watch_time": 10977,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18398049502163317",
@@ -497,7 +612,7 @@
         "ig_reels_avg_watch_time": 6482,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18171449470470053",
@@ -510,17 +625,17 @@
       "comments_count": 4,
       "is_trial": false,
       "insights": {
-        "views": 349,
-        "reach": 263,
+        "views": 351,
+        "reach": 269,
         "saved": 0,
         "shares": 0,
         "likes": 29,
         "comments": 4,
         "total_interactions": 34,
-        "ig_reels_avg_watch_time": 13724,
+        "ig_reels_avg_watch_time": 13641,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17967438174227263",
@@ -543,7 +658,7 @@
         "ig_reels_avg_watch_time": 5668,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18654432550049830",
@@ -556,17 +671,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 3812,
+        "views": 3817,
         "reach": 2130,
         "saved": 4,
         "shares": 0,
         "likes": 13,
         "comments": 0,
         "total_interactions": 17,
-        "ig_reels_avg_watch_time": 12039,
+        "ig_reels_avg_watch_time": 12037,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17875645956633858",
@@ -589,7 +704,7 @@
         "ig_reels_avg_watch_time": 11169,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17915784204311403",
@@ -602,17 +717,17 @@
       "comments_count": 1,
       "is_trial": true,
       "insights": {
-        "views": 50095,
-        "reach": 23325,
+        "views": 50155,
+        "reach": 23347,
         "saved": 17,
         "shares": 6,
         "likes": 109,
         "comments": 1,
         "total_interactions": 138,
-        "ig_reels_avg_watch_time": 15758,
+        "ig_reels_avg_watch_time": 15766,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18122096282009125",
@@ -626,7 +741,7 @@
       "is_trial": true,
       "insights": {
         "views": 7900,
-        "reach": 3560,
+        "reach": 3566,
         "saved": 7,
         "shares": 7,
         "likes": 21,
@@ -635,7 +750,7 @@
         "ig_reels_avg_watch_time": 17703,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17961953055334696",
@@ -658,7 +773,7 @@
         "ig_reels_avg_watch_time": 7031,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18442815292181505",
@@ -671,17 +786,17 @@
       "comments_count": 4,
       "is_trial": false,
       "insights": {
-        "views": 457,
-        "reach": 301,
+        "views": 459,
+        "reach": 303,
         "saved": 2,
         "shares": 0,
         "likes": 25,
         "comments": 4,
         "total_interactions": 31,
-        "ig_reels_avg_watch_time": 7645,
+        "ig_reels_avg_watch_time": 7672,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "17920536354531307",
@@ -694,8 +809,8 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1944,
-        "reach": 1227,
+        "views": 1952,
+        "reach": 1232,
         "saved": 4,
         "shares": 0,
         "likes": 15,
@@ -704,7 +819,7 @@
         "ig_reels_avg_watch_time": 8843,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18081015950755634",
@@ -727,7 +842,7 @@
         "ig_reels_avg_watch_time": 9433,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18021246935745445",
@@ -740,17 +855,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 150,
-        "reach": 115,
+        "views": 151,
+        "reach": 116,
         "saved": 1,
         "shares": 0,
         "likes": 1,
         "comments": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6697,
+        "ig_reels_avg_watch_time": 6641,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18063288299558459",
@@ -773,7 +888,7 @@
         "ig_reels_avg_watch_time": 5509,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18046836170637170",
@@ -796,7 +911,7 @@
         "ig_reels_avg_watch_time": 10441,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18080531303733288",
@@ -809,17 +924,17 @@
       "comments_count": 6,
       "is_trial": false,
       "insights": {
-        "views": 336,
-        "reach": 204,
+        "views": 337,
+        "reach": 205,
         "saved": 0,
         "shares": 0,
         "likes": 21,
         "comments": 6,
         "total_interactions": 27,
-        "ig_reels_avg_watch_time": 7433,
+        "ig_reels_avg_watch_time": 7408,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     },
     {
       "id": "18114903062242677",
@@ -842,125 +957,18 @@
         "ig_reels_avg_watch_time": 6298,
         "follows": null
       },
-      "insights_at": "2026-12-12T22:45:14+00:00"
-    },
-    {
-      "id": "18113212145255914",
-      "caption": "Comment MENO for your free symptom diary 🌸\n\nMenopause has become one of the most profitable words in wellness.\n\nThe Guardian reported this m",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dgj0zLaHOp5/",
-      "timestamp": "2026-12-05T08:14:39+0000",
-      "like_count": 1,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 127,
-        "reach": 107,
-        "saved": 0,
-        "shares": 0,
-        "likes": 1,
-        "comments": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4729,
-        "follows": null
-      },
-      "insights_at": "2026-12-12T22:45:14+00:00"
-    },
-    {
-      "id": "17927077677451705",
-      "caption": "Comment CALM for your free guided switch-off 🌙\n\nWe call it a busy season. HSE's latest figures call it something else.\n\n891,000 workers in G",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dgiqi2lkqze/",
-      "timestamp": "2026-12-04T21:25:46+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 147,
-        "reach": 113,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6004,
-        "follows": null
-      },
-      "insights_at": "2026-12-12T22:45:14+00:00"
-    },
-    {
-      "id": "18136557262805361",
-      "caption": "Comment CALM for your free guided switch-off 🌙\n\nWe call it a busy season. HSE's latest figures call it something else.\n\n891,000 workers in G",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgiPfA3iX_R/",
-      "timestamp": "2026-12-04T17:29:18+0000",
-      "like_count": 15,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 1788,
-        "reach": 1131,
-        "saved": 9,
-        "shares": 3,
-        "likes": 15,
-        "comments": 0,
-        "total_interactions": 27,
-        "ig_reels_avg_watch_time": 10670,
-        "follows": null
-      },
-      "insights_at": "2026-12-12T22:45:14+00:00"
-    },
-    {
-      "id": "18141860212632193",
-      "caption": "Between the 9–5, family commitments, endless life admin and British winter, looking after yourself shouldn’t feel like another job.\n\nYou don",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dgh7cLwMwdN/",
-      "timestamp": "2026-12-04T14:34:31+0000",
-      "like_count": 24,
-      "comments_count": 0,
-      "is_trial": false,
-      "insights": {
-        "views": 506,
-        "reach": 347,
-        "saved": 0,
-        "shares": 1,
-        "likes": 24,
-        "comments": 0,
-        "total_interactions": 25,
-        "ig_reels_avg_watch_time": 5088,
-        "follows": null
-      },
-      "insights_at": "2026-12-12T22:45:14+00:00"
-    },
-    {
-      "id": "18173943538462121",
-      "caption": "Comment CALM for your free guided switch-off 🌙\n\nWe call it a busy season. HSE's latest figures call it something else.\n\n891,000 workers in G",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DghvnZMir1Y/",
-      "timestamp": "2026-12-04T12:50:57+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 144,
-        "reach": 105,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6200,
-        "follows": null
-      },
-      "insights_at": "2026-12-12T22:45:14+00:00"
+      "insights_at": "2026-12-13T22:19:18+00:00"
     }
   ],
   "trending_audio": [
+    {
+      "id": "1131397459622829",
+      "title": "Hot Cocoa Swing",
+      "artist": "Peaceful Reveries",
+      "type": "music",
+      "duration_ms": 146140,
+      "ads_eligible": false
+    },
     {
       "id": "2387834618643651",
       "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
@@ -970,11 +978,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1131397459622829",
-      "title": "Hot Cocoa Swing",
-      "artist": "Peaceful Reveries",
+      "id": "1035248486298561",
+      "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "artist": "JADE, Lara Raj",
       "type": "music",
-      "duration_ms": 146140,
+      "duration_ms": 213000,
       "ads_eligible": false
     },
     {
@@ -994,51 +1002,11 @@
       "ads_eligible": false
     },
     {
-      "id": "774126508789756",
-      "title": "So Fresh, So Clean",
-      "artist": "Outkast",
+      "id": "817815535219764",
+      "title": "American Pie",
+      "artist": "Don McLean",
       "type": "music",
-      "duration_ms": 240026,
-      "ads_eligible": false
-    },
-    {
-      "id": "1162230486265554",
-      "title": "Vintage December",
-      "artist": "Peaceful Reveries",
-      "type": "music",
-      "duration_ms": 122660,
-      "ads_eligible": false
-    },
-    {
-      "id": "1488892126453832",
-      "title": "My Moon My Man",
-      "artist": "Abachia",
-      "type": "music",
-      "duration_ms": 167021,
-      "ads_eligible": false
-    },
-    {
-      "id": "773836271348051",
-      "title": "Meet you at the Graveyard",
-      "artist": "Cleffy",
-      "type": "music",
-      "duration_ms": 172137,
-      "ads_eligible": false
-    },
-    {
-      "id": "1670535227978184",
-      "title": "vintage vuitton",
-      "artist": "earfzilla",
-      "type": "music",
-      "duration_ms": 86964,
-      "ads_eligible": false
-    },
-    {
-      "id": "994199147651257",
-      "title": "Enna Solla Pogirai",
-      "artist": "Shankar Mahadevan",
-      "type": "music",
-      "duration_ms": 360880,
+      "duration_ms": 513000,
       "ads_eligible": false
     },
     {
@@ -1050,67 +1018,59 @@
       "ads_eligible": false
     },
     {
-      "id": "147372449507670",
-      "title": "Shooting Stars",
-      "artist": "Bag Raiders",
-      "type": "music",
-      "duration_ms": 235813,
-      "ads_eligible": false
-    },
-    {
-      "id": "1076547086228050",
-      "title": "UEFA Champions League Legacy Anthem",
-      "artist": "UEFA, Tony Britten",
-      "type": "music",
-      "duration_ms": 41657,
-      "ads_eligible": false
-    },
-    {
-      "id": "2297690564428211",
-      "title": "Little December Things",
+      "id": "1162230486265554",
+      "title": "Vintage December",
       "artist": "Peaceful Reveries",
       "type": "music",
-      "duration_ms": 166660,
+      "duration_ms": 122660,
       "ads_eligible": false
     },
     {
-      "id": "2370628820359785",
-      "title": "Love is Blind (Feat. Jung Kook of BTS)",
-      "artist": "CODE KUNST, Jung Kook",
+      "id": "1194195389613335",
+      "title": "STT",
+      "artist": "Navaan Sandhu, Bajwa",
       "type": "music",
-      "duration_ms": 198000,
+      "duration_ms": 246279,
       "ads_eligible": false
     },
     {
-      "id": "2163179481237121",
-      "title": "Santa Baby",
-      "artist": "Eartha Kitt",
+      "id": "774126508789756",
+      "title": "So Fresh, So Clean",
+      "artist": "Outkast",
       "type": "music",
-      "duration_ms": 170840,
+      "duration_ms": 240026,
       "ads_eligible": false
     },
     {
-      "id": "489011486557781",
-      "title": "Underneath the Tree",
-      "artist": "Kelly Clarkson",
+      "id": "773836271348051",
+      "title": "Meet you at the Graveyard",
+      "artist": "Cleffy",
       "type": "music",
-      "duration_ms": 229638,
+      "duration_ms": 172137,
       "ads_eligible": false
     },
     {
-      "id": "1115641284390454",
-      "title": "What a Lovely Little Day!",
-      "artist": "EMMA JAZZ",
+      "id": "994199147651257",
+      "title": "Enna Solla Pogirai",
+      "artist": "Shankar Mahadevan",
       "type": "music",
-      "duration_ms": 231485,
+      "duration_ms": 360880,
       "ads_eligible": false
     },
     {
-      "id": "872134142019221",
-      "title": "Christmas Joy",
-      "artist": "Vladimir Takinov",
+      "id": "1670535227978184",
+      "title": "vintage vuitton",
+      "artist": "earfzilla",
       "type": "music",
-      "duration_ms": 96668,
+      "duration_ms": 86964,
+      "ads_eligible": false
+    },
+    {
+      "id": "1160767933108169",
+      "title": "Me Gan Gan",
+      "artist": "EF Moon",
+      "type": "music",
+      "duration_ms": 141813,
       "ads_eligible": false
     },
     {
@@ -1122,43 +1082,83 @@
       "ads_eligible": false
     },
     {
-      "id": "2933307176942890",
-      "title": "Fairytale of New York (Instrumental)",
-      "artist": "The Pogues, Kirsty MacColl",
+      "id": "909603828599648",
+      "title": "Rivers and Roads",
+      "artist": "The Head And The Heart",
       "type": "music",
-      "duration_ms": 272706,
+      "duration_ms": 283899,
       "ads_eligible": false
     },
     {
-      "id": "1149816874296018",
-      "title": "December Magic",
-      "artist": "Peaceful Reveries",
+      "id": "1123423733401490",
+      "title": "Tuu",
+      "artist": "Harrdy Sandhu, MixSingh",
       "type": "music",
-      "duration_ms": 177420,
+      "duration_ms": 201854,
       "ads_eligible": false
     },
     {
-      "id": "310515838360175",
-      "title": "white xmas",
-      "artist": "Sabrina Carpenter",
+      "id": "1081822761548007",
+      "title": "Не виновен",
+      "artist": "ICEGERGERT, A-THIS 52",
       "type": "music",
-      "duration_ms": 146188,
+      "duration_ms": 164571,
       "ads_eligible": false
     },
     {
-      "id": "2566297930534632",
-      "title": "The Goal Is Noble.",
-      "artist": "Justin artthur Koz",
+      "id": "2127460020800533",
+      "title": "Winter Wonderland (2012 Sony Remaster)",
+      "artist": "Darlene Love",
       "type": "music",
-      "duration_ms": 61048,
+      "duration_ms": 147133,
       "ads_eligible": false
     },
     {
-      "id": "1160767933108169",
-      "title": "Me Gan Gan",
-      "artist": "EF Moon",
+      "id": "147372449507670",
+      "title": "Shooting Stars",
+      "artist": "Bag Raiders",
       "type": "music",
-      "duration_ms": 141813,
+      "duration_ms": 235813,
+      "ads_eligible": false
+    },
+    {
+      "id": "489011486557781",
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "type": "music",
+      "duration_ms": 229638,
+      "ads_eligible": false
+    },
+    {
+      "id": "872134142019221",
+      "title": "Christmas Joy",
+      "artist": "Vladimir Takinov",
+      "type": "music",
+      "duration_ms": 96668,
+      "ads_eligible": false
+    },
+    {
+      "id": "2163179481237121",
+      "title": "Santa Baby",
+      "artist": "Eartha Kitt",
+      "type": "music",
+      "duration_ms": 170840,
+      "ads_eligible": false
+    },
+    {
+      "id": "2403619383769725",
+      "title": "Desert Chant (from \"Dune: Part Three\")",
+      "artist": "Timothée Chalamet, Hans Zimmer",
+      "type": "music",
+      "duration_ms": 153999,
+      "ads_eligible": false
+    },
+    {
+      "id": "1128131513460546",
+      "title": "Ethernal",
+      "artist": "Yilow",
+      "type": "music",
+      "duration_ms": 64457,
       "ads_eligible": false
     }
   ],
