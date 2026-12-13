@@ -142,14 +142,20 @@ def main(argv):
             facebook.run(cfg, state, manifests, now, checkpoint=checkpoint if live else None, graph=graph)
         except Exception as e:  # noqa: BLE001 - Facebook must never stop Instagram posting
             print(f"Facebook step failed: {e}")
+        written = []
         if graph is not None:
-            results.run(cfg, state, graph, manifests, now)
+            written = results.run(cfg, state, graph, manifests, now) or []
         try:
             notion.run(cfg, state, manifests)
         except Exception as e:  # noqa: BLE001 - Notion must never stop posting
             print(f"Notion step failed: {e}")
         if live and not checkpoint():
             return _sync_failed("after posting", cfg)
+        if live and written and publish.tiktok_trigger(cfg):
+            # A winner is known (17:00): start the TikTok robot now so it can schedule the 18:00 post,
+            # without waiting for its own hourly run (GitHub's schedule skips runs when busy).
+            from .common import trigger_tiktok
+            trigger_tiktok()
         nxt = publish.next_slot_with_work(cfg, state, manifests, now)
         if (cfg.get("dry_run", True) or cfg.get("paused") or state.get("paused_until")
                 or nxt is None or nxt - now > window or nxt > stop_by):

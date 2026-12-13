@@ -74,7 +74,9 @@ def issue_due(cfg, key):
 
 
 def run(cfg, state, graph, manifests, now, log=print):
+    """Writes the results reports that are due. Returns the batch keys it wrote."""
     dry = cfg.get("dry_run", True)
+    written = []
     for d, day in sorted(state["days"].items()):
         if day.get("results_done"):
             continue
@@ -92,11 +94,13 @@ def run(cfg, state, graph, manifests, now, log=print):
             log(f"  could not read insights yet: {e}")
             continue
         write_report(d, report)
+        written.append(d)
         if key_kind(d) != "podcast":   # podcasts go straight to the feed: nothing to decide, so no issue
             title, body = issue_text(report)
             open_issue(title, body, dry, labels=("robot", "results"))
         day["results_done"] = True
         save_state(state)
+    return written
 
 
 def build_report(cfg, d, day, manifest, graph):

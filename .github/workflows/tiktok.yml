@@ -5,7 +5,8 @@ name: TikTok robot
 
 on:
   schedule:
-    - cron: "35 * * * *"
+    # Also started by the Instagram robot right after a podcast posts and right after results come in (17:00).
+    - cron: "5,35 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
