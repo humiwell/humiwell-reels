@@ -96,10 +96,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7537920946733641728",
+      "posted_at": "2026-12-13T16:46:15.308569+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 daily mistakes that make you look tired",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537920946733641728/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7537920946733641728",
       "video_urn": "urn:li:video:D4E10AQH7AxgLKVjK9g"
     },
     "pod-2026-12-11": {
@@ -125,7 +129,7 @@
     }
   },
   "calls": {
-    "count": 49,
+    "count": 50,
     "day": "2026-12-13"
   },
   "issues": {},
