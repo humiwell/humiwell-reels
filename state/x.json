@@ -4,6 +4,36 @@
     "username": "humiwell"
   },
   "batches": {
+    "2026-12-10": {
+      "attempts": 0,
+      "claimed_at": "2026-12-13T19:35:48.091992+00:00",
+      "marker": "hw-x-2026-12-10-F",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "request": {
+        "content": "Two extra hours in bed on Sunday feels like rest. Your body clock treats it more like a short flight east.\n\nShifting your sleep at weekends and snapping back on Monday is often called social jet lag.\n\n#SleepTipsUK #SundayReset\nFree tools: link in bio",
+        "externalId": "hw-x-2026-12-10-F",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1797190562747_9b3fa298ce156104_2026-12-10_F_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "publishNow": true
+      },
+      "scheduled_for": "2026-12-13T19:35:48.091992+00:00",
+      "status": "posting",
+      "variant": "F"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
