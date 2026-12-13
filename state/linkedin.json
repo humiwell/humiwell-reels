@@ -66,6 +66,20 @@
       "video_id": "urn:li:ugcPost:7537856844657020928",
       "video_urn": "urn:li:video:D4E10AQGQOJj3ssY_dg"
     },
+    "2026-11-16": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-13T14:46:06.593847+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "Stop walking at one pace. Try this instead",
+      "variant": "B",
+      "video_urn": "urn:li:video:D4E10AQGn3OwM4rtIiQ"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -89,7 +103,7 @@
     }
   },
   "calls": {
-    "count": 33,
+    "count": 42,
     "day": "2026-12-13"
   },
   "issues": {},
