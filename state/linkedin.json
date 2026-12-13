@@ -74,10 +74,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7537890701947371521",
+      "posted_at": "2026-12-13T14:46:06.593847+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Stop walking at one pace. Try this instead",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537890701947371521/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7537890701947371521",
       "video_urn": "urn:li:video:D4E10AQGn3OwM4rtIiQ"
     },
     "pod-2026-12-11": {
@@ -103,7 +107,7 @@
     }
   },
   "calls": {
-    "count": 42,
+    "count": 43,
     "day": "2026-12-13"
   },
   "issues": {},
