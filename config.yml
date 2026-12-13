@@ -316,4 +316,4 @@ linkedin:
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
   song:         {enabled: false, slot: "19:15", pick: A, music: none}
   # Podcast: one fixed calm track quietly under the voice. Placeholder name until the Suno track is in the repo.
-  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.07, track: "linkedin/humiwell-calm-bed.mp3"}
+  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.07, track: "linkedin/01-humiwell-new-light.mp3"}

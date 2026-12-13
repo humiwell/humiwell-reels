@@ -113,7 +113,7 @@ The code works once and only for 30 minutes.
 
 Put the LinkedIn tracks (our own Suno instrumentals, no singing) in the `linkedin/` folder of
 `humiwell/humiwell-music`. Name the podcast bed track to match `linkedin: podcast: track` in `config.yml`
-(now a placeholder: `linkedin/humiwell-calm-bed.mp3`), or change that line to the real file name.
+(now `linkedin/01-humiwell-new-light.mp3`, Suno track "Humiwell New Light" take 2, picked by Sajjad on 13 Dec 2026), or change that line to another file name.
 
 ### 8. Test, then go live
 

@@ -49,7 +49,7 @@ class FakePage:
 
 
 class FakeMedia:
-    def __init__(self, tracks=("linkedin-one.mp3", "linkedin-two.mp3", "humiwell-calm-bed.mp3"), problem=None):
+    def __init__(self, tracks=("linkedin-one.mp3", "linkedin-two.mp3", "01-humiwell-new-light.mp3"), problem=None):
         self._tracks = [Path(t) for t in tracks]
         self.prepared = []
         self.dir = None
@@ -155,7 +155,7 @@ def test_podcast_after_instagram_with_fixed_quiet_track(env):
     robot.run()
     assert len(page.posts) == 1
     _, key, variant, mode, track, vol = media.prepared[0]
-    assert (key, variant, mode, track, vol) == (P, "A", "bed", "humiwell-calm-bed.mp3", 0.07)
+    assert (key, variant, mode, track, vol) == (P, "A", "bed", "01-humiwell-new-light.mp3", 0.07)
 
 
 def test_podcast_waits_for_instagram(env):
@@ -694,3 +694,24 @@ def test_cli_run_without_secrets_is_a_clean_no_op(monkeypatch, capsys):
     out = capsys.readouterr().out
     assert "LinkedIn not connected yet" in out and "[issue" not in out
     assert not store.STATE_FILE.exists()
+
+
+def test_broll_rotation_never_uses_the_podcast_bed(tmp_path):
+    from pathlib import Path
+    from linkedin import settings as S
+    from linkedin.robot import Robot
+    s = S.load()
+    s = s[1] if isinstance(s, tuple) else s
+    names = ["01-humiwell-new-light.mp3", "02-humiwell-easy-day.mp3", "03-humiwell-bright-morning.mp3"]
+    tracks = [Path(tmp_path / n) for n in names]
+
+    class M:
+        def tracks(self):
+            return tracks
+    r = Robot.__new__(Robot)
+    r.s, r.media = s, M()
+    broll = S.lane_settings(s, "broll")
+    podcast = S.lane_settings(s, "podcast")
+    picked = {r._track(f"2026-12-{d:02d}", {}, broll).name for d in range(1, 29)}
+    assert picked == {"02-humiwell-easy-day.mp3", "03-humiwell-bright-morning.mp3"}
+    assert r._track("pod-2026-12-20", {}, podcast).name == "01-humiwell-new-light.mp3"

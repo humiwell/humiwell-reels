@@ -13,6 +13,7 @@ Every LinkedIn call is counted per UK day in state/linkedin.json ("calls"), and 
 linkedin: daily_call_limit (80, under the Development tier's 100 a day).
 """
 from datetime import datetime
+from pathlib import Path
 
 from reels.common import key_date, local_tz, open_issue, video_url
 from reels.results import issue_due
@@ -187,6 +188,11 @@ class Robot:
 
     def _track(self, key, rec, L):
         tracks = self.media.tracks() if self.media else []
+        if not L.get("track"):
+            # A rotating lane (B-roll) never uses another lane's fixed track (the podcast bed stays the podcast's).
+            fixed = {Path(str(x.get("track"))).name for x in (lane_settings(self.s, k) for k in ("podcast", "broll", "talking_head", "song"))
+                     if isinstance(x, dict) and x.get("track")}
+            tracks = [t for t in tracks if t.name not in fixed]
         return pick_track(tracks, key, (rec.get("music") or {}).get("track"), L.get("track"))
 
     def _music_problem(self, L):

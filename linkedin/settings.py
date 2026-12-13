@@ -46,7 +46,7 @@ DEFAULTS = {
     "talking_head": {"enabled": False, "slot": "12:30", "pick": "winner", "music": "none"},
     "song": {"enabled": False, "slot": "19:15", "pick": "A", "music": "none"},
     "podcast": {"enabled": True, "slot": "11:45", "pick": "A", "music": "bed", "bed_volume": 0.07,
-                "track": "linkedin/humiwell-calm-bed.mp3"},
+                "track": "linkedin/01-humiwell-new-light.mp3"},
     # LinkedIn's own tracks only: the linkedin/ folder of the private humiwell/humiwell-music repo
     # (read with the YT_MUSIC_DEPLOY_KEY secret). Never Instagram audio, never the YouTube tracks.
     "music": {"repo": "humiwell/humiwell-music", "folder": "linkedin", "local_dir": "", "lufs": -14,
