@@ -145,6 +145,18 @@ and never uploads the same batch twice. Settings are under `youtube:` in `config
 It ships in practice mode (`dry_run: true`, `privacy: private`) and does nothing until the YouTube secrets are set.
 Setup steps, going live and stopping it: [docs/YOUTUBE.md](docs/YOUTUBE.md).
 
+## LinkedIn Page (third robot)
+
+The LinkedIn robot (Actions tab, "LinkedIn robot") posts the same two videos as YouTube to the Humiwell LinkedIn
+Company Page: the podcast at 11:45 right after Instagram posts it, and the B-roll winner at 18:00. It mixes in
+music from the `linkedin/` folder of our private music repo (never Instagram or YouTube tracks), writes a calm,
+professional caption (a hand-written `linkedin.caption` in the manifest or Notion wins), puts the free tool link
+straight in the caption, and never posts the same batch twice. At most 2 posts a day, no backfill. Settings are
+under `linkedin:` in `config.yml`.
+
+It ships in practice mode (`dry_run: true`) and does nothing until the LinkedIn app, org id and login are set up.
+Setup, the login, what each issue means and going live: [docs/LINKEDIN.md](docs/LINKEDIN.md).
+
 ## Files
 
 | Path | What it is |
@@ -157,4 +169,6 @@ Setup steps, going live and stopping it: [docs/YOUTUBE.md](docs/YOUTUBE.md).
 | `dashboard/` | Daily account numbers for the dashboard (read-only robot) |
 | `reels/` | The code (Instagram robot) |
 | `shorts/`, `state/youtube.json`, `results/youtube/` | The YouTube Shorts robot, its memory and its results |
+| `linkedin/`, `state/linkedin.json` | The LinkedIn Page robot and its memory (no tokens in it) |
+| `docs/linkedin-login/` | The page LinkedIn sends you back to after you press Allow (GitHub Pages) |
 | `tests/` | Practice runs against a fake Instagram |

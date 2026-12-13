@@ -1,0 +1,53 @@
+# Finishes a LinkedIn Page login. Starts when the repo owner creates the "LinkedIn Page login code" issue
+# (the login page fills that issue in for you). Issues from anyone else are ignored.
+# The new token is saved as the LINKEDIN_PAGE_TOKEN secret (needs GH_SECRETS_TOKEN). It is never written to a file.
+name: LinkedIn Page login
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: linkedin-robot
+  cancel-in-progress: false
+
+jobs:
+  login:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'LinkedIn Page login code')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Swap the code for a new login
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          LINKEDIN_PAGE_CLIENT_ID: ${{ secrets.LINKEDIN_PAGE_CLIENT_ID }}
+          LINKEDIN_PAGE_CLIENT_SECRET: ${{ secrets.LINKEDIN_PAGE_CLIENT_SECRET }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m linkedin login
+      - name: Save the login dates
+        if: always()
+        run: |
+          git config user.name "linkedin-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -e state/linkedin.json ]; then git add state/linkedin.json; fi
+          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
+          git commit -m "LinkedIn robot: new login saved (dates only)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash --quiet && git push --quiet && exit 0
+            sleep 10
+          done
+          exit 1

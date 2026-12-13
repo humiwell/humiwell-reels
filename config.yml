@@ -287,3 +287,33 @@ tiktok:
     voice_volume: 100
     sounds:
       - "7315740140126685185"   # under the snowy sky (noru), 2:30 long, soft piano
+
+# LinkedIn robot (linkedin/, .github/workflows/linkedin.yml, docs/LINKEDIN.md): posts the same two videos as YouTube
+# to the Humiwell LinkedIn Company Page, the podcast after Instagram posts it at 11:45 and the B-roll winner at 18:00.
+# Until org_id and the LINKEDIN_PAGE_* secrets are set it only logs "LinkedIn not connected yet".
+linkedin:
+  enabled: true
+  # true = practice mode: it shows what it WOULD post (video, music, caption), and posts nothing.
+  dry_run: true
+  # The Humiwell Page's number, from linkedin.com/company/<number>/admin (docs/LINKEDIN.md, step 5).
+  org_id: ""
+  # Empty = the day of the first live run, so nothing older is posted (no backfill).
+  start_date: ""
+  max_posts_per_day: 2
+  max_age_days: 3
+  fallback_after_days: 5
+  # LinkedIn API version (year + month). LinkedIn retires each version after about a year.
+  api_version: "202611"
+  scopes: "r_organization_social w_organization_social"
+  # Development tier: 100 calls a day per member. The robot stops at this many per UK day.
+  daily_call_limit: 80
+  warn_days_before_expiry: 10
+  hashtags_max: 3
+  # Music only from the linkedin/ folder of the private humiwell/humiwell-music repo (our own Suno tracks).
+  # Never Instagram audio, never the YouTube tracks. No music found = the robot waits and says why.
+  music: {repo: "humiwell/humiwell-music", folder: "linkedin", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}
+  broll:        {enabled: true, slot: "18:00", pick: winner, music: add}    # rotates through linkedin/ by date
+  talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
+  song:         {enabled: false, slot: "19:15", pick: A, music: none}
+  # Podcast: one fixed calm track quietly under the voice. Placeholder name until the Suno track is in the repo.
+  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.07, track: "linkedin/humiwell-calm-bed.mp3"}

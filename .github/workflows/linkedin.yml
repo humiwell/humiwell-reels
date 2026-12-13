@@ -1,0 +1,100 @@
+# The LinkedIn robot. Every hour (and straight after the Instagram robot posts a podcast) it posts at most ONE due
+# video to the Humiwell LinkedIn Company Page, the same video and time as the YouTube Shorts robot. See docs/LINKEDIN.md.
+# Until linkedin: org_id and the LINKEDIN_PAGE_* secrets are set it only logs "LinkedIn not connected yet" and stops.
+name: LinkedIn robot
+
+on:
+  schedule:
+    - cron: "35 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Force practice mode for this run (posts nothing)"
+        type: boolean
+        default: false
+      step:
+        description: "run = normal robot run, plan = what goes next, check = settings, login, Page and music (posts nothing), preview = make the batch below as a downloadable video + caption (posts nothing), test-post = post the batch below to the Page now, login-link = show the login link"
+        type: choice
+        options: [run, plan, check, preview, test-post, login-link]
+        default: run
+      batch:
+        description: "preview / test-post: a batch folder name, e.g. 2026-12-10 or pod-2026-12-14"
+        type: string
+        default: ""
+      confirm:
+        description: "test-post only: type POST to allow a real public post"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: linkedin-robot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      LINKEDIN_PAGE_CLIENT_ID: ${{ secrets.LINKEDIN_PAGE_CLIENT_ID }}
+      LINKEDIN_PAGE_CLIENT_SECRET: ${{ secrets.LINKEDIN_PAGE_CLIENT_SECRET }}
+      LINKEDIN_PAGE_TOKEN: ${{ secrets.LINKEDIN_PAGE_TOKEN }}
+      LINKEDIN_PAGE_REFRESH_TOKEN: ${{ secrets.LINKEDIN_PAGE_REFRESH_TOKEN }}
+      GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+      YT_MUSIC_DEPLOY_KEY: ${{ secrets.YT_MUSIC_DEPLOY_KEY }}
+      YT_MUSIC_REPO_TOKEN: ${{ secrets.YT_MUSIC_REPO_TOKEN }}
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FORCE_DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+      CONNECTED: ${{ secrets.LINKEDIN_PAGE_TOKEN != '' }}
+      STEP: ${{ inputs.step || 'run' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Install ffmpeg (only when it is needed)
+        if: env.CONNECTED == 'true' || env.STEP == 'preview'
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: LinkedIn robot
+        env:
+          BATCH: ${{ inputs.batch }}
+          CONFIRM: ${{ inputs.confirm }}
+          LINKEDIN_PREVIEW_DIR: linkedin-preview
+        run: |
+          case "$STEP" in
+            preview) python -m linkedin preview "$BATCH" ;;
+            test-post)
+              if [ "$CONFIRM" != "POST" ]; then echo "Type POST in the confirm box to make a real test post. Nothing posted."; exit 1; fi
+              python -m linkedin test-post "$BATCH" ;;
+            *) python -m linkedin "$STEP" ;;
+          esac
+      - name: Upload the preview (video with music + caption)
+        if: always() && env.STEP == 'preview'
+        uses: actions/upload-artifact@v4
+        with:
+          name: linkedin-preview-${{ inputs.batch }}
+          path: linkedin-preview/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "linkedin-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Only the LinkedIn robot's own file, so it never clashes with the other robots. It holds no tokens.
+          if [ -e state/linkedin.json ]; then git add state/linkedin.json; fi
+          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
+          git commit -m "LinkedIn robot: update state"
+          for i in 1 2 3; do
+            git pull --rebase --autostash --quiet && git push --quiet && exit 0
+            sleep 10
+          done
+          exit 1

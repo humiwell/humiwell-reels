@@ -31,21 +31,30 @@ class MediaError(Exception):
 
 
 # ---- music tracks -----------------------------------------------------------
-def list_tracks(folder):
+def list_tracks(folder, exclude=()):
+    """Every music file in the folder and its sub-folders. exclude: names of top-level sub-folders to leave out
+    (YouTube leaves out linkedin/, whose tracks are only for the LinkedIn robot)."""
     if not folder or not Path(folder).is_dir():
         return []
+    skip = {str(x).strip("/") for x in (exclude or ()) if str(x).strip("/")}
+
+    def wanted(p):
+        rel = p.relative_to(folder).parts
+        return not (len(rel) > 1 and rel[0] in skip)
     return sorted((p for p in Path(folder).rglob("*") if p.is_file() and p.suffix.lower() in AUDIO_EXT
-                   and ".git" not in p.parts), key=lambda p: p.name.lower())
+                   and ".git" not in p.parts and wanted(p)), key=lambda p: p.name.lower())
 
 
 def pick_track(tracks, key, remembered=None, fixed=None):
     """One track per batch, rotating by trial date so neighbouring days differ. A track already chosen
     for this batch (remembered, a file name) is kept, so a retry uses the same music.
     fixed: a lane's own track (file name, e.g. podcast-style Shorts always use 06-akatsuki-rising-the-mini-vandals.mp3). If it is
-    not in the music repo, None (the robot waits and opens an issue rather than using another track)."""
+    not in the music repo, None (the robot waits and opens an issue rather than using another track).
+    A folder in front of the name (linkedin/calm.mp3) is fine: only the file name is compared."""
     if not tracks:
         return None
     if fixed:
+        fixed = Path(str(fixed)).name
         return next((t for t in tracks if t.name == fixed), None)
     if remembered:
         for t in tracks:
@@ -94,7 +103,9 @@ def clone_music_repo_ssh(repo, private_key, dest, run=None):
 
 class Music:
     """Finds the music folder once per run: config local_dir, then YT_MUSIC_DIR, then the private repo
-    (deploy key YT_MUSIC_DEPLOY_KEY first, else token YT_MUSIC_REPO_TOKEN)."""
+    (deploy key YT_MUSIC_DEPLOY_KEY first, else token YT_MUSIC_REPO_TOKEN).
+    music.folder: only use this sub-folder of it (the LinkedIn robot uses linkedin/).
+    music.exclude: sub-folders to leave out (YouTube leaves out linkedin/)."""
 
     def __init__(self, y, root, log=print):
         self.y, self.root, self.log = y, Path(root), log
@@ -127,10 +138,14 @@ class Music:
                 self.problem = str(e)
         else:
             self.problem = ("no music folder: the YT_MUSIC_DEPLOY_KEY secret is not set "
-                            "and youtube.music.local_dir is empty")
-        self._tracks = list_tracks(folder) if folder else []
-        if folder and not self._tracks:
-            self.problem = f"no music files (mp3, m4a, wav) found in {m.get('repo') if not m.get('local_dir') else folder}"
+                            f"and {m.get('settings_name', 'youtube')}.music.local_dir is empty")
+        sub = str(m.get("folder") or "").strip("/")
+        if folder and sub:
+            folder = folder / sub
+        self._tracks = list_tracks(folder, m.get("exclude") or ()) if folder else []
+        if folder and not self._tracks and not self.problem:
+            where = m.get("repo") if not m.get("local_dir") else folder
+            self.problem = f"no music files (mp3, m4a, wav) found in {where}" + (f" (folder {sub}/)" if sub else "")
         return self._tracks
 
 

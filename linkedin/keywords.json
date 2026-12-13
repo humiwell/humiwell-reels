@@ -1,0 +1,155 @@
+{
+  "_about": "Keyword -> free tool, copied from the humiwell-dm comment bot (keywords.json, SITE_TOOLS_URL https://humiwell.co.uk/tools/<slug>/) on 13 Dec 2026. The LinkedIn robot replies to a comment with the keyword with this link. url (if set) wins over the slug. Add new freebies here too.",
+  "keywords": {
+    "FIBRE": {
+      "slug": "fibre",
+      "title": "30g fibre counter",
+      "aliases": [
+        "FIBER"
+      ]
+    },
+    "KALONJI": {
+      "slug": "kalonji",
+      "title": "easy ways to add kalonji",
+      "aliases": [
+        "KALONGI"
+      ]
+    },
+    "BLOAT": {
+      "slug": "bloat",
+      "title": "less-bloated list"
+    },
+    "ENERGY": {
+      "slug": "energy",
+      "title": "3pm crash fixer"
+    },
+    "SLEEP": {
+      "slug": "sleep",
+      "title": "bedtime calculator"
+    },
+    "CALM": {
+      "slug": "calm",
+      "title": "10-minute switch-off menu"
+    },
+    "WALK": {
+      "slug": "walk",
+      "title": "Japanese walking timer"
+    },
+    "STRONG": {
+      "slug": "strong",
+      "title": "10-minute home strength routine"
+    },
+    "PROTEIN": {
+      "slug": "protein",
+      "title": "protein calculator"
+    },
+    "SUGAR": {
+      "slug": "sugar",
+      "title": "sugar counter"
+    },
+    "LABEL": {
+      "slug": "label",
+      "title": "label checker"
+    },
+    "MEALDEAL": {
+      "slug": "mealdeal",
+      "title": "meal deal builder"
+    },
+    "FIVEADAY": {
+      "slug": "fiveaday",
+      "title": "5 A Day counter"
+    },
+    "BREW": {
+      "slug": "brew",
+      "title": "brew counter"
+    },
+    "PARTY": {
+      "slug": "party",
+      "title": "alcohol-free party plan"
+    },
+    "WINTER": {
+      "slug": "winter",
+      "title": "winter-ready checklist"
+    },
+    "GLOW": {
+      "slug": "glow",
+      "title": "morning and night picks"
+    },
+    "MENO": {
+      "slug": "meno",
+      "title": "symptom diary"
+    },
+    "MOT": {
+      "slug": "mot",
+      "title": "men's health MOT"
+    },
+    "FISH": {
+      "slug": "fish",
+      "title": "oily fish ideas"
+    },
+    "SHOP": {
+      "slug": "shop",
+      "title": "healthy shop list"
+    },
+    "TRIO": {
+      "slug": "trio",
+      "title": "herbal trio guide"
+    },
+    "SUPPS": {
+      "slug": "supps",
+      "title": "supplement checker"
+    },
+    "GROUND": {
+      "slug": "ground",
+      "title": "5-4-3-2-1 walk-through"
+    },
+    "GUT": {
+      "slug": "gut",
+      "title": "food-or-stress gut diary"
+    },
+    "HAIR": {
+      "slug": "hair",
+      "title": "hair health check"
+    },
+    "WORRY": {
+      "slug": "worry",
+      "title": "worry time planner"
+    },
+    "SNORE": {
+      "slug": "snore",
+      "title": "snoring check"
+    },
+    "IRON": {
+      "slug": "iron",
+      "title": "heavy periods and iron check"
+    },
+    "LEAVES": {
+      "slug": "leaves",
+      "title": "Leaves on a stream meditation"
+    },
+    "HUMIWELL": {
+      "slug": "all-tools",
+      "title": "All our free Humiwell tools",
+      "url": "https://humiwell.co.uk/tools/"
+    },
+    "MENOPAUSE": {
+      "slug": "menopause",
+      "title": "symptom diary",
+      "url": "https://humiwell.co.uk/tools/meno/"
+    },
+    "MEDITATION": {
+      "slug": "meditation",
+      "title": "8 free guided meditations",
+      "aliases": [
+        "MEDITATE",
+        "MEDITATIONS",
+        "MEDIATION"
+      ],
+      "url": "https://humiwell.co.uk/tools/?topic=Meditation"
+    },
+    "WAIST": {
+      "slug": "waist",
+      "title": "waist check"
+    }
+  }
+}
