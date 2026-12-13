@@ -247,3 +247,51 @@ def test_choose_variant_uses_winner_then_first_posted(tmp_path):
     assert R.choose_variant(t, T, manifest(), ig_state(T)[ "days"][T], tmp_path)[0] == "A"
     (tmp_path / "results" / f"{T}.json").write_text(json.dumps({"winner": "F"}))
     assert R.choose_variant(t, T, manifest(), ig_state(T)["days"][T], tmp_path)[0] == "F"
+
+
+# ---- Notion link write-back -------------------------------------------------------------
+def test_notion_gets_the_link_only_once_published_and_only_once(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    z, n = FakeZernio(), FakeLinkNotion()
+    robot, st = make(z)
+    robot.notion = n
+    robot.run()                                          # scheduled ahead: no real link yet
+    assert st["batches"][T]["status"] == "scheduled" and n.updates == []
+    for _ in range(2):
+        robot, _ = make(z, now=RESULTS_TIME + timedelta(hours=2), tstate=st)
+        robot.notion = n
+        robot.run()
+    assert n.updates == [("row20261215", {"TikTok": {"url": "https://www.tiktok.com/@humiwell/video/99"}})]
+    assert st["batches"][T]["notion"]["link"].endswith("/99")
+
+
+def test_notion_backfills_older_posts_and_never_stops_posting(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    old = {"status": "posted", "post_id": "old1", "url": "https://www.tiktok.com/@humiwell/video/1"}
+    st = store.empty()
+    st["batches"]["2026-12-09"] = dict(old)
+    z, n = FakeZernio(), FakeLinkNotion(fail=5)
+    robot, st = make(z, tstate=st)
+    robot.notion = n
+    robot.run()                                          # Notion is down: the post still goes
+    assert len(z.posts) == 1 and st["batches"]["2026-12-09"]["notion"]["link_tries"] == 1
+    n.fail = 0
+    robot, _ = make(z, tstate=st, now=RESULTS_TIME + timedelta(minutes=5))
+    robot.notion = n
+    robot.run()
+    assert ("row20261212", {"TikTok": {"url": old["url"]}}) in n.updates
+    assert st["batches"]["2026-12-09"]["notion"] == {"page": "row20261212", "link": old["url"]}
+
+
+def test_published_post_without_a_link_is_asked_again(env):
+    make, issues, events = env
+    z = FakeZernio()
+    z.by_key["k"] = {"_id": "p9", "status": "published", "platforms": []}
+    st = store.empty()
+    st["batches"]["2026-12-09"] = {"status": "posted", "post_id": "p9"}
+    robot, st = make(z, tstate=st)
+    robot.check_posts()
+    rec = st["batches"]["2026-12-09"]
+    assert rec["url"].endswith("/99") and rec["link_checks"] == 1

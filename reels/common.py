@@ -371,3 +371,11 @@ def trigger_tiktok(log=print):
 
 def trigger_linkedin(log=print):
     return trigger_workflow("linkedin.yml", "LinkedIn robot", log)
+
+
+def trigger_x(log=print):
+    return trigger_workflow("x.yml", "X robot", log)
+
+
+def trigger_pinterest(log=print):
+    return trigger_workflow("pinterest.yml", "Pinterest robot", log)

@@ -413,6 +413,18 @@ class Robot:
         self.persist()
         return "error"
 
+    def update_notion(self):
+        """The post's link in the row's "LinkedIn" column, once (older posts in state are back-filled the same way).
+        Rows without the column or that can't be found are skipped; Notion never stops the robot."""
+        if self.notion is None:
+            return
+        from reels import notion as N
+        try:
+            N.write_lane_links(self.notion, self.cfg, "LinkedIn", self.state["batches"], ("posted",),
+                               self.ig_state, self.manifests, self.dry, self.log)
+        except Exception as e:  # noqa: BLE001 - Notion must never stop the robot
+            self.log(f"Notion step failed: {e}")
+
     # ---- the whole run --------------------------------------------------------
     def run(self):
         if not self.dry and not self.state.get("live_since"):
@@ -422,6 +434,7 @@ class Robot:
         posted = self.post_next()
         if not posted and not self.dry:
             self.catch_up_next()
+        self.update_notion()
         self.persist()
         return 0
 

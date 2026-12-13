@@ -673,3 +673,32 @@ def test_cli_run_without_secrets_is_a_clean_no_op(monkeypatch, capsys):
     assert cli.main(["pinterest", "run"]) == 0
     assert "not connected" in capsys.readouterr().out
     assert not store.STATE_FILE.exists() or "pina" not in store.STATE_FILE.read_text()
+
+
+# ---- Notion link write-back -------------------------------------------------------------
+def test_notion_gets_the_pin_link_and_backfills_older_pins(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    st = store.empty()
+    st["batches"]["pod-2026-12-11"] = {"status": "posted", "pin_id": "55", "url": R.pin_link("55")}
+    acct, n = FakeAccount(), FakeLinkNotion()
+    robot, st, media = make(acct, pstate=st)
+    robot.notion = n
+    robot.run()
+    assert st["batches"][T]["status"] == "posted"
+    assert sorted(n.updates) == [("row20261211", {"Pinterest": {"url": "https://www.pinterest.com/pin/55/"}}),
+                                 ("row20261215", {"Pinterest": {"url": "https://www.pinterest.com/pin/101/"}})]
+    robot, _, _ = make(acct, pstate=st)
+    robot.notion = n
+    robot.run()
+    assert len(n.updates) == 2
+
+
+def test_notion_failure_never_stops_a_pin(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    acct = FakeAccount()
+    robot, st, media = make(acct)
+    robot.notion = FakeLinkNotion(fail=1)
+    robot.run()
+    assert len(acct.pins) == 1 and st["batches"][T]["notion"]["link_tries"] == 1

@@ -66,8 +66,9 @@ class Budget:
 
 class Robot:
     def __init__(self, cfg, s, account, manifests, ig_state, pstate, now, media=None, sync=store.git_sync,
-                 save=store.save, log=print, root=None, keywords=None, cover=cover_frame):
+                 save=store.save, log=print, root=None, keywords=None, cover=cover_frame, notion_client=None):
         self.cfg, self.s, self.account = cfg, s, account
+        self.notion = notion_client
         self.manifests, self.ig_state, self.state = manifests, ig_state, pstate
         self.now, self.media = now, media
         self._sync, self._save, self.log = sync, save, log
@@ -356,6 +357,18 @@ class Robot:
         self.persist()
         return "error"
 
+    def update_notion(self):
+        """The post's link in the row's "Pinterest" column, once (older posts in state are back-filled the same way).
+        Rows without the column or that can't be found are skipped; Notion never stops the robot."""
+        if self.notion is None:
+            return
+        from reels import notion as N
+        try:
+            N.write_lane_links(self.notion, self.cfg, "Pinterest", self.state["batches"], ("posted",),
+                               self.ig_state, self.manifests, self.dry, self.log)
+        except Exception as e:  # noqa: BLE001 - Notion must never stop the robot
+            self.log(f"Notion step failed: {e}")
+
     # ---- the whole run --------------------------------------------------------
     def run(self):
         if self.sandbox_practice:
@@ -366,6 +379,7 @@ class Robot:
             self.log(f"Pinterest goes live today ({self.state['live_since']}): nothing older is pinned.")
         self.recover()
         self.post_next()
+        self.update_notion()
         self.persist()
         return 0
 

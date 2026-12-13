@@ -57,7 +57,9 @@ def run(cfg, t, manifests, problems, log=print):
     if z is None:
         log("TikTok not connected yet (the ZERNIO_API_KEY secret is not set). Nothing posted.")
         return 0
-    return Robot(cfg, t, z, manifests, load_state(), store.load(), now, log=log).run()
+    from reels.notion import client_for
+    return Robot(cfg, t, z, manifests, load_state(), store.load(), now, log=log,
+                 notion_client=client_for(cfg)).run()
 
 
 def check(t, log=print):

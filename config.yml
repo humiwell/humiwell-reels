@@ -300,7 +300,7 @@ linkedin:
   # Empty = the day of the first live run, so nothing older is posted (no backfill).
   start_date: ""
   max_posts_per_day: 2
-  max_age_days: 3
+  max_age_days: 5          # 5 so the B-roll fallback at trial + fallback_after_days (5) can still post
   fallback_after_days: 5
   # LinkedIn API version (year + month). LinkedIn retires each version after about a year.
   api_version: "202611"
@@ -337,7 +337,7 @@ x:
   username: humiwell
   account_id: "6b1e907661e263d4a2b50b5b"   # @humiwell, connected in Zernio 13 Dec 2026
   max_posts_per_day: 2
-  max_age_days: 3
+  max_age_days: 5          # 5 so the B-roll fallback at trial + fallback_after_days (5) can still post
   fallback_after_days: 5
   max_seconds: 140
   monthly_post_cap: 70
@@ -364,7 +364,7 @@ pinterest:
   board_id: ""
   board_name: "Healthy habits"
   max_posts_per_day: 2
-  max_age_days: 3
+  max_age_days: 5          # 5 so the B-roll fallback at trial + fallback_after_days (5) can still post
   fallback_after_days: 5
   scopes: "boards:read,boards:write,pins:read,pins:write,user_accounts:read"
   redirect_url: "http://localhost:8085/"

@@ -93,7 +93,9 @@ def run(cfg, s, manifests, problems, log=print):
         return 0
     media = make_media(s, log)
     try:
-        return Robot(cfg, s, make_account(s, token), manifests, load_state(), state, now, media=media, log=log).run()
+        from reels.notion import client_for
+        return Robot(cfg, s, make_account(s, token), manifests, load_state(), state, now, media=media, log=log,
+                     notion_client=client_for(cfg)).run()
     finally:
         media.cleanup()
 

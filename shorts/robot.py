@@ -208,32 +208,16 @@ class Robot:
 
     # ---- 5. Notion --------------------------------------------------------------
     def update_notion(self):
+        """The Short's link in the row's "YouTube" column, for every Short in state (new ones and the back-fill),
+        once each. Rows without the column or that can't be found are skipped; Notion never stops the robot."""
         if self.notion is None:
             return
         from reels import notion as N
-        n_cfg = self.cfg.get("notion") or {}
-        recent = self.now - timedelta(days=14)
-        for key, rec in self.recs("uploaded"):
-            if (rec.get("notion") or {}).get("done") or datetime.fromisoformat(rec["uploaded_at"]) < recent:
-                continue
-            lane_cfg = n_cfg.get(LANE_KEYS.get(key_kind(key), ""), {})
-            if not lane_cfg.get("data_source"):
-                continue
-            try:
-                schema = self.notion.schema(lane_cfg["data_source"])
-                props = N.props_for(schema, {"YouTube": rec["url"]})
-                if "YouTube" not in props:
-                    continue        # no "YouTube" link property in that database: skip quietly
-                page = (self.ig_state.get("days", {}).get(key, {}).get("notion") or {}).get("page") \
-                    or N.find_row(self.notion, lane_cfg, key, self.manifests.get(key))
-                if self.dry:
-                    self.log(f"Notion (dry run): would add the YouTube link to {key}")
-                    continue
-                self.notion.update(page, props)
-                rec["notion"] = {"done": True, "page": page}
-                self.log(f"Notion: YouTube link added to {key}")
-            except Exception as e:  # noqa: BLE001 - Notion must never stop the robot
-                self.log(f"Notion: could not add the YouTube link to {key}: {e}")
+        try:
+            N.write_lane_links(self.notion, self.cfg, "YouTube", self.state["batches"], ("uploaded",),
+                               self.ig_state, self.manifests, self.dry, self.log)
+        except Exception as e:  # noqa: BLE001 - Notion must never stop the robot
+            self.log(f"Notion step failed: {e}")
 
     # ---- 6. upload ----------------------------------------------------------------
     def uploads_today(self):

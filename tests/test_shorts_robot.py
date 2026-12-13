@@ -325,6 +325,10 @@ class FakeNotion:
     def rows_on(self, ds, day):
         return [{"id": "page-1", "properties": {}}]
 
+    def page(self, page_id):
+        return {"properties": {"Status": {"type": "select"},
+                               **({"YouTube": {"type": "url", "url": None}} if self.has else {})}}
+
     def update(self, page, props):
         self.updates.append((page, props))
 
@@ -340,7 +344,7 @@ def test_notion_gets_the_link_and_a_missing_property_is_skipped(env):
         robot.notion = n
         robot.run()
         assert n.updates == want
-    assert st["batches"][T]["notion"]["done"]
+    assert st["batches"][T]["notion"]["link"] == "https://youtube.com/shorts/vid1"
 
 
 def test_cli_run_without_secrets_is_a_clean_no_op(monkeypatch, capsys):

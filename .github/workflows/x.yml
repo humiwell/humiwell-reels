@@ -39,6 +39,7 @@ jobs:
       ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
       YT_MUSIC_DEPLOY_KEY: ${{ secrets.YT_MUSIC_DEPLOY_KEY }}
       YT_MUSIC_REPO_TOKEN: ${{ secrets.YT_MUSIC_REPO_TOKEN }}
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       FORCE_DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
       CONNECTED: ${{ secrets.ZERNIO_API_KEY != '' }}

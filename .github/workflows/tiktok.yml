@@ -37,6 +37,7 @@ jobs:
     timeout-minutes: 20
     env:
       ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       FORCE_DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
     steps:

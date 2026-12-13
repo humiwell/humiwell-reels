@@ -6,6 +6,7 @@ Order of a run:
 2. Check posts sent earlier: published (save the link) or failed (issue).
 3. Finish any post a crashed run left half done (same Idempotency-Key, so Zernio never makes a second post).
 4. Post or schedule at most ONE due video per run.
+5. Put each published post's link in the "TikTok" column of its Notion row (once; older posts back-filled).
 
 Never-twice protocol for step 4: mark the batch "posting" and save that to GitHub first (no save, no post),
 then create the post with Idempotency-Key = the batch's marker. A later run that finds "posting" sends the same
@@ -74,8 +75,9 @@ def as_tiktok(reason):
 
 class Robot:
     def __init__(self, cfg, t, z, manifests, ig_state, tstate, now, sync=store.git_sync, save=store.save,
-                 log=print, root=None):
+                 log=print, root=None, notion_client=None):
         self.cfg, self.t, self.z = cfg, t, z
+        self.notion = notion_client
         self.manifests, self.ig_state, self.state = manifests, ig_state, tstate
         self.now, self._sync, self._save, self.log = now, sync, save, log
         self.root = root or store.ROOT
@@ -144,7 +146,13 @@ class Robot:
 
     # ---- 2. check earlier posts ------------------------------------------------
     def check_posts(self):
-        for key, rec in list(self.recs("scheduled", "publishing")):
+        # Posts Zernio said were published before TikTok gave the link are asked again (up to 48 runs).
+        todo = list(self.recs("scheduled", "publishing")) + [
+            (k, r) for k, r in self.recs("posted")
+            if not r.get("url") and r.get("post_id") and int(r.get("link_checks", 0)) < 48]
+        for key, rec in todo:
+            if rec.get("status") == "posted":
+                rec["link_checks"] = int(rec.get("link_checks", 0)) + 1
             try:
                 post = self.z.get_post(rec["post_id"])
             except ZernioError as e:
@@ -152,6 +160,18 @@ class Robot:
                 continue
             self._apply(key, rec, post)
         self.persist()
+
+    def update_notion(self):
+        """The post's link in the row's "TikTok" column, once it is published and has a real link (Zernio schedules
+        ahead, so this is usually a later run). Older posts in state are back-filled the same way."""
+        if self.notion is None:
+            return
+        from reels import notion as N
+        try:
+            N.write_lane_links(self.notion, self.cfg, "TikTok", self.state["batches"], ("posted",),
+                               self.ig_state, self.manifests, self.dry, self.log)
+        except Exception as e:  # noqa: BLE001 - Notion must never stop the robot
+            self.log(f"Notion step failed: {e}")
 
     def _apply(self, key, rec, post):
         """Copies a Zernio post's state into the batch's record."""
@@ -340,6 +360,7 @@ class Robot:
         self.recover()
         if ok is True:
             self.post_next()
+        self.update_notion()
         self.persist()
         return 0
 

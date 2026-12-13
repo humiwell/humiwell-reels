@@ -1,7 +1,7 @@
 """Posts every trial reel that is due and not yet posted. Safe to run again and again."""
 from datetime import date, datetime, timedelta
 
-from .common import (trigger_linkedin, trigger_shorts, trigger_tiktok, KINDS, batch_kind, key_date, key_kind, lane, lane_slot_times, local_tz, open_issue,
+from .common import (trigger_linkedin, trigger_pinterest, trigger_shorts, trigger_tiktok, trigger_x, KINDS, batch_kind, key_date, key_kind, lane, lane_slot_times, local_tz, open_issue,
                      save_state, video_url)
 from .graph import GraphError
 
@@ -358,13 +358,18 @@ def _run_lane(cfg, state, graph, manifests, now, today, kind, log, checkpoint):
                 return "stop"
             if (kind == "podcast" and result == "ok"
                     and state["days"][d]["variants"][vid].get("status") == "posted"):
-                # Saved to GitHub above, so the Shorts, TikTok and LinkedIn robots see the post: start them now.
+                # Saved to GitHub above, so the Shorts, TikTok, LinkedIn, X and Pinterest robots see the post:
+                # start them now.
                 if lane_cfg_trigger(cfg):
                     trigger_shorts(log)
                 if tiktok_trigger(cfg):
                     trigger_tiktok(log)
                 if linkedin_trigger(cfg):
                     trigger_linkedin(log)
+                if x_trigger(cfg):
+                    trigger_x(log)
+                if pinterest_trigger(cfg):
+                    trigger_pinterest(log)
     return None
 
 
@@ -610,3 +615,13 @@ def linkedin_trigger(cfg):
 def tiktok_trigger(cfg):
     t = cfg.get("tiktok") or {}
     return bool(t.get("enabled", False)) and bool((t.get("podcast") or {}).get("enabled", True))
+
+
+def x_trigger(cfg):
+    x = cfg.get("x") or {}
+    return bool(x.get("enabled", False)) and bool((x.get("podcast") or {}).get("enabled", True))
+
+
+def pinterest_trigger(cfg):
+    p = cfg.get("pinterest") or {}
+    return bool(p.get("enabled", False)) and bool((p.get("podcast") or {}).get("enabled", True))

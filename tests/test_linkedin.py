@@ -777,3 +777,34 @@ def test_catch_up_never_in_dry_run(env):
                           s_over={**CU, "dry_run": True})
     robot.run()
     assert not page.posts and not st["batches"]
+
+
+# ---- Notion link write-back -------------------------------------------------------------
+def test_notion_gets_the_linkedin_link_and_backfills_older_posts(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    st = store.empty()
+    old = "https://www.linkedin.com/feed/update/urn:li:ugcPost:1/"
+    st["batches"]["pod-2026-12-11"] = {"status": "posted", "post_urn": "urn:li:ugcPost:1", "url": old}
+    page, n = FakePage(), FakeLinkNotion()
+    robot, st, media = make(page, lstate=st)
+    robot.notion = n
+    robot.run()
+    assert st["batches"][T]["status"] == "posted"
+    new = st["batches"][T]["url"]
+    assert sorted(n.updates) == [("row20261211", {"LinkedIn": {"url": old}}),
+                                 ("row20261215", {"LinkedIn": {"url": new}})]
+    robot, _, _ = make(page, lstate=st)
+    robot.notion = n
+    robot.run()
+    assert len(n.updates) == 2 and len(page.posts) == 1
+
+
+def test_notion_failure_never_stops_a_linkedin_post(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    page = FakePage()
+    robot, st, media = make(page)
+    robot.notion = FakeLinkNotion(fail=1)
+    robot.run()
+    assert len(page.posts) == 1 and st["batches"][T]["notion"]["link_tries"] == 1

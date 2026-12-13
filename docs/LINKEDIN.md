@@ -152,7 +152,7 @@ the login by itself.
 
 - The batch is marked "posting" and saved to GitHub **before** the post call. No save, no post.
 - Upload steps may be tried again (nothing is public yet). The post call is sent once and never repeated.
-- At most `max_posts_per_day: 2`, never older than `max_age_days: 3`.
+- At most `max_posts_per_day: 2`, never older than `max_age_days: 5`.
 - Every LinkedIn call is counted per UK day (`calls` in `state/linkedin.json`); it stops at
   `daily_call_limit: 80`, and the last call is always kept for the post itself.
 - Tokens are never written to files or logs, and are scrubbed from error messages.

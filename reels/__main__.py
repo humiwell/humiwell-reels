@@ -151,11 +151,16 @@ def main(argv):
             print(f"Notion step failed: {e}")
         if live and not checkpoint():
             return _sync_failed("after posting", cfg)
-        if live and written and publish.tiktok_trigger(cfg):
-            # A winner is known (17:00): start the TikTok robot now so it can schedule the 18:00 post,
-            # without waiting for its own hourly run (GitHub's schedule skips runs when busy).
-            from .common import trigger_tiktok
-            trigger_tiktok()
+        if live and written:
+            # A winner is known (17:00): start the TikTok, X and Pinterest robots now so they can get the 18:00
+            # post ready, without waiting for their own runs (GitHub's schedule skips runs when busy).
+            from .common import trigger_pinterest, trigger_tiktok, trigger_x
+            if publish.tiktok_trigger(cfg):
+                trigger_tiktok()
+            if publish.x_trigger(cfg):
+                trigger_x()
+            if publish.pinterest_trigger(cfg):
+                trigger_pinterest()
         nxt = publish.next_slot_with_work(cfg, state, manifests, now)
         if (cfg.get("dry_run", True) or cfg.get("paused") or state.get("paused_until")
                 or nxt is None or nxt - now > window or nxt > stop_by):

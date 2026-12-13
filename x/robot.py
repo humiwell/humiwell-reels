@@ -10,6 +10,7 @@ Order of a run:
 5. Post or schedule at most ONE due video: length check (never trimmed: too long = skipped with an issue), our own
    Suno music, the X file (720x1280), upload to Zernio, then the never-twice part: mark the batch "posting" and
    save that to GitHub first (no save, no post), then create the post with Idempotency-Key "hw-x-<batch>-<version>".
+6. Put each published post's link in the "X" column of its Notion row (once; older posts back-filled).
 
 Money: Zernio bills each X post ($0.015, $0.20 with a link). The robot stops at x: monthly_post_cap posts a UK month,
 and a 402 from Zernio (billing not set up, or the balance is empty) stops the robot with one issue; nothing is
@@ -45,8 +46,9 @@ def as_x(reason):
 
 class Robot:
     def __init__(self, cfg, s, z, manifests, ig_state, xstate, now, media=None, sync=store.git_sync,
-                 save=store.save, log=print, root=None):
+                 save=store.save, log=print, root=None, notion_client=None):
         self.cfg, self.s, self.z = cfg, s, z
+        self.notion = notion_client
         self.manifests, self.ig_state, self.state = manifests, ig_state, xstate
         self.now, self.media = now, media
         self._sync, self._save, self.log = sync, save, log
@@ -128,7 +130,13 @@ class Robot:
 
     # ---- 3. check earlier posts ------------------------------------------------
     def check_posts(self):
-        for key, rec in list(self.recs("scheduled", "publishing")):
+        # Posts Zernio said were published before X gave the link are asked again (up to 48 runs).
+        todo = list(self.recs("scheduled", "publishing")) + [
+            (k, r) for k, r in self.recs("posted")
+            if not r.get("url") and r.get("post_id") and int(r.get("link_checks", 0)) < 48]
+        for key, rec in todo:
+            if rec.get("status") == "posted":
+                rec["link_checks"] = int(rec.get("link_checks", 0)) + 1
             try:
                 post = self.z.get_post(rec["post_id"])
             except ZernioError as e:
@@ -136,6 +144,18 @@ class Robot:
                 continue
             self._apply(key, rec, post)
         self.persist()
+
+    def update_notion(self):
+        """The post's link in the row's "X" column, once it is published and has a real link (Zernio schedules
+        ahead, so this is usually a later run). Older posts in state are back-filled the same way."""
+        if self.notion is None:
+            return
+        from reels import notion as N
+        try:
+            N.write_lane_links(self.notion, self.cfg, "X", self.state["batches"], ("posted",),
+                               self.ig_state, self.manifests, self.dry, self.log)
+        except Exception as e:  # noqa: BLE001 - Notion must never stop the robot
+            self.log(f"Notion step failed: {e}")
 
     def _apply(self, key, rec, post):
         """Copies a Zernio post's state into the batch's record."""
@@ -439,6 +459,7 @@ class Robot:
         if not self.state.get("blocked"):
             self.recover()
         self.post_next()                   # when blocked it only says why
+        self.update_notion()
         self.persist()
         return 0
 

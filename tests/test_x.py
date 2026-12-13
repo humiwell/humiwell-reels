@@ -507,3 +507,36 @@ def test_tiktok_still_imports_the_moved_client():
     from tiktok import zernio as old
     import zernio.client as new
     assert old.Zernio is new.Zernio and old.ZernioError is new.ZernioError and old.tiktok_entry is new.tiktok_entry
+
+
+# ---- Notion link write-back -------------------------------------------------------------
+def test_notion_gets_the_x_link_once_published_and_backfills(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    st = xstore.empty()
+    st["batches"]["pod-2026-12-11"] = {"status": "posted", "post_id": "o1", "url": "https://x.com/humiwell/status/1"}
+    z, n = FakeZernio(), FakeLinkNotion()
+    robot, st = make(z, xstate=st)
+    robot.notion = n
+    robot.run()
+    assert st["batches"][T]["status"] == "scheduled"
+    assert n.updates == [("row20261211", {"X": {"url": "https://x.com/humiwell/status/1"}})]   # back-fill only
+    robot, _ = make(z, now=RESULTS_TIME + timedelta(hours=2), xstate=st)
+    robot.notion = n
+    robot.run()
+    assert n.updates[-1] == ("row20261215", {"X": {"url": "https://x.com/humiwell/status/99"}})
+    assert len(n.updates) == 2
+
+
+def test_notion_failure_never_stops_an_x_post(env):
+    from tests.fake_notion import FakeLinkNotion
+    make, issues, events = env
+    z = FakeZernio()
+    robot, st = make(z)
+
+    class Broken(FakeLinkNotion):
+        def schema(self, ds):
+            raise RuntimeError("notion down")
+    robot.notion = Broken()
+    robot.run()
+    assert len(z.posts) == 1

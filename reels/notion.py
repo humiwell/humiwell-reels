@@ -3,6 +3,9 @@
 - As soon as the first version of a day has been posted, the day's Notion row gets Status "Posted".
 - When the results issue for a day with several versions is written (B-roll and talking head), the row
   gets the winner: whichever of "Winner", "Winner hook", "Winner link" and "Winner note" the database has.
+- Every lane writes its own post link into its own link column on the row ("Instagram", "YouTube", "TikTok",
+  "LinkedIn", "X", "Pinterest") with write_link() below: once per link, remembered in that lane's state, tried again
+  on later runs if Notion failed, and skipped quietly where the database has no such column (talking heads, songs).
 
 Notion never holds up posting: any problem is logged, kept in the state and tried again next run.
 The row is found by the manifest's optional "notion_page" (a page id or link), otherwise by its Date:
@@ -73,11 +76,22 @@ class Notion:
     def update(self, page_id, properties):
         return self._call("PATCH", f"pages/{page_id}", {"properties": properties})
 
+    def set_url(self, page_id, prop, url):
+        return set_url(self, page_id, prop, url)
+
 
 def make_client():
     # strip() also drops the invisible BOM Windows PowerShell adds when a secret is piped to gh.
     token = os.environ.get("NOTION_TOKEN", "").replace("\ufeff", "").strip()
     return Notion(token) if token else None
+
+
+def client_for(cfg):
+    """A client for the follower robots' link write-back, or None (Notion off, or no NOTION_TOKEN). Never raises."""
+    try:
+        return make_client() if (cfg.get("notion") or {}).get("enabled") else None
+    except Exception:  # noqa: BLE001 - Notion is optional for the follower robots
+        return None
 
 
 def page_id(text):
@@ -256,3 +270,132 @@ def run(cfg, state, manifests, client=None, log=print):
                            "add \"notion_page\" (the row's link) to the day's manifest. If it says the page or "
                            "database is not shared, connect the Humiwell robot integration to the database "
                            "(... menu, Connections).", dry)
+    instagram_links(cfg, state, manifests, client, dry, log)
+
+
+# ---- post links (every lane) ----------------------------------------------------
+LINK_MAX_TRIES = 12             # a link Notion keeps refusing is tried this many runs, then left alone
+INSTAGRAM_PROP = "Instagram"
+INSTAGRAM_KINDS = ("broll", "podcast")
+
+
+def set_url(client, page_id, prop, url):
+    """Puts url into the page's URL property prop. False (nothing written) when the page has no URL property of
+    that name, so databases without the column never break. No call is made when the value is already there."""
+    current = ((client.page(page_id).get("properties") or {}).get(prop)) or {}
+    if current.get("type") != "url":
+        return False
+    if current.get("url") != url:
+        client.update(page_id, {prop: {"url": url}})
+    return True
+
+
+def lane_config(cfg, key):
+    return ((cfg.get("notion") or {}).get(LANE_KEYS.get(key_kind(key), "")) or {})
+
+
+def resolve_page(client, cfg, key, ig_state=None, manifests=None):
+    """The batch's Notion row: the page the Instagram robot found (state days[key].notion.page), else the
+    manifest's notion_page, else the row with the right Date in the lane's database."""
+    pid = ((((ig_state or {}).get("days") or {}).get(key) or {}).get("notion") or {}).get("page")
+    if pid:
+        return pid
+    m = (manifests or {}).get(key) or {}
+    pid = page_id(m.get("notion_page") or "")
+    if pid:
+        return pid
+    lane_cfg = lane_config(cfg, key)
+    if not lane_cfg.get("data_source"):
+        raise NotionError(f"no Notion database is set for {key_kind(key)} batches")
+    return find_row(client, lane_cfg, key, m)
+
+
+def write_link(client, cfg, key, prop, url, mem, ig_state=None, manifests=None, dry=False, log=print):
+    """Writes one post link into the batch's Notion row, once.
+
+    mem is a dict kept in the lane's own state (the batch record's "notion"): it remembers the page, the link
+    written ("link") and failed tries. Returns written | done | missing | skipped | dry | error | gave_up | off.
+    Never raises: Notion must never stop a robot from posting."""
+    if client is None or not url:
+        return "off"
+    if mem.get("link") == url or (mem.get("done") and "link" not in mem):
+        return "done"           # "done" without "link": written by the Shorts robot before 13 Dec 2026
+    if mem.get("link_skipped") == url:
+        return "skipped"
+    if mem.get("link_for") == url and int(mem.get("link_tries", 0)) >= LINK_MAX_TRIES:
+        return "gave_up"
+    try:
+        ds = lane_config(cfg, key).get("data_source")
+        if ds and (client.schema(ds).get(prop) or {}).get("type") != "url":
+            return "missing"    # no such link column in that database: quiet, and checked again next run
+        page = mem.get("page") or resolve_page(client, cfg, key, ig_state, manifests)
+        if dry:
+            log(f"Notion (dry run): would add the {prop} link to {key}")
+            return "dry"
+        mem["page"] = page
+        if not set_url(client, page, prop, url):
+            mem["link_skipped"] = url
+            log(f"Notion: {key}'s row has no {prop} link property, skipped")
+            return "skipped"
+        mem["link"] = url
+        for k in ("link_tries", "link_for", "link_error", "link_skipped"):
+            mem.pop(k, None)
+        log(f"Notion: {prop} link added to {key}")
+        return "written"
+    except Exception as e:  # noqa: BLE001 - Notion must never stop the robot
+        if mem.get("link_for") != url:
+            mem["link_for"], mem["link_tries"] = url, 0
+        mem["link_tries"] = int(mem.get("link_tries", 0)) + 1
+        mem["link_error"] = str(e)[:300]
+        log(f"Notion: could not add the {prop} link to {key} ({e}). Trying again next run.")
+        return "error"
+
+
+def write_lane_links(client, cfg, prop, batches, statuses=("posted",), ig_state=None, manifests=None, dry=False,
+                     log=print):
+    """write_link for every batch record in a follower lane's state that has a status in statuses and a "url".
+    Covers new posts and the back-fill of older ones alike. Returns {result: count}."""
+    counts = {}
+    if client is None:
+        return counts
+    for key, rec in sorted((batches or {}).items()):
+        if rec.get("status") not in statuses or not rec.get("url"):
+            continue
+        mem = rec.setdefault("notion", {})
+        r = write_link(client, cfg, key, prop, rec["url"], mem, ig_state, manifests, dry, log)
+        if not mem:
+            rec.pop("notion", None)
+        counts[r] = counts.get(r, 0) + 1
+    return counts
+
+
+def instagram_link(key, day):
+    """The Instagram link for a batch's row: the post for a one-version batch (podcast), the winner's post for a
+    B-roll day once its results are written (the same link as "Winner link"). None until there is one."""
+    variants = day.get("variants") or {}
+    posted = {v: r.get("permalink") for v, r in variants.items() if r.get("status") == "posted" and r.get("permalink")}
+    if key_kind(key) == "podcast" or (len(variants) == 1 and posted):
+        return next(iter(posted.values()), None)
+    if not day.get("results_done"):
+        return None
+    report = _report(key) or {}
+    if not report.get("winner"):
+        return None
+    return winner_fields(report).get("Winner link") or posted.get(report["winner"])
+
+
+def instagram_links(cfg, state, manifests, client, dry=False, log=print):
+    """The Instagram robot's part: the "Instagram" link on every podcast and B-roll row it can find."""
+    counts = {}
+    for key, day in sorted(state.get("days", {}).items()):
+        if key_kind(key) not in INSTAGRAM_KINDS:
+            continue
+        url = instagram_link(key, day)
+        if not url:
+            continue
+        mem = day.setdefault("notion", {})
+        r = write_link(client, cfg, key, INSTAGRAM_PROP, url, mem, state, manifests, dry, log)
+        if not mem:
+            day.pop("notion", None)
+        counts[r] = counts.get(r, 0) + 1
+    return counts
