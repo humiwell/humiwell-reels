@@ -333,7 +333,7 @@ linkedin:
 x:
   enabled: true
   dry_run: false          # live since 13 Dec 2026
-  start_date: "2026-12-11"
+  start_date: "2026-12-10"   # B-roll from the 10 Dec trial (its winner was due 13 Dec 18:00)
   username: humiwell
   account_id: "6b1e907661e263d4a2b50b5b"   # @humiwell, connected in Zernio 13 Dec 2026
   max_posts_per_day: 2
@@ -348,7 +348,7 @@ x:
   broll:        {enabled: true, slot: "18:00", pick: winner, music: add}
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
   song:         {enabled: false, slot: "19:15", pick: A, music: none}
-  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.18, track: "linkedin/01-humiwell-new-light.mp3"}
+  podcast:      {enabled: true, start_date: "2026-12-11", slot: "11:45", pick: A, music: bed, bed_volume: 0.18, track: "linkedin/01-humiwell-new-light.mp3"}
 
 # Pinterest robot (pinterest/, .github/workflows/pinterest.yml, docs/PINTEREST.md): video Pins through Pinterest's
 # own API v5 (free). Waiting on: the Humiwell business account, the developer app, then Standard access.
