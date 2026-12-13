@@ -2177,8 +2177,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DgxqeyFBr3y/",
         "page": "421f663523bd81cfaf19de203504a98c",
-        "posted": true
+        "posted": true,
+        "winner": "F"
       },
       "order": [
         "A",
@@ -2187,7 +2189,7 @@
         "C"
       ],
       "reel": "lie-in-monday",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900014362683021",
@@ -2353,7 +2355,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd81fca240f7a3e6db9b61",
+        "posted": true
+      },
       "order": [
         "G",
         "A",
@@ -2446,7 +2451,7 @@
         "A"
       ],
       "reel": "bmi-was-invented-almost-200-years-ago",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900173509683021",
