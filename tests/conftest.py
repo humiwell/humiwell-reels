@@ -3,9 +3,11 @@ import pytest
 
 import reels.common as common
 import shorts.store as store
+import tiktok.store as tstore
 
 
 @pytest.fixture(autouse=True)
 def _private_state_files(tmp_path, monkeypatch):
     monkeypatch.setattr(store, "STATE_FILE", tmp_path / "youtube.json")
+    monkeypatch.setattr(tstore, "STATE_FILE", tmp_path / "tiktok.json")
     monkeypatch.setattr(common, "STATE_FILE", tmp_path / "state.json")

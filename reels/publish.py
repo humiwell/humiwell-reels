@@ -1,7 +1,7 @@
 """Posts every trial reel that is due and not yet posted. Safe to run again and again."""
 from datetime import date, datetime, timedelta
 
-from .common import (trigger_shorts, KINDS, batch_kind, key_date, key_kind, lane, lane_slot_times, local_tz, open_issue,
+from .common import (trigger_shorts, trigger_tiktok, KINDS, batch_kind, key_date, key_kind, lane, lane_slot_times, local_tz, open_issue,
                      save_state, video_url)
 from .graph import GraphError
 
@@ -357,9 +357,12 @@ def _run_lane(cfg, state, graph, manifests, now, today, kind, log, checkpoint):
                 log("  could not save this post to GitHub. Posting nothing more this run.")
                 return "stop"
             if (kind == "podcast" and result == "ok"
-                    and state["days"][d]["variants"][vid].get("status") == "posted" and lane_cfg_trigger(cfg)):
-                # Saved to GitHub above, so the Shorts robot sees the post: start it now for YouTube.
-                trigger_shorts(log)
+                    and state["days"][d]["variants"][vid].get("status") == "posted"):
+                # Saved to GitHub above, so the Shorts and TikTok robots see the post: start them now.
+                if lane_cfg_trigger(cfg):
+                    trigger_shorts(log)
+                if tiktok_trigger(cfg):
+                    trigger_tiktok(log)
     return None
 
 
@@ -595,3 +598,8 @@ def _limit_reached(state, today, why, dry):
 
 def _local_date(iso, tz):
     return datetime.fromisoformat(iso).astimezone(tz).date()
+
+
+def tiktok_trigger(cfg):
+    t = cfg.get("tiktok") or {}
+    return bool(t.get("enabled", False)) and bool((t.get("podcast") or {}).get("enabled", True))

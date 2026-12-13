@@ -342,20 +342,28 @@ def set_repo_secret(name, value):
     return True
 
 
-def trigger_shorts(log=print):
-    """Starts the Shorts robot now (used right after a podcast posts, so YouTube follows within minutes
-    instead of at its next hourly run). Needs GITHUB_TOKEN with actions: write. Never raises."""
+def trigger_workflow(file, name, log=print):
+    """Starts another robot's workflow now (used right after a podcast posts, so YouTube and TikTok follow
+    within minutes instead of at their next hourly run). Needs GITHUB_TOKEN with actions: write. Never raises."""
     import requests
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         return False
     try:
-        r = requests.post(f"https://api.github.com/repos/{REPO}/actions/workflows/shorts.yml/dispatches",
+        r = requests.post(f"https://api.github.com/repos/{REPO}/actions/workflows/{file}/dispatches",
                           headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
                           json={"ref": "main"}, timeout=30)
-        log(f"  Shorts robot started for YouTube ({r.status_code})." if r.ok
-            else f"  could not start the Shorts robot ({r.status_code}); it runs at :20 anyway.")
+        log(f"  {name} started ({r.status_code})." if r.ok
+            else f"  could not start the {name} ({r.status_code}); it runs on its own hourly anyway.")
         return r.ok
     except Exception as e:  # noqa: BLE001
-        log(f"  could not start the Shorts robot ({e}); it runs at :20 anyway.")
+        log(f"  could not start the {name} ({e}); it runs on its own hourly anyway.")
         return False
+
+
+def trigger_shorts(log=print):
+    return trigger_workflow("shorts.yml", "Shorts robot for YouTube", log)
+
+
+def trigger_tiktok(log=print):
+    return trigger_workflow("tiktok.yml", "TikTok robot", log)

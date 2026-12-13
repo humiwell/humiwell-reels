@@ -237,3 +237,51 @@ youtube:
   # Music comes only from our own private repo of tracks (needs the YT_MUSIC_REPO_TOKEN secret),
   # or from local_dir on a laptop for testing. Loudness target in LUFS, fades in seconds.
   music: {repo: "humiwell/humiwell-music", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}
+
+# TikTok robot (Actions tab, "TikTok robot"). Posts the same video as the Shorts robot, at the same time, to
+# TikTok @humiwell through Zernio (TikTok won't approve an own-account app). Guide: docs/TIKTOK.md.
+# Needs the ZERNIO_API_KEY secret. Live from 13 Dec 2026: first post is the 14 Dec podcast at 11:45.
+tiktok:
+  enabled: true
+  # true = practice mode: it shows what it WOULD post, and posts nothing.
+  dry_run: false
+  # Only batches with a trial date on or after this day go to TikTok.
+  start_date: "2026-12-13"
+  username: humiwell
+  account_id: "6b1ddf3b53e04e9e49d1b0c1"
+  max_posts_per_day: 4
+  max_age_days: 4
+  fallback_after_days: 5
+  # Plain text under each caption (TikTok captions have no links).
+  link: "humiwell.co.uk/tools"
+  hashtags_max: 5
+  allow_comment: true
+  allow_duet: true
+  allow_stitch: true
+  # Music: TikTok's Commercial Music Library only (our YouTube tracks are not cleared for TikTok).
+  # sounds = clip ids (python -m tiktok sounds), rotated by date. Every one was checked with Whisper and Demucs on
+  # 13 Dec 2026: no singing or words. Volumes 0 to 100.
+  broll:
+    enabled: true
+    slot: "18:00"
+    pick: winner
+    music: sound
+    sound_volume: 50
+    sounds:
+      - "7122520992454281217"   # Opening: a gentle and warm piano solo (Noru)
+      - "7133389378496006145"   # Breezeway (Atomica Music)
+      - "6773562969839110145"   # Careful Consideration (Jon Bjork)
+      - "6860563553322027009"   # A calm loop song of piano and synth
+      - "7437199130570967057"   # In the Touch of Silence (Aghata Ashanti)
+  talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
+  song:         {enabled: false, slot: "19:15", pick: A, music: none}
+  # Podcast: one calm piano track quietly under the voice, like Pearl of Wisdom at 12 on Instagram.
+  podcast:
+    enabled: true
+    slot: "11:45"
+    pick: A
+    music: sound
+    sound_volume: 12
+    voice_volume: 100
+    sounds:
+      - "7315740140126685185"   # under the snowy sky (noru), 2:30 long, soft piano
