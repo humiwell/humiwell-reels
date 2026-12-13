@@ -316,6 +316,13 @@ linkedin:
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
   song:         {enabled: false, slot: "19:15", pick: A, music: none}
   # Podcast: one fixed calm track quietly under the voice. Placeholder name until the Suno track is in the repo.
+  # Catch-up (asked for by Sajjad on 13 Dec 2026): older B-roll winners and podcasts that are already on Instagram
+  # and YouTube, oldest first, spread out so the Page never gets a burst: only between "hours" (UK), at least
+  # gap_minutes after any LinkedIn post, never in the hour before a normal slot, at most per_day a day (these never
+  # count towards max_posts_per_day), and always keeping keep_calls of the day's LinkedIn calls for normal posts.
+  # Empty span = off.
+  catch_up: {span: "2026-11-12..2026-12-12", lanes: [broll, podcast], per_day: 5, gap_minutes: 120,
+             hours: "08:00-21:00", clear_before_slot_minutes: 60, keep_calls: 30}
   # bed_volume 0.18 (13 Dec 2026, Sajjad: "increase the background music"): New Light is quieter than Akatsuki, so
   # 0.18 puts it about 18 dB under the voice, the same gap as the Instagram reels.
   podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.18, track: "linkedin/01-humiwell-new-light.mp3"}

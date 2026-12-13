@@ -111,6 +111,8 @@ class Robot:
         n = 0
         for _, rec in self.recs():
             when = rec.get("claimed_at")
+            if rec.get("catch_up"):
+                continue                   # catch-up posts never use up the normal daily allowance
             if when and rec.get("status") != "pending" and datetime.fromisoformat(when).astimezone(tz).date() == self.today():
                 n += 1
         return n
@@ -183,6 +185,95 @@ class Robot:
                                         "Close this issue once the tracks are in.")
                         self.persist()
                     continue
+            return self._post(d, L, mode, track)
+        return None
+
+    # ---- 3. catch-up of older videos -------------------------------------------------
+    def catch_up_settings(self):
+        c = self.s.get("catch_up") or {}
+        span = str(c.get("span") or "").strip()
+        if not span or ".." not in span:
+            return None
+        lo, hi = (x.strip() for x in span.split("..", 1))
+        return dict(c, lo=lo, hi=hi)
+
+    def catch_up_plan(self, now=None):
+        """Older B-roll winners and podcasts (already on Instagram and YouTube) inside catch_up.span that are not
+        on LinkedIn yet, oldest first. Same winner pick, music and never-twice record as normal posts."""
+        c = self.catch_up_settings()
+        if not c:
+            return []
+        lanes = [str(x) for x in (c.get("lanes") or ["broll", "podcast"])]
+        from reels.common import batch_kind
+        normal = {d.key for d in self.plan(now) if d.status in ("due", "waiting", "held")}
+        keys = {k: m for k, m in self.manifests.items()
+                if c["lo"] <= key_date(k) <= c["hi"] and batch_kind(m) in lanes and k not in normal}
+        y = dict(self.s, start_date=c["lo"], max_age_days=10_000)
+        for lane in lanes:              # no waiting for today's slot: an old batch is due at once
+            key = {"broll": "broll", "podcast": "podcast", "song": "song", "talking-head": "talking_head"}[lane]
+            y[key] = dict(lane_settings(self.s, lane), slot="00:00")
+        out = []
+        for d in pick.plan(self.cfg, y, keys, self.ig_state, self.state, now or self.now, self.root):
+            rec = self.state["batches"].get(d.key) or {}
+            m = self.manifests.get(d.key) or {}
+            if rec.get("status") in ("posting", "unsure"):
+                d.status, d.reason = "held", "a post was sent without a clear answer; see the issue"
+            elif (m.get("linkedin") or {}).get("skip") and d.status == "due":
+                d.status, d.reason = "skip", "the manifest says \"linkedin\": {\"skip\": true}"
+            d.reason = as_linkedin(d.reason)
+            out.append(d)
+        return out
+
+    def catch_up_wait(self):
+        """Why a catch-up post can't go now (None = it can). Spread out so the Page never gets a burst."""
+        c = self.catch_up_settings()
+        if not c:
+            return "catch-up is off"
+        tz = local_tz(self.cfg)
+        local = self.now.astimezone(tz)
+        start, end = (str(c.get("hours") or "08:00-21:00")).split("-")
+        hm = local.strftime("%H:%M")
+        if not (start <= hm < end):
+            return f"catch-up posts only go out between {start} and {end} UK"
+        done_today = sum(1 for _, r in self.recs() if r.get("catch_up") and r.get("claimed_at")
+                         and datetime.fromisoformat(r["claimed_at"]).astimezone(tz).date() == self.today())
+        if done_today >= int(c.get("per_day", 5)):
+            return f"already {done_today} catch-up posts today (catch_up.per_day)"
+        gap = int(c.get("gap_minutes", 120))
+        last = max((datetime.fromisoformat(r["claimed_at"]) for _, r in self.recs() if r.get("claimed_at")),
+                   default=None)
+        if last and (self.now - last).total_seconds() < gap * 60:
+            return f"the last LinkedIn post was under {gap} minutes ago"
+        for lane in ("podcast", "broll"):   # leave the normal slots clear
+            L = lane_settings(self.s, lane)
+            if not L.get("enabled", True):
+                continue
+            hh, mm = (int(x) for x in str(L.get("slot", "18:00")).split(":"))
+            slot = local.replace(hour=hh, minute=mm, second=0, microsecond=0)
+            if 0 <= (slot - local).total_seconds() < int(c.get("clear_before_slot_minutes", 60)) * 60:
+                return f"the normal {lane} post is due at {L.get('slot')}"
+        if self.budget.left() < int(c.get("keep_calls", 30)):
+            return f"fewer than {c.get('keep_calls', 30)} LinkedIn calls left today (kept for the normal posts)"
+        return None
+
+    def catch_up_next(self):
+        due = [d for d in self.catch_up_plan() if d.status == "due"]
+        if not due:
+            return None
+        why = self.catch_up_wait()
+        if why:
+            self.log(f"Catch-up: {len(due)} older video(s) still to post. Not now: {why}.")
+            return None
+        for d in due:
+            L = lane_settings(self.s, d.kind)
+            mode, track = L.get("music", "none"), None
+            if mode != "none":
+                track = self._track(d.key, self.state["batches"].get(d.key) or {}, L)
+                if track is None:
+                    self.log(f"Catch-up: {d.key} needs LinkedIn music but {self._music_problem(L)}. Skipped for now.")
+                    continue
+            self.log(f"Catch-up: posting older {d.lane} {d.key} ({len(due)} left before this one).")
+            self.state["batches"].setdefault(d.key, {})["catch_up"] = True
             return self._post(d, L, mode, track)
         return None
 
@@ -328,7 +419,9 @@ class Robot:
             self.state["live_since"] = self.today().isoformat()
             self.log(f"LinkedIn goes live today ({self.state['live_since']}): nothing older is posted.")
         self.recover()
-        self.post_next()
+        posted = self.post_next()
+        if not posted and not self.dry:
+            self.catch_up_next()
         self.persist()
         return 0
 

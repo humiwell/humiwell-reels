@@ -60,6 +60,14 @@ def show_plan(cfg, s, manifests, n=10, log=print, notion=None):
     log(f"{'batch':<16} {'lane':<13} {'status':<9} {'ver':<4} {'when (UK)':<17} reason")
     for d in shown:
         log(f"{d.key:<16} {d.lane:<13} {d.status:<9} {d.variant or '?':<4} {_when(cfg, d.due_at):<17} {d.reason}")
+    cu = [d for d in robot.catch_up_plan() if d.status == "due"]
+    if cu:
+        log("")
+        why = robot.catch_up_wait()
+        log(f"Catch-up: {len(cu)} older video(s) to post, oldest first"
+            + (f" (not right now: {why})." if why else " (the next one can go now)."))
+        for d in cu[:n]:
+            log(f"  {d.key:<16} {d.lane:<13} version {d.variant}")
     missing = robot.missing_captions(shown)
     if missing:
         log("")

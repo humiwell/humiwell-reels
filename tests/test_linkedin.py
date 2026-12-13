@@ -715,3 +715,64 @@ def test_broll_rotation_never_uses_the_podcast_bed(tmp_path):
     picked = {r._track(f"2026-12-{d:02d}", {}, broll).name for d in range(1, 29)}
     assert picked == {"02-humiwell-easy-day.mp3", "03-humiwell-bright-morning.mp3"}
     assert r._track("pod-2026-12-20", {}, podcast).name == "01-humiwell-new-light.mp3"
+
+
+# ---- catch-up of older videos (13 Dec 2026) -----------------------------------------
+OLD1, OLD2 = "pod-2026-11-20", "pod-2026-11-21"
+CU = {"catch_up": {"span": "2026-11-01..2026-12-12", "per_day": 2, "gap_minutes": 120}}
+
+
+def _cu(env, now, lstate=None, s_over=CU):
+    make, issues, events = env
+    page = FakePage()
+    mans = {T: manifest(), OLD1: manifest(OLD1, kind="podcast", ids="A"), OLD2: manifest(OLD2, kind="podcast", ids="A")}
+    robot, st, media = make(page, now=now, lstate=lstate, manifests=mans, ig=ig_state(T, OLD1, OLD2), s_over=s_over)
+    return robot, st, page
+
+
+def test_catch_up_posts_oldest_first_and_never_counts_as_normal(env):
+    robot, st, page = _cu(env, datetime(2026, 12, 13, 9, 30, tzinfo=UTC))
+    robot.run()
+    assert len(page.posts) == 1 and st["batches"][OLD1]["status"] == "posted" and st["batches"][OLD1]["catch_up"]
+    assert OLD2 not in st["batches"] and robot.posts_today() == 0
+
+
+def test_catch_up_waits_for_the_gap_then_posts_the_next(env):
+    robot, st, page = _cu(env, datetime(2026, 12, 13, 9, 30, tzinfo=UTC))
+    robot.run()
+    robot2, st2, page2 = _cu(env, datetime(2026, 12, 13, 10, 30, tzinfo=UTC), lstate=st)
+    robot2.run()
+    assert not page2.posts and "under 120 minutes" in robot2.catch_up_wait()
+    robot3, st3, page3 = _cu(env, datetime(2026, 12, 13, 13, 0, tzinfo=UTC), lstate=st)
+    robot3.run()
+    assert len(page3.posts) == 1 and st["batches"][OLD2]["status"] == "posted"
+
+
+def test_catch_up_rules_hours_slots_per_day_and_off(env):
+    r, _, page = _cu(env, datetime(2026, 12, 13, 22, 0, tzinfo=UTC))
+    r.run()
+    assert not page.posts and "between 08:00 and 21:00" in r.catch_up_wait()
+    r, _, page = _cu(env, datetime(2026, 12, 13, 11, 0, tzinfo=UTC))
+    assert "podcast post is due at 11:45" in r.catch_up_wait()
+    done = store.empty()
+    for k, h in ((OLD1, 8), (OLD2, 8)):
+        done["batches"][k] = {"status": "posted", "catch_up": True, "video_id": "x",
+                              "claimed_at": datetime(2026, 12, 13, h, 0, tzinfo=UTC).isoformat()}
+    r, _, _ = _cu(env, datetime(2026, 12, 13, 15, 0, tzinfo=UTC), lstate=done)
+    assert "already 2 catch-up posts today" in r.catch_up_wait()
+    r, _, page = _cu(env, datetime(2026, 12, 13, 9, 30, tzinfo=UTC), s_over={"catch_up": {"span": ""}})
+    r.run()
+    assert not page.posts and r.catch_up_plan() == []
+
+
+def test_catch_up_leaves_batches_the_normal_lane_is_waiting_for(env):
+    robot, st, page = _cu(env, datetime(2026, 12, 13, 9, 30, tzinfo=UTC))
+    assert T in {d.key for d in robot.plan() if d.status == "waiting"}
+    assert T not in {d.key for d in robot.catch_up_plan()}
+
+
+def test_catch_up_never_in_dry_run(env):
+    robot, st, page = _cu(env, datetime(2026, 12, 13, 9, 30, tzinfo=UTC),
+                          s_over={**CU, "dry_run": True})
+    robot.run()
+    assert not page.posts and not st["batches"]

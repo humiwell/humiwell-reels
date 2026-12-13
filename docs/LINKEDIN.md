@@ -167,3 +167,11 @@ python -m linkedin preview <batch> the LinkedIn video and caption into linkedin-
 python -m linkedin test-post <batch>  post that batch now (public)
 python -m linkedin login-link      the login link
 ```
+
+## Catch-up of older videos (from 13 Dec 2026)
+`linkedin: catch_up:` in config.yml posts the older B-roll winners and podcasts (already on Instagram and YouTube)
+that came before LinkedIn went live, oldest first, through the normal path (same winner, music, caption and
+never-twice record). It is spread out on purpose: only 08:00 to 21:00 UK, at least 2 hours after any LinkedIn post,
+never in the hour before a normal slot, at most 5 a day, and always keeping 30 of the day's LinkedIn calls for
+the normal posts. Catch-up posts never count towards `max_posts_per_day`. `plan` lists what is still queued.
+Set `span: ""` to stop it.
