@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { due, dispatch } from "./src/clock.js";
 const at = (s) => new Date(s);
-const ALL = ["reels.yml", "shorts.yml", "tiktok.yml"];
+const ALL = ["reels.yml", "shorts.yml", "tiktok.yml", "linkedin.yml"];
 assert.deepStrictEqual(due(at("2026-12-12T11:45:00Z")), ALL);
 assert.deepStrictEqual(due(at("2026-12-12T11:30:00Z")), ALL);
 assert.deepStrictEqual(due(at("2026-12-12T11:15:00Z")), ALL);
@@ -18,5 +18,5 @@ import worker from "./src/clock.js";
 const calls = [];
 globalThis.fetch = async (url, init) => { calls.push(init.headers.Authorization); return { status: 204 }; };
 await worker.scheduled({ scheduledTime: Date.parse("2026-12-13T11:45:00Z") }, { GH_DISPATCH_TOKEN: "\uFEFFgithub_pat_X\r\n" });
-assert.deepStrictEqual(calls, ["Bearer github_pat_X", "Bearer github_pat_X", "Bearer github_pat_X"]);
+assert.deepStrictEqual(calls, Array(ALL.length).fill("Bearer github_pat_X"));
 console.log("clock tests pass");

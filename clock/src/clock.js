@@ -5,9 +5,9 @@ const REPO = "humiwell/humiwell-reels";
 export function due(when) {
   const m = when.getUTCMinutes(), h = when.getUTCHours();
   const q = m - (m % 15);
-  // Instagram, YouTube Shorts and TikTok all start on the same tick, so a post due at 11:45 goes out on every
-  // platform at 11:45. Each robot only acts when something is due, so the other runs do nothing.
-  const jobs = ["reels.yml", "shorts.yml", "tiktok.yml"];
+  // Instagram, YouTube Shorts, TikTok and LinkedIn all start on the same tick, so a post due at 11:45 goes out on
+  // every platform at 11:45. Each robot only acts when something is due, so the other runs do nothing.
+  const jobs = ["reels.yml", "shorts.yml", "tiktok.yml", "linkedin.yml"];
   if (h === 6 && q === 45) jobs.push("dashboard.yml"); // dashboard data: daily 06:45 UTC
   return jobs;
 }
