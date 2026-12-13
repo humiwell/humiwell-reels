@@ -7,15 +7,19 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7537683090312245250",
+      "posted_at": "2026-12-13T01:01:00.405445+00:00",
       "reason": "test post by hand (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "BMI was invented almost 200 years ago",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537683090312245250/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7537683090312245250",
       "video_urn": "urn:li:video:D4E10AQFOyTcQfS6f9w"
     }
   },
   "calls": {
-    "count": 10,
+    "count": 11,
     "day": "2026-12-13"
   },
   "issues": {},
