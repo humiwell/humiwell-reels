@@ -26,10 +26,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7537822808857333760",
+      "posted_at": "2026-12-13T10:16:18.248881+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 things I stopped doing that fixed my focus at work",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537822808857333760/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7537822808857333760",
       "video_urn": "urn:li:video:D4E10AQEzPkbL3HhBZg"
     },
     "pod-2026-12-11": {
@@ -51,7 +55,7 @@
     }
   },
   "calls": {
-    "count": 24,
+    "count": 25,
     "day": "2026-12-13"
   },
   "issues": {},
