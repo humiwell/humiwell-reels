@@ -359,7 +359,8 @@ def _real(key):
 def test_every_real_caption_is_clean_professional_and_fits(key):
     m = _real(key)
     cap, source = X.caption(m, S, keywords=KW)
-    assert source == "cleaned-up Instagram caption"
+    # A hand-written manifest linkedin.caption (13 and 30 Nov) wins over the cleaned-up Instagram caption.
+    assert source in ("cleaned-up Instagram caption", "manifest linkedin.caption")
     assert len(api.little_text(cap)) <= api.MAX_CAPTION
     assert not X._EMOJI.search(cap)
     low = cap.lower()

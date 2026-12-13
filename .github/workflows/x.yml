@@ -1,0 +1,88 @@
+# The X robot. On the clock (every 15 minutes, plus a backup schedule) it posts or schedules at most ONE due video
+# on Humiwell's X account through Zernio, the same video and time as the TikTok robot. See docs/X.md.
+# Until config.yml has an x: block (and the ZERNIO_API_KEY secret is set) it only logs that and stops.
+name: X robot
+
+on:
+  schedule:
+    # Backup only: the clock (clock/, Cloudflare) starts this every 15 minutes.
+    - cron: "20,50 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Force practice mode for this run (posts nothing)"
+        type: boolean
+        default: false
+      step:
+        description: "run = normal robot run, check = settings, Zernio, the X account and music (posts nothing), plan = what goes next, preview = make the batch below as a downloadable X video + text (posts nothing), resume = after Zernio billing is fixed, let X posting start again"
+        type: choice
+        options: [run, check, plan, preview, resume]
+        default: run
+      batch:
+        description: "preview: a batch folder name, e.g. 2026-12-10 or pod-2026-12-14"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: x-robot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      YT_MUSIC_DEPLOY_KEY: ${{ secrets.YT_MUSIC_DEPLOY_KEY }}
+      YT_MUSIC_REPO_TOKEN: ${{ secrets.YT_MUSIC_REPO_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FORCE_DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+      CONNECTED: ${{ secrets.ZERNIO_API_KEY != '' }}
+      STEP: ${{ inputs.step || 'run' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Install ffmpeg (only when it is needed)
+        if: env.CONNECTED == 'true' || env.STEP == 'preview'
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: X robot
+        env:
+          BATCH: ${{ inputs.batch }}
+          X_PREVIEW_DIR: x-preview
+        run: |
+          case "$STEP" in
+            preview) python -m x preview "$BATCH" ;;
+            *) python -m x "$STEP" ;;
+          esac
+      - name: Upload the preview (X video with music + text)
+        if: always() && env.STEP == 'preview'
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-preview-${{ inputs.batch }}
+          path: x-preview/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "x-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Only the X robot's own file, so it never clashes with the other robots.
+          if [ -e state/x.json ]; then git add state/x.json; fi
+          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
+          git commit -m "X robot: update state"
+          for i in 1 2 3; do
+            git pull --rebase --autostash --quiet && git push --quiet && exit 0
+            sleep 10
+          done
+          exit 1

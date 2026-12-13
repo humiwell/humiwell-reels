@@ -1,0 +1,94 @@
+# The Pinterest robot. Twice an hour (and when the clock starts it) it pins at most ONE due video as a video Pin on
+# the Humiwell Pinterest business account, the same video and time as the YouTube Shorts and LinkedIn robots.
+# See docs/PINTEREST.md. Until there is a pinterest: block in config.yml and the PINTEREST_* secrets are set it
+# only logs why and stops. While pinterest: api_base is the sandbox it is always practice mode (no video Pins there).
+name: Pinterest robot
+
+on:
+  schedule:
+    - cron: "25,55 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Force practice mode for this run (pins nothing)"
+        type: boolean
+        default: false
+      step:
+        description: "run = normal robot run, plan = what goes next, check = settings, login, account, board and music (pins nothing), boards = list the boards, boards-create = make the board if missing, preview = make the batch below as a downloadable video + words (uploads nothing), test-upload = upload the batch below and wait for processing but make NO Pin"
+        type: choice
+        options: [run, plan, check, boards, boards-create, preview, test-upload]
+        default: run
+      batch:
+        description: "preview / test-upload: a batch folder name, e.g. 2026-12-10 or pod-2026-12-14"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: pinterest-robot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+      PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+      PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
+      PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+      GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+      YT_MUSIC_DEPLOY_KEY: ${{ secrets.YT_MUSIC_DEPLOY_KEY }}
+      YT_MUSIC_REPO_TOKEN: ${{ secrets.YT_MUSIC_REPO_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FORCE_DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+      CONNECTED: ${{ secrets.PINTEREST_REFRESH_TOKEN != '' || secrets.PINTEREST_ACCESS_TOKEN != '' }}
+      STEP: ${{ inputs.step || 'run' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Install ffmpeg (only when it is needed)
+        if: env.CONNECTED == 'true' || env.STEP == 'preview'
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Pinterest robot
+        env:
+          BATCH: ${{ inputs.batch }}
+          PINTEREST_PREVIEW_DIR: pinterest-preview
+        run: |
+          case "$STEP" in
+            preview) python -m pinterest preview "$BATCH" ;;
+            test-upload) python -m pinterest test-upload "$BATCH" ;;
+            boards-create) python -m pinterest boards --create ;;
+            *) python -m pinterest "$STEP" ;;
+          esac
+      - name: Upload the preview (video with music, cover + words)
+        if: always() && env.STEP == 'preview'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pinterest-preview-${{ inputs.batch }}
+          path: pinterest-preview/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "pinterest-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Only the Pinterest robot's own file, so it never clashes with the other robots. It holds no tokens.
+          if [ -e state/pinterest.json ]; then git add state/pinterest.json; fi
+          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
+          git commit -m "Pinterest robot: update state"
+          for i in 1 2 3; do
+            git pull --rebase --autostash --quiet && git push --quiet && exit 0
+            sleep 10
+          done
+          exit 1
