@@ -1008,6 +1008,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "BMI was invented almost 200 years ago",
       "upload_status": "processed",
