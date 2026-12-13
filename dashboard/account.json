@@ -1,44 +1,90 @@
 {
-  "generated_at": "2026-12-12T22:45:14+00:00",
+  "generated_at": "2026-12-13T06:46:03+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 824,
+    "followers_count": 825,
     "follows_count": 12,
     "media_count": 156,
     "username": "humiwell"
   },
   "account_day": {
-    "since": "2026-12-11T00:00:00+00:00",
-    "until": "2026-12-12T00:00:00+00:00",
-    "reach": 2559,
-    "views": 3908,
-    "profile_views": 10,
-    "accounts_engaged": 51,
-    "total_interactions": 70,
+    "since": "2026-12-12T00:00:00+00:00",
+    "until": "2026-12-13T00:00:00+00:00",
+    "reach": 2556,
+    "views": 3559,
+    "profile_views": 7,
+    "accounts_engaged": 18,
+    "total_interactions": 21,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 2,
-      "unfollows": 0,
-      "net": 2
+      "follows": null,
+      "unfollows": null,
+      "net": null
     }
   },
-  "follows_1d": 2,
+  "follows_1d": null,
   "account_28d": {
-    "since": "2026-11-14T00:00:00+00:00",
-    "until": "2026-12-12T00:00:00+00:00",
-    "reach": 139505,
-    "views": 273905,
-    "profile_views": 582,
-    "accounts_engaged": 1501,
-    "total_interactions": 2864,
+    "since": "2026-11-15T00:00:00+00:00",
+    "until": "2026-12-13T00:00:00+00:00",
+    "reach": 133858,
+    "views": 265360,
+    "profile_views": 580,
+    "accounts_engaged": 1487,
+    "total_interactions": 2823,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 142,
+      "follows": 140,
       "unfollows": 30,
-      "net": 112
+      "net": 110
     }
   },
   "media": [
+    {
+      "id": "18108925874161465",
+      "caption": "Comment GLOW for your free look-less-tired picks ✨\n\nThe most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dg3d1N2B3VS/",
+      "timestamp": "2026-12-12T23:18:43+0000",
+      "like_count": 4,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1274,
+        "reach": 953,
+        "saved": 2,
+        "shares": 0,
+        "likes": 4,
+        "comments": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 5032,
+        "follows": null
+      },
+      "insights_at": "2026-12-13T06:46:03+00:00"
+    },
+    {
+      "id": "18004090109826423",
+      "caption": "Comment GLOW for your free look-less-tired picks ✨\n\nThe most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dg3dxL8TiPi/",
+      "timestamp": "2026-12-12T23:18:01+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 121,
+        "reach": 100,
+        "saved": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 3507,
+        "follows": null
+      },
+      "insights_at": "2026-12-13T06:46:03+00:00"
+    },
     {
       "id": "18156890554543787",
       "caption": "Men will blame their age for years before they blame the takeaway at 11pm.\n\nThe habits that change how a man looks are the same ones that ch",
@@ -912,52 +958,6 @@
         "follows": null
       },
       "insights_at": "2026-12-12T22:45:14+00:00"
-    },
-    {
-      "id": "18469923262143709",
-      "caption": "Comment CALM for your free guided switch-off 🌙\n\nWe call it a busy season. HSE's latest figures call it something else.\n\n891,000 workers in G",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DghQCNUmV-1/",
-      "timestamp": "2026-12-04T08:14:53+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 137,
-        "reach": 106,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6027,
-        "follows": null
-      },
-      "insights_at": "2026-12-12T22:45:14+00:00"
-    },
-    {
-      "id": "18023600795953003",
-      "caption": "Sleepmaxxing, fibremaxxing, looksmaxxing. Dictionary.com made \"maxxing\" its word of the year for 2026, and you can see why.\n\nBupa found 37% ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DggFyxfieYA/",
-      "timestamp": "2026-12-03T21:26:08+0000",
-      "like_count": 8,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 1960,
-        "reach": 1121,
-        "saved": 6,
-        "shares": 0,
-        "likes": 8,
-        "comments": 0,
-        "total_interactions": 14,
-        "ig_reels_avg_watch_time": 12074,
-        "follows": null
-      },
-      "insights_at": "2026-12-12T22:45:14+00:00"
     }
   ],
   "trending_audio": [
@@ -1165,6 +1165,6 @@
   "errors": [
     "media (reel) metrics refused: follows"
   ],
-  "daily_days": 110,
+  "daily_days": 111,
   "media_cached": 300
 }
