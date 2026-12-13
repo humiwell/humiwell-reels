@@ -1,6 +1,23 @@
 {
-  "batches": {},
-  "calls": {},
+  "batches": {
+    "pod-2026-12-11": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-13T01:01:00.405445+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "test post by hand (set in config)",
+      "status": "posting",
+      "title": "BMI was invented almost 200 years ago",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQFOyTcQfS6f9w"
+    }
+  },
+  "calls": {
+    "count": 10,
+    "day": "2026-12-13"
+  },
   "issues": {},
   "live_since": null,
   "token": {
