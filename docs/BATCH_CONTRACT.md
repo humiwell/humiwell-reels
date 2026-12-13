@@ -14,7 +14,7 @@ One release per posting day.
 | Release tag | `day-YYYY-MM-DD` (the posting date, UK) |
 | File names | `YYYY-MM-DD_A.mp4` ... `YYYY-MM-DD_H.mp4` |
 | Format | MP4, H.264, 1080x1920, 23 to 60 fps, 3 to 90 s (about 10 s), under 100 MB |
-| Sound | Silent is fine (trending audio is added by the robot from second 0) |
+| Sound | Silent is fine (the robot adds a track from `audio: approved_ids` from second 0) |
 
 Upload with the GitHub CLI, for example:
 
@@ -79,9 +79,10 @@ step 4 is replaced by rotating through the list by date, and the robot never fal
 Instagram refuses a track it moves to the next one on the list. Put a listed id in the manifest's
 `audio_id` to choose the track; otherwise the robot picks one. Talking head and song days are not affected.
 
-If Instagram refuses a chosen track before any version of the day is posted, the robot switches to
-the top trending track for all versions and opens an issue "Chosen audio failed for YYYY-MM-DD"
-naming both tracks and the error. Videos must stay silent: the robot sets the video's own volume to 0.
+If Instagram refuses a chosen track before any version of the day is posted, the robot opens an issue
+"Chosen audio failed for YYYY-MM-DD" naming both tracks and the error, and switches all versions to the next
+track: on a B-roll day the next one on the approved list (never trending), otherwise the top trending track.
+Videos must stay silent: the robot sets the video's own volume to 0.
 
 ## 2b. Talking-head batches (4 hooks, with voice)
 
@@ -147,9 +148,8 @@ Podcasts skip trial reels. Send each finished edit with the helper, which does s
   robot right after posting).
 - Already on Instagram (posted by hand)? Add `--posted-by-hand` (YouTube only, up to 180 s), `--kind song` for a
   song, `--key-suffix -2` for a second one on the same date. Use the Instagram caption as the caption file.
-- Facebook: once Instagram has posted it, the robot posts the same video and caption to the Humiwell Page as a
-  reel (`facebook:` in config.yml, FB_PAGE_TOKEN secret from `python tools/connect_facebook.py`). Never retried
-  blindly; a failure opens an issue. Don't also share it to Facebook by hand.
+- Facebook: paused since 10 Dec 2026 (`facebook: enabled: false` in config.yml). Sajjad shares each robot reel to
+  Facebook by hand from the Instagram app, so views and likes stay linked to the Instagram post.
 - Test: Test reel, step `pod-post`, video_url `pod-<date>`, confirm `POST` publishes it once outside the robot.
 
 ## 2c. Post one version now (outside the slots)
