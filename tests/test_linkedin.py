@@ -644,7 +644,7 @@ def test_daily_introspect_catches_a_cancelled_login(login_env, monkeypatch):
 def test_config_linkedin_block_is_valid_and_safe():
     s = settings.linkedin_settings(load_config())
     assert settings.problems(s) == []
-    assert s["dry_run"] is True and s["scopes"] == "r_organization_social w_organization_social"
+    assert s["dry_run"] is False and s["scopes"] == "r_organization_social w_organization_social"
     assert s["podcast"]["slot"] == "11:45" and s["broll"]["slot"] == "18:00" and s["broll"]["pick"] == "winner"
     assert s["music"]["folder"] == "linkedin" and s["max_posts_per_day"] == 2
 
