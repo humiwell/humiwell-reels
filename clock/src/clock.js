@@ -7,6 +7,7 @@ export function due(when) {
   const q = m - (m % 15);
   const jobs = ["reels.yml"];                        // Instagram robot: every 15 minutes
   if (q === 15) jobs.push("shorts.yml");             // YouTube Shorts robot: hourly
+  if (q === 30) jobs.push("tiktok.yml");             // TikTok robot: hourly
   if (h === 6 && q === 45) jobs.push("dashboard.yml"); // dashboard data: daily 06:45 UTC
   return jobs;
 }
@@ -23,18 +24,31 @@ export async function dispatch(file, token, fetcher = fetch) {
     },
     body: JSON.stringify({ ref: "main" }),
   });
+  if (r.status >= 400) {
+    let msg = "";
+    try { msg = (await r.text()).slice(0, 200); } catch (e) { msg = String(e); }
+    console.error(`humiwell-clock: GitHub said ${r.status}: ${msg}`);
+  }
   return r.status;
+}
+
+// Shape of the key only (never the key): length, prefix, and whether it has spaces or line breaks.
+export function keyShape(t) {
+  return `length ${t.length}, starts github_pat_: ${t.startsWith("github_pat_")}, whitespace: ${/\s/.test(t)}`;
 }
 
 export default {
   async scheduled(event, env) {
-    if (!env.GH_DISPATCH_TOKEN) {
+    // trim() also drops the invisible byte-order mark Windows PowerShell adds when a secret is piped in.
+    const token = (env.GH_DISPATCH_TOKEN || "").trim();
+    if (!token) {
       console.error("humiwell-clock: GH_DISPATCH_TOKEN is not set, nothing started");
       return;
     }
+    if (!token.startsWith("github_pat_")) console.error(`humiwell-clock: key looks wrong (${keyShape(token)})`);
     for (const file of due(new Date(event.scheduledTime))) {
       let status;
-      try { status = await dispatch(file, env.GH_DISPATCH_TOKEN); } catch (e) { status = String(e); }
+      try { status = await dispatch(file, token); } catch (e) { status = String(e); }
       const ok = status === 200 || status === 204;
       (ok ? console.log : console.error)(`humiwell-clock: ${file} -> ${status}`);
     }

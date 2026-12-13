@@ -4,7 +4,8 @@ name: Shorts robot
 
 on:
   schedule:
-    - cron: "20 * * * *"
+    # Backup only: the Cloudflare clock (clock/) starts this at :15 every hour.
+    - cron: "50 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:

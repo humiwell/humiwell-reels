@@ -3,7 +3,9 @@ name: Reels robot
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # Backup only: the Cloudflare clock (clock/) starts this every 15 minutes. GitHub's own schedule skips runs
+    # when it is busy, and :07/:37 keeps it clear of the clock's runs.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:

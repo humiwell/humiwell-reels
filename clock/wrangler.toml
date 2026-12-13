@@ -1,4 +1,7 @@
 # Humiwell clock: a tiny Cloudflare Worker that starts the GitHub robots on time.
+# Reels every 15 min, Shorts at :15, TikTok at :30, dashboard 06:45 UTC (see src/clock.js).
+# Every post time is on a quarter-hour, so 15 minutes is exact; every minute would only add load on Instagram's API.
+# To test a change fast: set crons to ["* * * * *"], deploy, watch `npx wrangler tail humiwell-clock`, set it back.
 # GitHub's own schedule is best-effort and skipped most runs on 11-12 Dec 2026 (one Reels run on 11 Dec instead of 96).
 # Cloudflare's timer fires reliably, so this starts each workflow with a workflow_dispatch call.
 # The GitHub schedules stay in the workflow files as a backup; the robots' queues and claims stop double posts.
