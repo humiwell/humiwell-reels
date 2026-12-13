@@ -650,6 +650,20 @@
       "variant": "B",
       "video_id": "s4tSAVbN9tk"
     },
+    "2026-12-08": {
+      "attempts": 1,
+      "claimed_at": "2026-12-13T18:01:08.071788+00:00",
+      "marker": "hw-2026-12-08-B",
+      "music": {
+        "mode": "add",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "6 fibre mistakes in your weekly shop",
+      "variant": "B"
+    },
     "pod-2026-11-22": {
       "adopted": true,
       "attempts": 1,
