@@ -707,11 +707,15 @@
         "mode": "add",
         "track": "09-aomori-wings-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "5 lazy Sunday fixes for an easier Monday",
-      "variant": "F"
+      "uploaded_at": "2026-12-13T18:16:10.849750+00:00",
+      "url": "https://youtube.com/shorts/JHKyl2BDCiw",
+      "variant": "F",
+      "video_id": "JHKyl2BDCiw"
     },
     "pod-2026-11-22": {
       "adopted": true,
