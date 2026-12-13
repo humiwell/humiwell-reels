@@ -1,0 +1,13 @@
+{
+  "batches": {},
+  "calls": {},
+  "issues": {},
+  "live_since": null,
+  "token": {
+    "checked_at": "2026-12-13T00:57:14.097045+00:00",
+    "expires_at": "2027-02-11T00:57:13.097045+00:00",
+    "refresh_expires_at": "2027-12-13T00:58:13.097045+00:00",
+    "saved_at": "2026-12-13T00:57:14.097045+00:00",
+    "scope": "r_organization_social,w_organization_social"
+  }
+}
