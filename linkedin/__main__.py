@@ -130,8 +130,12 @@ def check(cfg, s, manifests, problems, log=print):
         if token:
             page = make_page(s, token)
             try:
-                posts = page.latest_posts(1)
+                posts = page.latest_posts(5)
                 log(f"The login can read the Humiwell Page ({len(posts)} recent post(s) seen).")
+                for x in posts:
+                    dist = (x.get("distribution") or {}).get("feedDistribution")
+                    log(f"  {x.get('id')} | {x.get('lifecycleState')} | {x.get('visibility')} | feed {dist} | "
+                        f"{(x.get('commentary') or '')[:50]!r}")
             except LinkedInError as e:
                 log(f"PROBLEM: reading the Page failed: {scrub(e, auth.secrets())}")
                 ok = False
