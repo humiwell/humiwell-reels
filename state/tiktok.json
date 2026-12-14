@@ -65,6 +65,50 @@
       "url": "https://www.tiktok.com/@humiwell/video/7718575902816210215",
       "variant": "A",
       "video_id": "6b1de3ddf5efd5aa10680116"
+    },
+    "pod-2026-12-14": {
+      "attempts": 0,
+      "claimed_at": "2026-12-14T11:48:25.533735+00:00",
+      "marker": "hw-tt-pod-2026-12-14-A",
+      "music": {
+        "sound": "7315740140126685185"
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "If you can't sit quietly for 5 minutes without getting lost in your thoughts, who's really in control?\n\nPeople have been training their minds for thousands of years. Zen and Dzogchen in Buddhism, dhyana in Hinduism, dhikr in Sufism, contemplative prayer in Christianity. And when researchers reviewed 47 trials, they found moderate evidence that mindfulness meditation helps with anxiety (JAMA Internal Medicine, 2014).\n\nYour mind will wander, and that's fine. Noticing it and bringing your attention back is the practice. Start with 5 minutes a day.\n\nGet our free guided meditations: humiwell.co.uk/tools/?topic=Meditation\n\n#meditation #mindfulness #anxiety #consciousness #UKWellness",
+        "externalId": "hw-tt-pod-2026-12-14-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-14/2026-12-14_meditation-who-s-in-control-you-or-your-mind.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7315740140126685185",
+            "musicSoundVolume": 12
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false,
+          "videoOriginalSoundVolume": 100
+        }
+      },
+      "scheduled_for": "2026-12-14T11:48:25.533735+00:00",
+      "status": "posting",
+      "variant": "A"
     }
   },
   "issues": {}
