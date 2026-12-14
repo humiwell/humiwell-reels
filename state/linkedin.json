@@ -220,9 +220,19 @@
       "video_urn": "urn:li:video:D4E10AQEoaJprhRmuhQ"
     },
     "2026-12-11": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-14T18:16:17.370617+00:00",
       "error": "LinkedIn error 403: Video upload failed: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
-      "status": "pending",
-      "upload_errors": 1
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "6 lazy habits that change how a man looks",
+      "upload_errors": 1,
+      "variant": "F",
+      "video_urn": "urn:li:video:D4E10AQGn9NfFr04CPw"
     },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
@@ -268,7 +278,7 @@
     }
   },
   "calls": {
-    "count": 46,
+    "count": 54,
     "day": "2026-12-14"
   },
   "issues": {},
