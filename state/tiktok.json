@@ -107,43 +107,18 @@
       "video_id": "6b1fd7941201cf70deb50b3f"
     },
     "song-2026-12-14": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-14T20:11:25.621274+00:00",
       "marker": "hw-tt-song-2026-12-14-A",
       "music": {
         "sound": null
       },
+      "post_id": "6b204d723c1f90b510ccb112",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "How many apps are you using to look after yourself? 📱\n\nOne for water, one for sleep, one for your steps, one for your mood, and a notes app full of things you meant to try. We built Humiwell so you can put them all in one calm place.\n\nHumiwell is now live on iPhone and Android, and it's free. 🌿\n\nHere's what you get:\n☀️ A small daily plan that fits around your real day\n💛 A ten-second mood check-in that shows you your week\n📝 A private journal that stays on your phone\n🧘 Guided meditations with real, calm voices for sleep, stress and busy minds\n📈 Progress you can actually see, one day at a time\n🧰 Over 60 free tools for your body and mind, from a protein calculator to a bedtime calculator, a fibre counter and Thought check\n\nEverything in it was chosen by our Nutrition Scientist, Humaira. There are no ads, and you don't need an account to start.\n\nSearch Humiwell on the App Store or Google Play, or scan the code at the end of the video 📲\n\n#Humiwell #WellbeingApp #SelfCareApp #GuidedMeditation #HealthyHabits",
-        "externalId": "hw-tt-song-2026-12-14-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-song-2026-12-14/2026-12-14_app-launch.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "publishNow": true,
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-14T20:11:25.621274+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "publishing",
+      "variant": "A",
+      "video_id": "6b204d723c1f90b510ccb112"
     }
   },
   "issues": {}
