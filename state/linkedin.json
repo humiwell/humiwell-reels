@@ -203,15 +203,19 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538208499407974401",
+      "posted_at": "2026-12-14T11:48:48.706310+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Meditation: who's in control, you or your mind?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538208499407974401/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538208499407974401",
       "video_urn": "urn:li:video:D4E10AQE46tUXx_ugog"
     }
   },
   "calls": {
-    "count": 28,
+    "count": 29,
     "day": "2026-12-14"
   },
   "issues": {},
