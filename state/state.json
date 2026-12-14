@@ -2501,9 +2501,22 @@
       }
     },
     "pod-2026-12-14": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment MEDITATION for our free guided meditations \ud83e\uddd8\n\nIf you can't sit quietly for 5 minutes without getting lost in your thoughts, who's really in control?\n\nPeople have been training their minds for thousands of years. Zen and Dzogchen in Buddhism, dhyana in Hinduism, dhikr in Sufism, contemplative prayer in Christianity. And when researchers reviewed 47 trials, they found moderate evidence that mindfulness meditation helps with anxiety (JAMA Internal Medicine, 2014).\n\nYour mind will wander, and that's fine. Noticing it and bringing your attention back is the practice. Start with 5 minutes a day.\n\nSave this for your first 5 minutes, and send it to someone whose mind never switches off.\n\n#meditation #mindfulness #anxiety #consciousness #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/?topic=Meditation",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "42ef663523bd8156b236fa2744703812"
+      },
       "order": [
         "A"
       ],
@@ -2511,7 +2524,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17900580111683021",
+          "status": "container"
         }
       }
     },
