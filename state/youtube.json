@@ -723,6 +723,20 @@
       "variant": "F",
       "video_id": "JHKyl2BDCiw"
     },
+    "2026-12-11": {
+      "attempts": 1,
+      "claimed_at": "2026-12-14T18:01:22.364591+00:00",
+      "marker": "hw-2026-12-11-F",
+      "music": {
+        "mode": "add",
+        "track": "10-sleep-music-no-1-chris-haugen.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "6 lazy habits that change how a man looks",
+      "variant": "F"
+    },
     "pod-2026-11-22": {
       "adopted": true,
       "attempts": 1,
