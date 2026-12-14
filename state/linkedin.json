@@ -118,10 +118,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538151206398115840",
+      "posted_at": "2026-12-14T08:01:12.649662+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 lazy habits for less bloat by Friday",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538151206398115840/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7538151206398115840",
       "video_urn": "urn:li:video:D4E10AQGAqRTTTyrq4A"
     },
     "2026-12-10": {
@@ -168,7 +172,7 @@
     }
   },
   "calls": {
-    "count": 7,
+    "count": 8,
     "day": "2026-12-14"
   },
   "issues": {},
