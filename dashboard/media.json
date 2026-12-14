@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T22:19:18+00:00",
+ "updated_at": "2026-12-14T06:45:59+00:00",
  "pending_insights": 0,
  "media": [
   {
@@ -9,8 +9,8 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg5viowBFYZ/",
    "timestamp": "2026-12-13T20:32:03+0000",
-   "like_count": 4,
-   "comments_count": 0,
+   "like_count": 35,
+   "comments_count": 2,
    "is_trial": true,
    "insights": {
     "views": 1009,
@@ -55,7 +55,7 @@
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/Dg5NNzcgIyo/",
    "timestamp": "2026-12-13T15:31:30+0000",
-   "like_count": 10,
+   "like_count": 12,
    "comments_count": 2,
    "is_trial": false,
    "insights": {
@@ -584,7 +584,7 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dgr60GkISSR/",
    "timestamp": "2026-12-08T11:42:00+0000",
-   "like_count": 29,
+   "like_count": 30,
    "comments_count": 4,
    "is_trial": false,
    "insights": {
@@ -998,7 +998,7 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dgh7cLwMwdN/",
    "timestamp": "2026-12-04T14:34:31+0000",
-   "like_count": 24,
+   "like_count": 25,
    "comments_count": 0,
    "is_trial": false,
    "insights": {

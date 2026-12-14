@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-13T22:19:18+00:00",
+  "generated_at": "2026-12-14T06:45:59+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 825,
+    "followers_count": 831,
     "follows_count": 12,
     "media_count": 157,
     "username": "humiwell"
   },
   "account_day": {
-    "since": "2026-12-12T00:00:00+00:00",
-    "until": "2026-12-13T00:00:00+00:00",
-    "reach": 2616,
-    "views": 3660,
-    "profile_views": 7,
-    "accounts_engaged": 18,
-    "total_interactions": 21,
+    "since": "2026-12-13T00:00:00+00:00",
+    "until": "2026-12-14T00:00:00+00:00",
+    "reach": 4173,
+    "views": 7601,
+    "profile_views": 12,
+    "accounts_engaged": 54,
+    "total_interactions": 63,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 2,
-      "unfollows": 1,
-      "net": 1
+      "follows": null,
+      "unfollows": null,
+      "net": null
     }
   },
-  "follows_1d": 1,
+  "follows_1d": null,
   "account_28d": {
-    "since": "2026-11-15T00:00:00+00:00",
-    "until": "2026-12-13T00:00:00+00:00",
-    "reach": 133858,
-    "views": 265461,
-    "profile_views": 580,
-    "accounts_engaged": 1487,
-    "total_interactions": 2823,
+    "since": "2026-11-16T00:00:00+00:00",
+    "until": "2026-12-14T00:00:00+00:00",
+    "reach": 130781,
+    "views": 257939,
+    "profile_views": 558,
+    "accounts_engaged": 1468,
+    "total_interactions": 2761,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 142,
-      "unfollows": 31,
-      "net": 111
+      "follows": 138,
+      "unfollows": 29,
+      "net": 109
     }
   },
   "media": [
@@ -46,8 +46,8 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg5viowBFYZ/",
       "timestamp": "2026-12-13T20:32:03+0000",
-      "like_count": 4,
-      "comments_count": 0,
+      "like_count": 35,
+      "comments_count": 2,
       "is_trial": true,
       "insights": {
         "views": 1009,
@@ -92,7 +92,7 @@
       "media_product_type": "FEED",
       "permalink": "https://www.instagram.com/p/Dg5NNzcgIyo/",
       "timestamp": "2026-12-13T15:31:30+0000",
-      "like_count": 10,
+      "like_count": 12,
       "comments_count": 2,
       "is_trial": false,
       "insights": {
@@ -621,7 +621,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dgr60GkISSR/",
       "timestamp": "2026-12-08T11:42:00+0000",
-      "like_count": 29,
+      "like_count": 30,
       "comments_count": 4,
       "is_trial": false,
       "insights": {
@@ -1162,9 +1162,7 @@
       "ads_eligible": false
     }
   ],
-  "errors": [
-    "media (reel) metrics refused: follows"
-  ],
-  "daily_days": 111,
+  "errors": [],
+  "daily_days": 112,
   "media_cached": 300
 }
