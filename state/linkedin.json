@@ -154,6 +154,20 @@
       "video_id": "urn:li:ugcPost:7538181530284900354",
       "video_urn": "urn:li:video:D4E10AQEZ8xdgG0YHZA"
     },
+    "2026-11-20": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-14T14:01:45.513392+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "Skip the £2 energy drink. Eat this instead",
+      "variant": "E",
+      "video_urn": "urn:li:video:D4E10AQEuqjMaxxv3gA"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -219,7 +233,7 @@
     }
   },
   "calls": {
-    "count": 29,
+    "count": 35,
     "day": "2026-12-14"
   },
   "issues": {},
