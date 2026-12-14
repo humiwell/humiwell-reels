@@ -195,10 +195,23 @@
       "variant": "A",
       "video_id": "urn:li:ugcPost:7537683090312245250",
       "video_urn": "urn:li:video:D4E10AQFOyTcQfS6f9w"
+    },
+    "pod-2026-12-14": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-14T11:48:48.706310+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Meditation: who's in control, you or your mind?",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQE46tUXx_ugog"
     }
   },
   "calls": {
-    "count": 18,
+    "count": 28,
     "day": "2026-12-14"
   },
   "issues": {},
