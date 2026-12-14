@@ -62,9 +62,9 @@ def validate(cfg, y, manifests, problems, log=print):
         if not isinstance(ym, dict):
             bad.append(f"batches/{key}: \"youtube\" must be a block like {{\"title\": \"...\"}}")
             continue
-        unknown = set(ym) - {"title", "description", "skip"}
+        unknown = set(ym) - {"title", "description", "skip", "synthetic"}
         if unknown:
-            bad.append(f"batches/{key}: youtube block only takes title, description and skip, "
+            bad.append(f"batches/{key}: youtube block only takes title, description, skip and synthetic, "
                        f"not {', '.join(sorted(unknown))}")
         t = str(ym.get("title") or "")
         if len(t) > 100:

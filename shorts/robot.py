@@ -296,7 +296,7 @@ class Robot:
                             "defaultLanguage": self.y.get("language", "en-GB"),
                             "defaultAudioLanguage": self.y.get("language", "en-GB")},
                 "status": {"privacyStatus": self.y.get("privacy", "private"), "selfDeclaredMadeForKids": False,
-                           "containsSyntheticMedia": bool(L.get("synthetic", False))}}
+                           "containsSyntheticMedia": bool((m.get("youtube") or {}).get("synthetic", L.get("synthetic", False)))}}
         music = {"track": track.name, "mode": mode} if track else {"mode": "none"}
         self.log(f"{d.key}: {d.lane}, version {d.variant} ({d.reason}). Music: {music.get('track') or 'own sound'}.")
         self.log(f"  title: {meta['title']}")

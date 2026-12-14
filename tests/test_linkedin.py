@@ -647,7 +647,7 @@ def test_config_linkedin_block_is_valid_and_safe():
     assert settings.problems(s) == []
     assert s["dry_run"] is False and s["scopes"] == "r_organization_social w_organization_social"
     assert s["podcast"]["slot"] == "11:45" and s["broll"]["slot"] == "18:00" and s["broll"]["pick"] == "winner"
-    assert s["music"]["folder"] == "linkedin" and s["max_posts_per_day"] == 2
+    assert s["music"]["folder"] == "linkedin" and s["max_posts_per_day"] in (2, 3)   # 3 leaves room for a one-off film
 
 
 def test_settings_problems_are_reported():
