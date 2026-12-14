@@ -2426,7 +2426,11 @@
       "variants": {
         "A": {
           "container_id": "17900615646683021",
-          "status": "container"
+          "media_id": "18227083360351612",
+          "permalink": "https://www.instagram.com/reel/Dg78Pr3IRrt/",
+          "posted_at": "2026-12-14T17:00:49.516452+00:00",
+          "slot": 1,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
