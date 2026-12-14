@@ -289,15 +289,19 @@
       "music": {
         "mode": "none"
       },
+      "post_urn": "urn:li:ugcPost:7538335053144035329",
+      "posted_at": "2026-12-14T20:11:44.252073+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "How many apps are you using to look after yourself?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538335053144035329/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538335053144035329",
       "video_urn": "urn:li:video:D4E10AQH0KYKzdto46Q"
     }
   },
   "calls": {
-    "count": 66,
+    "count": 67,
     "day": "2026-12-14"
   },
   "issues": {},
