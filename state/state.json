@@ -2392,6 +2392,33 @@
         }
       }
     },
+    "2026-12-14": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "A",
+        "B",
+        "F",
+        "D"
+      ],
+      "reel": "woman-looks-by-christmas",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "D": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -2465,6 +2492,21 @@
           "posted_at": "2026-12-11T13:10:18.971714+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-14": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "meditation-who-s-in-control-you-or-your-mind",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
