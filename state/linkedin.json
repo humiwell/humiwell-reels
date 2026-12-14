@@ -219,6 +219,11 @@
       "video_id": "urn:li:ugcPost:7537939928328896513",
       "video_urn": "urn:li:video:D4E10AQEoaJprhRmuhQ"
     },
+    "2026-12-11": {
+      "error": "LinkedIn error 403: Video upload failed: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
+      "status": "pending",
+      "upload_errors": 1
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -263,7 +268,7 @@
     }
   },
   "calls": {
-    "count": 44,
+    "count": 46,
     "day": "2026-12-14"
   },
   "issues": {},
