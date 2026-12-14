@@ -1090,6 +1090,20 @@
       "variant": "A",
       "video_id": "YPcYWeU6ZeM"
     },
+    "pod-2026-12-14": {
+      "attempts": 1,
+      "claimed_at": "2026-12-14T11:48:45.080212+00:00",
+      "marker": "hw-pod-2026-12-14-A",
+      "music": {
+        "mode": "bed",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Meditation: who's in control, you or your mind?",
+      "variant": "A"
+    },
     "song-2026-11-16": {
       "adopted": true,
       "attempts": 1,
