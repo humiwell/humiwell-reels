@@ -184,10 +184,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538275934043537408",
+      "posted_at": "2026-12-14T16:16:52.296070+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Brain fog in your 30s isn't just age",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538275934043537408/",
       "variant": "C",
+      "video_id": "urn:li:ugcPost:7538275934043537408",
       "video_urn": "urn:li:video:D4E10AQHaAi0_ZSTpwg"
     },
     "2026-12-10": {
@@ -255,7 +259,7 @@
     }
   },
   "calls": {
-    "count": 43,
+    "count": 44,
     "day": "2026-12-14"
   },
   "issues": {},
