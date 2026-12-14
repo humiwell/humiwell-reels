@@ -140,10 +140,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538181530284900354",
+      "posted_at": "2026-12-14T10:01:40.836141+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Dark by 4pm and feeling flat? 7 things that help in a UK winter",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538181530284900354/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538181530284900354",
       "video_urn": "urn:li:video:D4E10AQEZ8xdgG0YHZA"
     },
     "2026-12-10": {
@@ -190,7 +194,7 @@
     }
   },
   "calls": {
-    "count": 17,
+    "count": 18,
     "day": "2026-12-14"
   },
   "issues": {},
