@@ -2238,8 +2238,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/Dgzzn23MGK-/",
         "page": "421f663523bd8196a895ff4ecd1217c9",
-        "posted": true
+        "posted": true,
+        "winner": "F"
       },
       "order": [
         "B",
@@ -2248,7 +2250,7 @@
         "A"
       ],
       "reel": "men-blame-their-age",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900323293683021",
@@ -2414,7 +2416,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd81b2a318d6695db3fa59",
+        "posted": true
+      },
       "order": [
         "A",
         "B",
