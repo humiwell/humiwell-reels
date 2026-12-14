@@ -132,6 +132,20 @@
       "video_id": "urn:li:ugcPost:7538151206398115840",
       "video_urn": "urn:li:video:D4E10AQGAqRTTTyrq4A"
     },
+    "2026-11-19": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-14T10:01:40.836141+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "Dark by 4pm and feeling flat? 7 things that help in a UK winter",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQEZ8xdgG0YHZA"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -176,7 +190,7 @@
     }
   },
   "calls": {
-    "count": 8,
+    "count": 17,
     "day": "2026-12-14"
   },
   "issues": {},
