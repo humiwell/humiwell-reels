@@ -1378,11 +1378,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Humiwell is now on iPhone and Android: your wellbeing in one free app",
-      "variant": "A"
+      "uploaded_at": "2026-12-14T20:11:52.933194+00:00",
+      "url": "https://youtube.com/shorts/mVGWbd2xrcg",
+      "variant": "A",
+      "video_id": "mVGWbd2xrcg"
     }
   },
   "channel": {
