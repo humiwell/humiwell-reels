@@ -26,34 +26,19 @@
       "video_id": "6b1ef3a5de948ea2a3b6464d"
     },
     "2026-12-11": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-14T17:02:52.277646+00:00",
       "marker": "hw-x-2026-12-11-F",
       "music": {
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_id": "6b20214944adbb4feaada25e",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "Men will blame their age for years before they blame the takeaway at 11pm.\n\nThe habits that change how a man looks are the same ones that change how he feels: sleep, food, training and a bit of care for your skin.\n\n#MensHealthUK #MensWellness\nFree tools: link in bio",
-        "externalId": "hw-x-2026-12-11-F",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797267783393_fa1c32bd4e4d240e_2026-12-11_F_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-14T18:00:00Z"
-      },
       "scheduled_for": "2026-12-14T18:00:00Z",
-      "status": "posting",
-      "variant": "F"
+      "status": "scheduled",
+      "variant": "F",
+      "video_id": "6b20214944adbb4feaada25e"
     },
     "pod-2026-12-11": {
       "attempts": 1,
