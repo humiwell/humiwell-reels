@@ -46,47 +46,18 @@
       "video_id": "6b1ecf961ec30ecd53ed608a"
     },
     "2026-12-11": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-14T17:01:58.224369+00:00",
       "marker": "hw-tt-2026-12-11-F",
       "music": {
         "sound": "7133389378496006145"
       },
+      "post_id": "6b2021168f844d7421e471df",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "Men will blame their age for years before they blame the takeaway at 11pm.\n\nThe habits that change how a man looks are the same ones that change how he feels: sleep, food, training and a bit of care for your skin. The face shows it first.\n\nNumber 2 is the big one. The Aviva 2025 sleep survey found the average UK adult sleeps 6.7 hours a night.\n\nLads, which one are you worst at?\n\nMore free tools: humiwell.co.uk/tools\n\n#MensHealthUK #MensWellness #GroomingUK #HealthyHabitsUK #UKWellness",
-        "externalId": "hw-tt-2026-12-11-F",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-11/2026-12-11_F.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "scheduledFor": "2026-12-14T18:00:00Z",
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "7133389378496006145",
-            "musicSoundVolume": 50
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-14T18:00:00Z",
-      "status": "posting",
-      "variant": "F"
+      "status": "scheduled",
+      "variant": "F",
+      "video_id": "6b2021168f844d7421e471df"
     },
     "pod-2026-12-11": {
       "attempts": 1,
