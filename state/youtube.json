@@ -1378,11 +1378,17 @@
       "music": {
         "mode": "none"
       },
+      "notion": {
+        "link_error": "0 rows dated 2026-12-14, so the robot can't tell which one is song-2026-12-14",
+        "link_for": "https://youtube.com/shorts/mVGWbd2xrcg",
+        "link_tries": 1
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Humiwell is now on iPhone and Android: your wellbeing in one free app",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-14T20:11:52.933194+00:00",
       "url": "https://youtube.com/shorts/mVGWbd2xrcg",
       "variant": "A",
