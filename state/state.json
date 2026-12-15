@@ -2453,6 +2453,33 @@
         }
       }
     },
+    "2026-12-15": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "B",
+        "F",
+        "H",
+        "A"
+      ],
+      "reel": "parents-school-holidays",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "H": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -2561,6 +2588,21 @@
           "posted_at": "2026-12-14T11:45:55.860274+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-15": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "is-milk-upsetting-your-stomach",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
