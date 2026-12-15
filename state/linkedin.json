@@ -206,10 +206,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538513598520860674",
+      "posted_at": "2026-12-15T08:01:14.086186+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 lazy habits for couples to start tonight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538513598520860674/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7538513598520860674",
       "video_urn": "urn:li:video:D4E10AQENq2uv2hYAfQ"
     },
     "2026-12-10": {
@@ -315,7 +319,7 @@
     }
   },
   "calls": {
-    "count": 8,
+    "count": 9,
     "day": "2026-12-15"
   },
   "issues": {},
