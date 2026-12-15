@@ -307,6 +307,19 @@
       "video_id": "urn:li:ugcPost:7538305994016243712",
       "video_urn": "urn:li:video:D4E10AQGn9NfFr04CPw"
     },
+    "2026-12-12": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-15T18:01:11.500317+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "5 night mistakes that show up on your face",
+      "variant": "B",
+      "video_urn": "urn:li:video:D4E10AQG-vKwZKN5NPA"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -410,7 +423,7 @@
     }
   },
   "calls": {
-    "count": 47,
+    "count": 54,
     "day": "2026-12-15"
   },
   "issues": {},
