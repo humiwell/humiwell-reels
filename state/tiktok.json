@@ -107,48 +107,18 @@
       "video_id": "6b1fd7941201cf70deb50b3f"
     },
     "pod-2026-12-15": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-15T11:48:21.239500+00:00",
       "marker": "hw-tt-pod-2026-12-15-A",
       "music": {
         "sound": "7315740140126685185"
       },
+      "post_id": "6b212909b741ee8a03062c95",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Milk can be good for you and still not agree with you.\n\nAs we get older, many of us make less lactase, the enzyme that breaks down lactose (the sugar in milk). What's left over gets fermented by your gut bacteria, and that's where the bloating and cramps can come from.\n\nYou might still be fine with yoghurt, because its live bacteria help with the lactose.\n\nIf this sounds like you:\n• Write down what you eat and how you feel after\n• Ask your GP about a hydrogen breath test or a supervised dietary trial\n• Try lactose-free milk, or calcium-fortified soya, oat or almond\n\nDoes milk agree with you? 👇\n\nGet your free gut diary: humiwell.co.uk/tools/gut\n\n#lactoseintolerance #guthealth #bloating #humiwell",
-        "externalId": "hw-tt-pod-2026-12-15-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-15/2026-12-15_is-milk-upsetting-your-stomach.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "publishNow": true,
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "7315740140126685185",
-            "musicSoundVolume": 12
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false,
-          "videoOriginalSoundVolume": 100
-        }
-      },
       "scheduled_for": "2026-12-15T11:48:21.239500+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "publishing",
+      "variant": "A",
+      "video_id": "6b212909b741ee8a03062c95"
     },
     "song-2026-12-14": {
       "attempts": 1,
