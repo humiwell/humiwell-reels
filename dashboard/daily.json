@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T06:45:59+00:00",
+ "updated_at": "2026-12-15T02:48:00+00:00",
  "missing_days": 0,
  "days": [
   {
@@ -1858,7 +1858,7 @@
   {
    "date": "2026-12-12",
    "reach": 2616,
-   "views": 3660,
+   "views": 3661,
    "profile_views": 7,
    "accounts_engaged": 18,
    "total_interactions": 21,
@@ -1870,27 +1870,44 @@
    "followers": 824,
    "followers_estimated": false,
    "partial": false,
-   "fetched_at": "2026-12-14T06:45:59+00:00"
+   "fetched_at": "2026-12-15T02:48:00+00:00"
   },
   {
    "date": "2026-12-13",
-   "reach": 4173,
-   "views": 7601,
-   "profile_views": 12,
-   "accounts_engaged": 54,
-   "total_interactions": 63,
+   "reach": 6052,
+   "views": 11004,
+   "profile_views": 13,
+   "accounts_engaged": 68,
+   "total_interactions": 77,
+   "follows": 7,
+   "unfollows": 0,
+   "net_follows": 7,
+   "new_followers": 7,
+   "website_clicks": 0,
+   "followers": 825,
+   "followers_estimated": false,
+   "partial": false,
+   "fetched_at": "2026-12-15T02:48:00+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "reach": 12653,
+   "views": 23713,
+   "profile_views": 19,
+   "accounts_engaged": 175,
+   "total_interactions": 230,
    "follows": 0,
    "unfollows": 0,
    "net_follows": 0,
    "new_followers": 0,
    "website_clicks": 0,
-   "followers": 825,
+   "followers": 831,
    "followers_estimated": false,
    "partial": false,
-   "fetched_at": "2026-12-14T06:45:59+00:00"
+   "fetched_at": "2026-12-15T02:48:00+00:00"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "reach": null,
    "views": null,
    "profile_views": null,
@@ -1901,10 +1918,10 @@
    "net_follows": null,
    "new_followers": null,
    "website_clicks": null,
-   "followers": 831,
+   "followers": 849,
    "followers_estimated": false,
    "partial": true,
-   "fetched_at": "2026-12-14T06:45:59+00:00"
+   "fetched_at": "2026-12-15T02:48:00+00:00"
   }
  ]
 }
