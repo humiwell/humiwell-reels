@@ -263,6 +263,20 @@
       "video_id": "urn:li:ugcPost:7538305994016243712",
       "video_urn": "urn:li:video:D4E10AQGn9NfFr04CPw"
     },
+    "pod-2026-11-22": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-15T10:01:40.521042+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Banana in warm milk vs magnesium supplements",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQHBBl-JvTSjFg"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -323,7 +337,7 @@
     }
   },
   "calls": {
-    "count": 9,
+    "count": 18,
     "day": "2026-12-15"
   },
   "issues": {},
