@@ -327,6 +327,19 @@
       "video_id": "urn:li:ugcPost:7538208499407974401",
       "video_urn": "urn:li:video:D4E10AQE46tUXx_ugog"
     },
+    "pod-2026-12-15": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-15T11:48:41.178324+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Is milk upsetting your stomach?",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQG5kCJvPe7cEA"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -345,7 +358,7 @@
     }
   },
   "calls": {
-    "count": 19,
+    "count": 30,
     "day": "2026-12-15"
   },
   "issues": {},
