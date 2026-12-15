@@ -334,10 +334,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538570932567732224",
+      "posted_at": "2026-12-15T11:48:41.178324+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Is milk upsetting your stomach?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538570932567732224/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538570932567732224",
       "video_urn": "urn:li:video:D4E10AQG5kCJvPe7cEA"
     },
     "song-2026-12-14": {
@@ -358,7 +362,7 @@
     }
   },
   "calls": {
-    "count": 30,
+    "count": 31,
     "day": "2026-12-15"
   },
   "issues": {},
