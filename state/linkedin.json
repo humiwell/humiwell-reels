@@ -220,6 +220,20 @@
       "video_id": "urn:li:ugcPost:7538513598520860674",
       "video_urn": "urn:li:video:D4E10AQENq2uv2hYAfQ"
     },
+    "2026-11-23": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-15T14:01:32.042464+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "A nutritionist on 7 habits nan got right",
+      "variant": "G",
+      "video_urn": "urn:li:video:D4E10AQEywIPzkkA0oA"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -366,7 +380,7 @@
     }
   },
   "calls": {
-    "count": 31,
+    "count": 39,
     "day": "2026-12-15"
   },
   "issues": {},
