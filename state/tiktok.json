@@ -65,6 +65,49 @@
       "variant": "F",
       "video_id": "6b2021168f844d7421e471df"
     },
+    "2026-12-12": {
+      "attempts": 0,
+      "claimed_at": "2026-12-15T17:02:43.937363+00:00",
+      "marker": "hw-tt-2026-12-12-B",
+      "music": {
+        "sound": "6773562969839110145"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "request": {
+        "content": "The most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought the serums. What changed my face in the mirror was boring: earlier nights, less scrolling in bed, and actually taking my makeup off.\n\nThe Aviva 2025 sleep survey found 94% of Brits use a screen in the hour before bed, and the average adult sleeps 6.7 hours. That's where a tired face starts, long before it reaches the moisturiser.\n\nWhich would you give up first: your skincare or your phone in bed?\n\nMore free tools: humiwell.co.uk/tools\n\n#WomensWellnessUK #SkincareUK #BeautySleep #HealthyHabitsUK #UKWellness",
+        "externalId": "hw-tt-2026-12-12-B",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-12/2026-12-12_B.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "scheduledFor": "2026-12-15T18:00:00Z",
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "6773562969839110145",
+            "musicSoundVolume": 50
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false
+        }
+      },
+      "scheduled_for": "2026-12-15T18:00:00Z",
+      "status": "posting",
+      "variant": "B"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T00:16:28.861164+00:00",
