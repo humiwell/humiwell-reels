@@ -47,34 +47,19 @@
       "video_id": "6b20214944adbb4feaada25e"
     },
     "2026-12-12": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-15T17:03:23.947613+00:00",
       "marker": "hw-x-2026-12-12-B",
       "music": {
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_id": "6b2172eca632e7919aec4f7d",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "The most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought the serums.\n\n#WomensWellnessUK #SkincareUK\nFree tools: link in bio",
-        "externalId": "hw-x-2026-12-12-B",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797354217599_3e9504860e1e318f_2026-12-12_B_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-15T18:00:00Z"
-      },
       "scheduled_for": "2026-12-15T18:00:00Z",
-      "status": "posting",
-      "variant": "B"
+      "status": "scheduled",
+      "variant": "B",
+      "video_id": "6b2172eca632e7919aec4f7d"
     },
     "pod-2026-12-11": {
       "attempts": 1,
