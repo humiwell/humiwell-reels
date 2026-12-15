@@ -250,10 +250,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538634486746435585",
+      "posted_at": "2026-12-15T16:01:37.514322+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 lazy wellness buys under £10 for winter",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538634486746435585/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7538634486746435585",
       "video_urn": "urn:li:video:D4E10AQHLrIZd7vj1Hg"
     },
     "2026-12-10": {
@@ -402,7 +406,7 @@
     }
   },
   "calls": {
-    "count": 46,
+    "count": 47,
     "day": "2026-12-15"
   },
   "issues": {},
