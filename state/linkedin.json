@@ -271,10 +271,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538543938740080641",
+      "posted_at": "2026-12-15T10:01:40.521042+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Banana in warm milk vs magnesium supplements",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538543938740080641/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538543938740080641",
       "video_urn": "urn:li:video:D4E10AQHBBl-JvTSjFg"
     },
     "pod-2026-12-11": {
@@ -337,7 +341,7 @@
     }
   },
   "calls": {
-    "count": 18,
+    "count": 19,
     "day": "2026-12-15"
   },
   "issues": {},
