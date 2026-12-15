@@ -757,11 +757,15 @@
         "mode": "add",
         "track": "01-la-fille-aux-cheveux-de-lin-the-soundlings.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "5 night mistakes that show up on your face",
-      "variant": "B"
+      "uploaded_at": "2026-12-15T18:01:35.830189+00:00",
+      "url": "https://youtube.com/shorts/PYI3O-2XaLk",
+      "variant": "B",
+      "video_id": "PYI3O-2XaLk"
     },
     "pod-2026-11-22": {
       "adopted": true,
