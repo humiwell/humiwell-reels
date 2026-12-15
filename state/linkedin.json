@@ -228,10 +228,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538604276969820160",
+      "posted_at": "2026-12-15T14:01:32.042464+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "A nutritionist on 7 habits nan got right",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538604276969820160/",
       "variant": "G",
+      "video_id": "urn:li:ugcPost:7538604276969820160",
       "video_urn": "urn:li:video:D4E10AQEywIPzkkA0oA"
     },
     "2026-12-10": {
@@ -380,7 +384,7 @@
     }
   },
   "calls": {
-    "count": 39,
+    "count": 40,
     "day": "2026-12-15"
   },
   "issues": {},
