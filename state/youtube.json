@@ -1189,6 +1189,20 @@
       "variant": "A",
       "video_id": "_MpbagdKTAg"
     },
+    "pod-2026-12-16": {
+      "attempts": 1,
+      "claimed_at": "2026-12-16T11:48:16.771559+00:00",
+      "marker": "hw-pod-2026-12-16-A",
+      "music": {
+        "mode": "bed",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Is it anxiety or excitement?",
+      "variant": "A"
+    },
     "song-2026-11-16": {
       "adopted": true,
       "attempts": 1,
