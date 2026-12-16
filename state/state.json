@@ -2514,6 +2514,33 @@
         }
       }
     },
+    "2026-12-16": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "F",
+        "E",
+        "A",
+        "B"
+      ],
+      "reel": "brain-doesnt-need-puzzles",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "E": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -2657,6 +2684,21 @@
           "posted_at": "2026-12-15T11:45:52.828815+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-16": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "is-it-anxiety-or-excitement",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
