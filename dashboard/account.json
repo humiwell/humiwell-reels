@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T02:40:06+00:00",
+  "generated_at": "2026-12-16T06:46:04+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 849,
+    "followers_count": 851,
     "follows_count": 13,
     "media_count": 162,
     "username": "humiwell"
@@ -10,11 +10,11 @@
   "account_day": {
     "since": "2026-12-15T00:00:00+00:00",
     "until": "2026-12-16T00:00:00+00:00",
-    "reach": 2863,
-    "views": 5175,
-    "profile_views": 10,
-    "accounts_engaged": 40,
-    "total_interactions": 63,
+    "reach": 2942,
+    "views": 5386,
+    "profile_views": 11,
+    "accounts_engaged": 43,
+    "total_interactions": 68,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -27,10 +27,10 @@
     "since": "2026-11-18T00:00:00+00:00",
     "until": "2026-12-16T00:00:00+00:00",
     "reach": 134765,
-    "views": 270269,
-    "profile_views": 558,
+    "views": 270480,
+    "profile_views": 559,
     "accounts_engaged": 1487,
-    "total_interactions": 2851,
+    "total_interactions": 2856,
     "follows_and_unfollows": {
       "total": null,
       "follows": 153,
@@ -115,7 +115,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg99HKgME4H/",
       "timestamp": "2026-12-15T11:48:00+0000",
-      "like_count": 13,
+      "like_count": 15,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
@@ -299,7 +299,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg5viowBFYZ/",
       "timestamp": "2026-12-13T20:32:03+0000",
-      "like_count": 113,
+      "like_count": 114,
       "comments_count": 4,
       "is_trial": true,
       "insights": {
@@ -414,7 +414,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg3d1N2B3VS/",
       "timestamp": "2026-12-12T23:18:43+0000",
-      "like_count": 15,
+      "like_count": 17,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -1162,9 +1162,7 @@
       "ads_eligible": false
     }
   ],
-  "errors": [
-    "media (reel) metrics refused: follows"
-  ],
+  "errors": [],
   "daily_days": 114,
   "media_cached": 300
 }
