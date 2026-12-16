@@ -272,10 +272,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538906351939526657",
+      "posted_at": "2026-12-16T10:01:43.722602+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Stop waking up looking tired. 7 night fixes",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538906351939526657/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7538906351939526657",
       "video_urn": "urn:li:video:D4E10AQH6JMyqfz39Bw"
     },
     "2026-12-10": {
@@ -467,7 +471,7 @@
     }
   },
   "calls": {
-    "count": 17,
+    "count": 18,
     "day": "2026-12-16"
   },
   "issues": {},
