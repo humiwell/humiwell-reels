@@ -775,6 +775,20 @@
       "variant": "B",
       "video_id": "PYI3O-2XaLk"
     },
+    "2026-12-13": {
+      "attempts": 1,
+      "claimed_at": "2026-12-16T18:01:48.500117+00:00",
+      "marker": "hw-2026-12-13-A",
+      "music": {
+        "mode": "add",
+        "track": "02-the-swan-the-soundlings.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "Over 65? Protein is the one you might be missing",
+      "variant": "A"
+    },
     "pod-2026-11-22": {
       "adopted": true,
       "attempts": 1,
