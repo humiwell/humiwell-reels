@@ -86,47 +86,18 @@
       "video_id": "6b2172b99bf99e91fa54f72e"
     },
     "2026-12-13": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-16T17:02:37.611035+00:00",
       "marker": "hw-tt-2026-12-13-A",
       "music": {
         "sound": "6860563553322027009"
       },
+      "post_id": "6b22c4315375931566caf3d6",
       "reason": "winner from Instagram results",
-      "request": {
-        "content": "Everyone in their 20s is drinking protein shakes. The people who might need more protein are their grandparents.\n\nMost UK adults already get enough, but older adults are different: one South Yorkshire study found 36% of people aged 65 to 89 fell short.\n\nMuscle matters more with age, for strength, balance and staying independent. Number 6 is the one people skip, and it's the one that makes the protein count.\n\nIs there someone in your family who should read this?\n\nMore free tools: humiwell.co.uk/tools\n\n#Over50sHealth #HealthyAgeingUK #ProteinUK #HealthyHabitsUK #UKWellness",
-        "externalId": "hw-tt-2026-12-13-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-13/2026-12-13_A.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "scheduledFor": "2026-12-16T18:00:00Z",
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "6860563553322027009",
-            "musicSoundVolume": 50
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-16T18:00:00Z",
-      "status": "posting",
-      "variant": "A"
+      "status": "scheduled",
+      "variant": "A",
+      "video_id": "6b22c4315375931566caf3d6"
     },
     "pod-2026-12-11": {
       "attempts": 1,
