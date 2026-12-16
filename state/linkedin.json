@@ -402,10 +402,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538966731860414464",
+      "posted_at": "2026-12-16T14:01:38.849332+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Emotional stress and your gut",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538966731860414464/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538966731860414464",
       "video_urn": "urn:li:video:D4E10AQENlU9VediUZw"
     },
     "pod-2026-12-11": {
@@ -510,7 +514,7 @@
     }
   },
   "calls": {
-    "count": 39,
+    "count": 40,
     "day": "2026-12-16"
   },
   "issues": {},
