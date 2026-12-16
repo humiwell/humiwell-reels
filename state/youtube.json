@@ -742,6 +742,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
+      "results_done": true,
       "status": "uploaded",
       "title": "6 lazy habits that change how a man looks",
       "upload_status": "processed",
