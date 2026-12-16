@@ -1488,6 +1488,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Humiwell is now on iPhone and Android: your wellbeing in one free app",
       "upload_status": "processed",
