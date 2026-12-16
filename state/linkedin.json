@@ -357,10 +357,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539027097210638336",
+      "posted_at": "2026-12-16T18:01:41.256827+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Over 65? Protein is the one you might be missing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539027097210638336/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7539027097210638336",
       "video_urn": "urn:li:video:D4E10AQEymiU16Qfj7A"
     },
     "pod-2026-11-22": {
@@ -553,7 +557,7 @@
     }
   },
   "calls": {
-    "count": 58,
+    "count": 59,
     "day": "2026-12-16"
   },
   "issues": {},
