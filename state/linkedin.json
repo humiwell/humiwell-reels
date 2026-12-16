@@ -350,6 +350,19 @@
       "video_id": "urn:li:ugcPost:7538664578122186754",
       "video_urn": "urn:li:video:D4E10AQG-vKwZKN5NPA"
     },
+    "2026-12-13": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-16T18:01:41.256827+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "status": "posting",
+      "title": "Over 65? Protein is the one you might be missing",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQEymiU16Qfj7A"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -540,7 +553,7 @@
     }
   },
   "calls": {
-    "count": 51,
+    "count": 58,
     "day": "2026-12-16"
   },
   "issues": {},
