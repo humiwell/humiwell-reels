@@ -358,10 +358,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538875976382869504",
+      "posted_at": "2026-12-16T08:01:08.644281+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Black seed: the half of the story he missed",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538875976382869504/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538875976382869504",
       "video_urn": "urn:li:video:D4E10AQFJyacYlTidXw"
     },
     "pod-2026-12-11": {
@@ -445,7 +449,7 @@
     }
   },
   "calls": {
-    "count": 9,
+    "count": 10,
     "day": "2026-12-16"
   },
   "issues": {},
