@@ -12,8 +12,18 @@ export function due(when) {
   return jobs;
 }
 
-export async function dispatch(file, token, fetcher = fetch) {
-  const r = await fetcher(`https://api.github.com/repos/${REPO}/actions/workflows/${file}/dispatches`, {
+// Sajjad's personal LinkedIn robot (humiwell/linkedin-poster) posts weekdays at 12:00 UK.
+// Start it Mon-Fri at :00 and :30 past 11-14 UTC: covers 12:00 UK in winter and summer, with retries.
+// If its post_time in config.yml changes, change this window too.
+const POSTER_REPO = "humiwell/linkedin-poster";
+export function posterDue(when) {
+  const d = when.getUTCDay(), h = when.getUTCHours(), m = when.getUTCMinutes();
+  const q = m - (m % 15);
+  return d >= 1 && d <= 5 && h >= 11 && h <= 14 && (q === 0 || q === 30);
+}
+
+export async function dispatch(file, token, fetcher = fetch, repo = REPO) {
+  const r = await fetcher(`https://api.github.com/repos/${repo}/actions/workflows/${file}/dispatches`, {
     method: "POST",
     headers: {
       Authorization: `Bearer ${token}`,
@@ -51,6 +61,12 @@ export default {
       try { status = await dispatch(file, token); } catch (e) { status = String(e); }
       const ok = status === 200 || status === 204;
       (ok ? console.log : console.error)(`humiwell-clock: ${file} -> ${status}`);
+    }
+    if (posterDue(new Date(event.scheduledTime))) {
+      let status;
+      try { status = await dispatch("robot.yml", token, fetch, POSTER_REPO); } catch (e) { status = String(e); }
+      const ok = status === 200 || status === 204;
+      (ok ? console.log : console.error)(`humiwell-clock: linkedin-poster robot.yml -> ${status}`);
     }
   },
   async fetch() {
