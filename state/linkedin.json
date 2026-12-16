@@ -424,10 +424,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7538996930098429955",
+      "posted_at": "2026-12-16T16:01:41.017554+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "5-4-3-2-1 grounding: why your mind worries when nothing's wrong",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538996930098429955/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7538996930098429955",
       "video_urn": "urn:li:video:D4E10AQG98oXwnBwqYQ"
     },
     "pod-2026-12-11": {
@@ -532,7 +536,7 @@
     }
   },
   "calls": {
-    "count": 50,
+    "count": 51,
     "day": "2026-12-16"
   },
   "issues": {},
