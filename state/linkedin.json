@@ -394,6 +394,20 @@
       "video_id": "urn:li:ugcPost:7538875976382869504",
       "video_urn": "urn:li:video:D4E10AQFJyacYlTidXw"
     },
+    "pod-2026-11-26": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-16T14:01:38.849332+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Emotional stress and your gut",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQENlU9VediUZw"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -496,7 +510,7 @@
     }
   },
   "calls": {
-    "count": 29,
+    "count": 39,
     "day": "2026-12-16"
   },
   "issues": {},
