@@ -67,6 +67,36 @@
       "variant": "B",
       "video_id": "6b2172eca632e7919aec4f7d"
     },
+    "2026-12-13": {
+      "attempts": 0,
+      "claimed_at": "2026-12-16T17:03:14.885656+00:00",
+      "marker": "hw-x-2026-12-13-A",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "request": {
+        "content": "Everyone in their 20s is drinking protein shakes. The people who might need more protein are their grandparents.\n\n#Over50sHealth #HealthyAgeingUK\nFree tools: link in bio",
+        "externalId": "hw-x-2026-12-13-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1797440611822_c6f8b4560531bd5b_2026-12-13_A_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "scheduledFor": "2026-12-16T18:00:00Z"
+      },
+      "scheduled_for": "2026-12-16T18:00:00Z",
+      "status": "posting",
+      "variant": "A"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
