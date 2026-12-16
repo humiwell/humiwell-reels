@@ -2360,8 +2360,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/Dg5viowBFYZ/",
         "page": "421f663523bd81fca240f7a3e6db9b61",
-        "posted": true
+        "posted": true,
+        "winner": "A"
       },
       "order": [
         "G",
@@ -2370,7 +2372,7 @@
         "F"
       ],
       "reel": "over-65-protein",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900509044683021",
@@ -2536,7 +2538,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd814db609cb988016740d",
+        "posted": true
+      },
       "order": [
         "F",
         "E",
@@ -2664,7 +2669,7 @@
         "A"
       ],
       "reel": "meditation-who-s-in-control-you-or-your-mind",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900580111683021",
