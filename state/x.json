@@ -131,34 +131,21 @@
       "video_id": "6b21295790980da4f3352384"
     },
     "pod-2026-12-16": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-16T11:48:27.319177+00:00",
       "marker": "hw-x-pod-2026-12-16-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b227ac7bca93844fa925049",
+      "posted_at": "2026-12-16T11:49:41.099Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "What if the anxiety you're trying so hard to get rid of could work in your favour?\n\nFaster heart. Different breathing. Butterflies. Your body does almost the same thing before a job interview as it does on a rollercoaster.\n\n#Anxiety #Mindset\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-16-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797421763067_5d3970d1d07b826d_pod-2026-12-16_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-16T11:48:27.319177+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2133167675492708780",
+      "variant": "A",
+      "video_id": "6b227ac7bca93844fa925049"
     },
     "song-2026-12-14": {
       "attempts": 1,
