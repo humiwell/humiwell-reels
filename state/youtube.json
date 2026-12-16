@@ -783,11 +783,15 @@
         "mode": "add",
         "track": "02-the-swan-the-soundlings.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Over 65? Protein is the one you might be missing",
-      "variant": "A"
+      "uploaded_at": "2026-12-16T18:01:48.500117+00:00",
+      "url": "https://youtube.com/shorts/cCobppg49rA",
+      "variant": "A",
+      "video_id": "cCobppg49rA"
     },
     "pod-2026-11-22": {
       "adopted": true,
