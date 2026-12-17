@@ -338,10 +338,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539359313799057408",
+      "posted_at": "2026-12-17T16:01:47.327529+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Men over 40: 6 habits for a longer life",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539359313799057408/",
       "variant": "D",
+      "video_id": "urn:li:ugcPost:7539359313799057408",
       "video_urn": "urn:li:video:D4E10AQHPOQmCdBdJHw"
     },
     "2026-12-10": {
@@ -662,7 +666,7 @@
     }
   },
   "calls": {
-    "count": 43,
+    "count": 44,
     "day": "2026-12-17"
   },
   "issues": {},
