@@ -2421,8 +2421,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/Dg78Pr3IRrt/",
         "page": "421f663523bd81b2a318d6695db3fa59",
-        "posted": true
+        "posted": true,
+        "winner": "A"
       },
       "order": [
         "A",
@@ -2431,7 +2433,7 @@
         "D"
       ],
       "reel": "woman-looks-by-christmas",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900615646683021",
@@ -2597,7 +2599,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd814b8835fd06aca1f257",
+        "posted": true
+      },
       "order": [
         "C",
         "A",
@@ -2760,7 +2765,7 @@
         "A"
       ],
       "reel": "is-milk-upsetting-your-stomach",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900707950683021",

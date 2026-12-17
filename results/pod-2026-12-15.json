@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-15",
+  "key": "pod-2026-12-15",
+  "kind": "podcast",
+  "reel": "is-milk-upsetting-your-stomach",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Is milk upsetting your stomach?",
+      "length_s": 73.73,
+      "slot": 1,
+      "posted_at": "2026-12-15T11:45:52.828815+00:00",
+      "media_id": "17928424650449016",
+      "permalink": "https://www.instagram.com/reel/Dg99HKgME4H/",
+      "raw": {
+        "reach": 207,
+        "views": 292,
+        "ig_reels_avg_watch_time": 8322,
+        "shares": 0,
+        "saved": 2,
+        "likes": 15,
+        "comments": 2,
+        "reels_skip_rate": 70.7,
+        "total_interactions": 19,
+        "follows": null
+      },
+      "reach": 207,
+      "views": 292,
+      "avg_watch_s": 8.32,
+      "watch_pct": 11.3,
+      "shares": 0,
+      "saved": 2,
+      "likes": 15,
+      "comments": 2,
+      "follows": null,
+      "skip_rate": 70.7,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 9.7,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
