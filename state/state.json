@@ -2575,6 +2575,33 @@
         }
       }
     },
+    "2026-12-17": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "C",
+        "A",
+        "B",
+        "F"
+      ],
+      "reel": "skin-doesnt-need-10-steps",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "C": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -2752,6 +2779,21 @@
           "posted_at": "2026-12-16T11:45:58.478119+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-17": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "are-we-teaching-kids-to-dislike-healthy-food",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
