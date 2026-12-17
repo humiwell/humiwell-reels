@@ -503,6 +503,20 @@
       "video_id": "urn:li:ugcPost:7538996930098429955",
       "video_urn": "urn:li:video:D4E10AQG98oXwnBwqYQ"
     },
+    "pod-2026-11-29": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-17T14:01:13.165982+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Fibre foods rated out of 10",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQFCbACkVUQmnQ"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -626,7 +640,7 @@
     }
   },
   "calls": {
-    "count": 26,
+    "count": 36,
     "day": "2026-12-17"
   },
   "issues": {},
