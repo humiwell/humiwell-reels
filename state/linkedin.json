@@ -444,10 +444,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539389405657145344",
+      "posted_at": "2026-12-17T18:01:08.579120+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "6 habits that can change how a woman looks by Christmas Day",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539389405657145344/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7539389405657145344",
       "video_urn": "urn:li:video:D4E10AQFAvhKXP0vokA"
     },
     "pod-2026-11-22": {
@@ -683,7 +687,7 @@
     }
   },
   "calls": {
-    "count": 51,
+    "count": 52,
     "day": "2026-12-17"
   },
   "issues": {},
