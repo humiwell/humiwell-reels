@@ -437,6 +437,19 @@
       "video_id": "urn:li:ugcPost:7539027097210638336",
       "video_urn": "urn:li:video:D4E10AQEymiU16Qfj7A"
     },
+    "2026-12-14": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-17T18:01:08.579120+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "status": "posting",
+      "title": "6 habits that can change how a woman looks by Christmas Day",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQFAvhKXP0vokA"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -670,7 +683,7 @@
     }
   },
   "calls": {
-    "count": 44,
+    "count": 51,
     "day": "2026-12-17"
   },
   "issues": {},
