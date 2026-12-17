@@ -316,10 +316,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539272349544636416",
+      "posted_at": "2026-12-17T10:16:14.889298+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "6 lazy habits for better sleep tonight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539272349544636416/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7539272349544636416",
       "video_urn": "urn:li:video:D4E10AQEDSd3qloR1kw"
     },
     "2026-12-10": {
@@ -597,7 +601,7 @@
     }
   },
   "calls": {
-    "count": 14,
+    "count": 15,
     "day": "2026-12-17"
   },
   "issues": {},
