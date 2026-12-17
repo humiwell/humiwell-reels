@@ -587,6 +587,19 @@
       "video_id": "urn:li:ugcPost:7538933274514165760",
       "video_urn": "urn:li:video:D4E10AQGWHs34wm0tXg"
     },
+    "pod-2026-12-17": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-17T11:47:53.821720+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Are we teaching kids to dislike healthy food?",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQFMRW1Ajn5VJQ"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -605,7 +618,7 @@
     }
   },
   "calls": {
-    "count": 15,
+    "count": 25,
     "day": "2026-12-17"
   },
   "issues": {},
