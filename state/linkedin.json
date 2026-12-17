@@ -594,10 +594,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539295440815628288",
+      "posted_at": "2026-12-17T11:47:53.821720+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Are we teaching kids to dislike healthy food?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539295440815628288/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7539295440815628288",
       "video_urn": "urn:li:video:D4E10AQFMRW1Ajn5VJQ"
     },
     "song-2026-12-14": {
@@ -618,7 +622,7 @@
     }
   },
   "calls": {
-    "count": 25,
+    "count": 26,
     "day": "2026-12-17"
   },
   "issues": {},
