@@ -511,10 +511,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539328991355314178",
+      "posted_at": "2026-12-17T14:01:13.165982+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Fibre foods rated out of 10",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539328991355314178/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7539328991355314178",
       "video_urn": "urn:li:video:D4E10AQFCbACkVUQmnQ"
     },
     "pod-2026-12-11": {
@@ -640,7 +644,7 @@
     }
   },
   "calls": {
-    "count": 36,
+    "count": 37,
     "day": "2026-12-17"
   },
   "issues": {},
