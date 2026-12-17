@@ -308,6 +308,20 @@
       "video_id": "urn:li:ugcPost:7539238461703274498",
       "video_urn": "urn:li:video:D4E10AQEMf9OGX4fWQw"
     },
+    "2026-11-29": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-17T10:16:14.889298+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "status": "posting",
+      "title": "6 lazy habits for better sleep tonight",
+      "variant": "F",
+      "video_urn": "urn:li:video:D4E10AQEDSd3qloR1kw"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -583,7 +597,7 @@
     }
   },
   "calls": {
-    "count": 8,
+    "count": 14,
     "day": "2026-12-17"
   },
   "issues": {},
