@@ -187,48 +187,18 @@
       "video_id": "6b227a78b3e4d579d0ee067d"
     },
     "pod-2026-12-17": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-17T11:47:20.087975+00:00",
       "marker": "hw-tt-pod-2026-12-17-A",
       "music": {
         "sound": "7315740140126685185"
       },
+      "post_id": "6b23cbcca42d712382367bae",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Are we teaching our kids to dislike healthy food without meaning to?\n\nThink about how we say it. \"Eat your vegetables, they're healthy.\" \"Finish that and you can have pizza.\" One sounds like a chore, the other like a prize. Children notice.\n\nWhen I was little, my mum blended vegetables into our soups, rice and dal. My brother and I had no idea, and over time we grew to love them.\n\nThe research backs starting early. A 2019 review in the American Journal of Clinical Nutrition found that tasting a vegetable once a day for 8 to 10 days or more helps babies and toddlers accept it. So one \"no\" isn't the end of it. In Japan it's part of the school day. They call it shokuiku, or food education.\n\nTry different flavours, colours and textures early on. Eat the vegetables with them. And let them leave the last few bites.\n\nGet your free 5 A Day counter: humiwell.co.uk/tools/fiveaday\n\n#fussyeaters #kidsnutrition #parentinguk #familymeals #UKWellness",
-        "externalId": "hw-tt-pod-2026-12-17-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-17/2026-12-17_are-we-teaching-kids-to-dislike-healthy-food.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "publishNow": true,
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "7315740140126685185",
-            "musicSoundVolume": 12
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false,
-          "videoOriginalSoundVolume": 100
-        }
-      },
       "scheduled_for": "2026-12-17T11:47:20.087975+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "publishing",
+      "variant": "A",
+      "video_id": "6b23cbcca42d712382367bae"
     },
     "song-2026-12-14": {
       "attempts": 1,
