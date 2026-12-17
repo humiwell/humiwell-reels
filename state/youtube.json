@@ -799,6 +799,20 @@
       "variant": "A",
       "video_id": "cCobppg49rA"
     },
+    "2026-12-14": {
+      "attempts": 1,
+      "claimed_at": "2026-12-17T18:01:20.144193+00:00",
+      "marker": "hw-2026-12-14-A",
+      "music": {
+        "mode": "add",
+        "track": "03-snowfall-asher-fulero.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "6 habits that can change how a woman looks by Christmas Day",
+      "variant": "A"
+    },
     "pod-2026-11-22": {
       "adopted": true,
       "attempts": 1,
