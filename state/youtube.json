@@ -1247,11 +1247,15 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Are we teaching kids to dislike healthy food?",
-      "variant": "A"
+      "uploaded_at": "2026-12-17T11:47:51.695372+00:00",
+      "url": "https://youtube.com/shorts/eSMs6SJVEN0",
+      "variant": "A",
+      "video_id": "eSMs6SJVEN0"
     },
     "song-2026-11-16": {
       "adopted": true,
