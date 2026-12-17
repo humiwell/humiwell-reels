@@ -180,6 +180,10 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "notion": {
+        "link": "https://twitter.com/i/web/status/2133529845652918550",
+        "page": "42ef663523bd81d49adddad876612082"
+      },
       "post_id": "6b23cc13bcbc82310d0f430e",
       "posted_at": "2026-12-17T11:48:49.165Z",
       "reason": "version A (set in config)",
