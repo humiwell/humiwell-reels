@@ -2553,7 +2553,11 @@
       "variants": {
         "A": {
           "container_id": "17900968482683021",
-          "status": "container"
+          "media_id": "18139805582509502",
+          "permalink": "https://www.instagram.com/reel/DhCs77oBF0K/",
+          "posted_at": "2026-12-17T08:00:59.179055+00:00",
+          "slot": 3,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
