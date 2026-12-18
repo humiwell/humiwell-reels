@@ -717,6 +717,19 @@
       "video_id": "urn:li:ugcPost:7539295440815628288",
       "video_urn": "urn:li:video:D4E10AQFMRW1Ajn5VJQ"
     },
+    "pod-2026-12-18": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-18T11:47:58.409372+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "The dream you'd choose (Alan Watts)",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQFPqAt06xPgVg"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -735,7 +748,7 @@
     }
   },
   "calls": {
-    "count": 20,
+    "count": 33,
     "day": "2026-12-18"
   },
   "issues": {},
