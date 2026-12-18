@@ -2670,7 +2670,11 @@
       "variants": {
         "A": {
           "container_id": "17901147516683021",
-          "status": "container"
+          "media_id": "18111625040458186",
+          "permalink": "https://www.instagram.com/reel/DhGPbQ2gL4N/",
+          "posted_at": "2026-12-18T17:00:49.981781+00:00",
+          "slot": 1,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
