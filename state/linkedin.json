@@ -724,10 +724,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539657916514193408",
+      "posted_at": "2026-12-18T11:47:58.409372+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "The dream you'd choose (Alan Watts)",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539657916514193408/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7539657916514193408",
       "video_urn": "urn:li:video:D4E10AQFPqAt06xPgVg"
     },
     "song-2026-12-14": {
@@ -748,7 +752,7 @@
     }
   },
   "calls": {
-    "count": 33,
+    "count": 34,
     "day": "2026-12-18"
   },
   "issues": {},
