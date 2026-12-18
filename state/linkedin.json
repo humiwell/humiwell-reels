@@ -352,6 +352,20 @@
       "video_id": "urn:li:ugcPost:7539359313799057408",
       "video_urn": "urn:li:video:D4E10AQHPOQmCdBdJHw"
     },
+    "2026-12-01": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-18T08:01:18.552449+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "7 lazy fixes for feeling less tired",
+      "variant": "F",
+      "video_urn": "urn:li:video:D4E10AQGipz-0rlLDiw"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -691,7 +705,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 7,
     "day": "2026-12-18"
   },
   "issues": {},
