@@ -382,10 +382,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539725340005425153",
+      "posted_at": "2026-12-18T16:16:15.156315+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "5 lazy habits for better skin this winter",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539725340005425153/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7539725340005425153",
       "video_urn": "urn:li:video:D4E10AQFWNKx6DAU9Lw"
     },
     "2026-12-10": {
@@ -792,7 +796,7 @@
     }
   },
   "calls": {
-    "count": 49,
+    "count": 50,
     "day": "2026-12-18"
   },
   "issues": {},
