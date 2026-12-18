@@ -1298,6 +1298,10 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "notion": {
+        "link": "https://youtube.com/shorts/VIKukIt1V5A",
+        "page": "42ef663523bd819c81a3da3e6c083e2f"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
