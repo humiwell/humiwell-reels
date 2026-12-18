@@ -2636,6 +2636,33 @@
         }
       }
     },
+    "2026-12-18": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "A",
+        "B",
+        "F",
+        "H"
+      ],
+      "reel": "shortest-day",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "H": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -2848,6 +2875,21 @@
           "posted_at": "2026-12-17T11:45:51.113176+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-18": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "the-dream-you-d-choose-alan-watts",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
