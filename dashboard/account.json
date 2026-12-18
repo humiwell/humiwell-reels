@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T06:46:00+00:00",
+  "generated_at": "2026-12-18T13:25:44+00:00",
   "profile": {
     "id": "17841480490600627",
     "followers_count": 863,
     "follows_count": 13,
-    "media_count": 168,
+    "media_count": 170,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-17T00:00:00+00:00",
     "until": "2026-12-18T00:00:00+00:00",
-    "reach": 6540,
-    "views": 10385,
+    "reach": 6576,
+    "views": 10467,
     "profile_views": 17,
-    "accounts_engaged": 108,
-    "total_interactions": 135,
+    "accounts_engaged": 109,
+    "total_interactions": 137,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -27,10 +27,10 @@
     "since": "2026-11-20T00:00:00+00:00",
     "until": "2026-12-18T00:00:00+00:00",
     "reach": 146805,
-    "views": 289715,
+    "views": 289797,
     "profile_views": 531,
     "accounts_engaged": 1554,
-    "total_interactions": 2913,
+    "total_interactions": 2915,
     "follows_and_unfollows": {
       "total": null,
       "follows": 166,
@@ -39,6 +39,75 @@
     }
   },
   "media": [
+    {
+      "id": "18264564469307853",
+      "caption": "The colder and drier the air gets, the more products we pile on. Winter skin usually wants the opposite.\n\nThe NHS advice for dry skin is sim",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhFwiKXJqjq/",
+      "timestamp": "2026-12-18T12:31:32+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 146,
+        "reach": 94,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5363,
+        "follows": null
+      },
+      "insights_at": "2026-12-18T13:25:44+00:00"
+    },
+    {
+      "id": "18134361352853300",
+      "caption": "What if you chose this life?\n\nImagine you could dream any life you like, every night, 75 years at a time. First you'd pick the luxury. Then ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhFrYr4hpPx/",
+      "timestamp": "2026-12-18T11:47:02+0000",
+      "like_count": 5,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 56,
+        "reach": 41,
+        "saved": 0,
+        "shares": 0,
+        "likes": 5,
+        "comments": 0,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 7985,
+        "follows": null
+      },
+      "insights_at": "2026-12-18T13:25:44+00:00"
+    },
+    {
+      "id": "17922838095536549",
+      "caption": "The colder and drier the air gets, the more products we pile on. Winter skin usually wants the opposite.\n\nThe NHS advice for dry skin is sim",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhFRoFQp4Nr/",
+      "timestamp": "2026-12-18T08:01:28+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 162,
+        "reach": 106,
+        "saved": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7740,
+        "follows": null
+      },
+      "insights_at": "2026-12-18T13:25:44+00:00"
+    },
     {
       "id": "18132308351513590",
       "caption": "The colder and drier the air gets, the more products we pile on. Winter skin usually wants the opposite.\n\nThe NHS advice for dry skin is sim",
@@ -115,7 +184,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhDGlnevUc-/",
       "timestamp": "2026-12-17T11:47:01+0000",
-      "like_count": 39,
+      "like_count": 41,
       "comments_count": 8,
       "is_trial": true,
       "insights": {
@@ -759,7 +828,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dgzzn23MGK-/",
       "timestamp": "2026-12-11T13:12:11+0000",
-      "like_count": 18,
+      "like_count": 19,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -889,75 +958,6 @@
         "follows": null
       },
       "insights_at": "2026-12-18T06:46:00+00:00"
-    },
-    {
-      "id": "18006449925046434",
-      "caption": "Comment SLEEP for your free bedtime calculator 😴\n\nTwo extra hours in bed on Sunday feels like rest. Your body clock treats it more like a sh",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dgwtw-qxS9x/",
-      "timestamp": "2026-12-10T08:23:25+0000",
-      "like_count": 1,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 145,
-        "reach": 112,
-        "saved": 1,
-        "shares": 0,
-        "likes": 1,
-        "comments": 0,
-        "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6629,
-        "follows": null
-      },
-      "insights_at": "2026-12-18T06:46:00+00:00"
-    },
-    {
-      "id": "17924099724524922",
-      "caption": "You think your habits are your own. Research says your partner has a lot to do with them.\n\nA UCL study of more than 3,700 couples found peop",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgvfiQroNVW/",
-      "timestamp": "2026-12-09T20:59:42+0000",
-      "like_count": 16,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2064,
-        "reach": 1218,
-        "saved": 8,
-        "shares": 4,
-        "likes": 16,
-        "comments": 0,
-        "total_interactions": 29,
-        "ig_reels_avg_watch_time": 9684,
-        "follows": null
-      },
-      "insights_at": "2026-12-18T06:46:00+00:00"
-    },
-    {
-      "id": "18123427327998283",
-      "caption": "You think your habits are your own. Research says your partner has a lot to do with them.\n\nA UCL study of more than 3,700 couples found peop",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgvI8BJABvT/",
-      "timestamp": "2026-12-09T17:42:16+0000",
-      "like_count": 7,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2487,
-        "reach": 1374,
-        "saved": 10,
-        "shares": 9,
-        "likes": 7,
-        "comments": 0,
-        "total_interactions": 26,
-        "ig_reels_avg_watch_time": 21096,
-        "follows": null
-      },
-      "insights_at": "2026-12-18T06:46:00+00:00"
     }
   ],
   "trending_audio": [
@@ -970,14 +970,6 @@
       "ads_eligible": false
     },
     {
-      "id": "1820145085937053",
-      "title": "Overboard",
-      "artist": "Noctura Band",
-      "type": "music",
-      "duration_ms": 210005,
-      "ads_eligible": false
-    },
-    {
       "id": "629092835708696",
       "title": "Margaret (feat. Bleachers)",
       "artist": "Lana Del Rey",
@@ -986,11 +978,35 @@
       "ads_eligible": false
     },
     {
-      "id": "1131397459622829",
-      "title": "Hot Cocoa Swing",
-      "artist": "Peaceful Reveries",
+      "id": "1820145085937053",
+      "title": "Overboard",
+      "artist": "Noctura Band",
       "type": "music",
-      "duration_ms": 146140,
+      "duration_ms": 210005,
+      "ads_eligible": false
+    },
+    {
+      "id": "1724757909231222",
+      "title": "Avengers: Doomsday Theme",
+      "artist": "Vagda Music",
+      "type": "music",
+      "duration_ms": 88739,
+      "ads_eligible": false
+    },
+    {
+      "id": "1048131670701688",
+      "title": "All Caps",
+      "artist": "Madlib, MF Doom",
+      "type": "music",
+      "duration_ms": 130479,
+      "ads_eligible": false
+    },
+    {
+      "id": "1096392371473815",
+      "title": "Lofi Lovee",
+      "artist": "Ved Sharma, Asees Kaur, Harsh Limbachiya",
+      "type": "music",
+      "duration_ms": 210000,
       "ads_eligible": false
     },
     {
@@ -1010,11 +1026,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1048131670701688",
-      "title": "All Caps",
-      "artist": "Madlib, MF Doom",
+      "id": "1131397459622829",
+      "title": "Hot Cocoa Swing",
+      "artist": "Peaceful Reveries",
       "type": "music",
-      "duration_ms": 130479,
+      "duration_ms": 146140,
       "ads_eligible": false
     },
     {
@@ -1026,11 +1042,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1035248486298561",
-      "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-      "artist": "JADE, Lara Raj",
+      "id": "1157167213366996",
+      "title": "December Lights",
+      "artist": "Peaceful Reveries",
       "type": "music",
-      "duration_ms": 213000,
+      "duration_ms": 136940,
       "ads_eligible": false
     },
     {
@@ -1042,11 +1058,27 @@
       "ads_eligible": false
     },
     {
-      "id": "1162230486265554",
-      "title": "Vintage December",
-      "artist": "Peaceful Reveries",
+      "id": "1839682357340802",
+      "title": "NOT DONE YET",
+      "artist": "Tkandz",
       "type": "music",
-      "duration_ms": 122660,
+      "duration_ms": 145655,
+      "ads_eligible": false
+    },
+    {
+      "id": "1058207179355751",
+      "title": "Avengers Doomsday Theme (Extended Version)",
+      "artist": "Ayhan Music",
+      "type": "music",
+      "duration_ms": 345000,
+      "ads_eligible": false
+    },
+    {
+      "id": "9232213250155726",
+      "title": "Turn The Lights Off (Album Version)",
+      "artist": "KATO, Jon",
+      "type": "music",
+      "duration_ms": 177386,
       "ads_eligible": false
     },
     {
@@ -1058,19 +1090,59 @@
       "ads_eligible": false
     },
     {
-      "id": "1128131513460546",
-      "title": "Ethernal",
-      "artist": "Yilow",
+      "id": "570825619948363",
+      "title": "FourFiveSeconds",
+      "artist": "Rihanna, Kanye West, Paul McCartney",
       "type": "music",
-      "duration_ms": 64457,
+      "duration_ms": 188238,
       "ads_eligible": false
     },
     {
-      "id": "4147080385551793",
-      "title": "Merry Christmas Everyone",
-      "artist": "Olivia Dean",
+      "id": "1162230486265554",
+      "title": "Vintage December",
+      "artist": "Peaceful Reveries",
       "type": "music",
-      "duration_ms": 154133,
+      "duration_ms": 122660,
+      "ads_eligible": false
+    },
+    {
+      "id": "2403619383769725",
+      "title": "Desert Chant (from \"Dune: Part Three\")",
+      "artist": "Timothée Chalamet, Hans Zimmer",
+      "type": "music",
+      "duration_ms": 153999,
+      "ads_eligible": false
+    },
+    {
+      "id": "1984441422514692",
+      "title": "GIVE IT ALL",
+      "artist": "BigXthaPlug",
+      "type": "music",
+      "duration_ms": 120000,
+      "ads_eligible": false
+    },
+    {
+      "id": "1404956338212750",
+      "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "artist": "JADE, Lara Raj",
+      "type": "music",
+      "duration_ms": 213000,
+      "ads_eligible": false
+    },
+    {
+      "id": "29351448924484620",
+      "title": "Nenchaadiye (From \"Prempaatta\")",
+      "artist": "Ankit Menon, Suhail Koya, Nihal Sadiq",
+      "type": "music",
+      "duration_ms": 170636,
+      "ads_eligible": false
+    },
+    {
+      "id": "239679380301358",
+      "title": "Trap Queen",
+      "artist": "Fetty Wap",
+      "type": "music",
+      "duration_ms": 222093,
       "ads_eligible": false
     },
     {
@@ -1082,83 +1154,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1057249653808076",
-      "title": "Sand Drawing (Slowed + Reverb)",
-      "artist": "Judah Earl",
-      "type": "music",
-      "duration_ms": 221324,
-      "ads_eligible": false
-    },
-    {
-      "id": "1670535227978184",
-      "title": "vintage vuitton",
-      "artist": "earfzilla",
-      "type": "music",
-      "duration_ms": 86964,
-      "ads_eligible": false
-    },
-    {
-      "id": "1194849586348928",
-      "title": "Glassi Te Gandassi",
-      "artist": "Simiran Kaur Dhadli",
-      "type": "music",
-      "duration_ms": 168979,
-      "ads_eligible": false
-    },
-    {
-      "id": "2119417618888716",
-      "title": "Dreaming of the Stars",
-      "artist": "Alej",
-      "type": "music",
-      "duration_ms": 162500,
-      "ads_eligible": false
-    },
-    {
-      "id": "2546502119114185",
-      "title": "December Sunshine",
-      "artist": "Olympia Vitalis, Common Saints",
-      "type": "music",
-      "duration_ms": 157664,
-      "ads_eligible": false
-    },
-    {
-      "id": "1157167213366996",
-      "title": "December Lights",
-      "artist": "Peaceful Reveries",
-      "type": "music",
-      "duration_ms": 136940,
-      "ads_eligible": false
-    },
-    {
-      "id": "1839682357340802",
-      "title": "NOT DONE YET",
-      "artist": "Tkandz",
-      "type": "music",
-      "duration_ms": 145655,
-      "ads_eligible": false
-    },
-    {
-      "id": "345454506157705",
-      "title": "Suite from the Polar Express",
-      "artist": "Alan Silvestri",
-      "type": "music",
-      "duration_ms": 362640,
-      "ads_eligible": false
-    },
-    {
       "id": "1294096914313937",
       "title": "Chase the Sun",
       "artist": "Planet Funk",
       "type": "music",
       "duration_ms": 222400,
-      "ads_eligible": false
-    },
-    {
-      "id": "2058998797514397",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "type": "music",
-      "duration_ms": 262960,
       "ads_eligible": false
     }
   ],
