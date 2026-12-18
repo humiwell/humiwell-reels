@@ -620,10 +620,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539691378092449792",
+      "posted_at": "2026-12-18T14:01:16.643833+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Leaves on a stream: the pink elephant problem",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539691378092449792/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7539691378092449792",
       "video_urn": "urn:li:video:D4E10AQEfePLPf02VUA"
     },
     "pod-2026-12-11": {
@@ -770,7 +774,7 @@
     }
   },
   "calls": {
-    "count": 43,
+    "count": 44,
     "day": "2026-12-18"
   },
   "issues": {},
