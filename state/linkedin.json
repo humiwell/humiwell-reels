@@ -502,6 +502,19 @@
       "video_id": "urn:li:ugcPost:7539389405657145344",
       "video_urn": "urn:li:video:D4E10AQFAvhKXP0vokA"
     },
+    "2026-12-15": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-18T18:01:31.704572+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "status": "posting",
+      "title": "School's out. 7 habits so parents don't burn out by Boxing Day",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGGCftdfdiHig"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -800,7 +813,7 @@
     }
   },
   "calls": {
-    "count": 50,
+    "count": 56,
     "day": "2026-12-18"
   },
   "issues": {},
