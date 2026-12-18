@@ -2907,7 +2907,11 @@
       "variants": {
         "A": {
           "container_id": "17901107301683021",
-          "status": "container"
+          "media_id": "18134361352853300",
+          "permalink": "https://www.instagram.com/reel/DhFrYr4hpPx/",
+          "posted_at": "2026-12-18T11:45:52.192420+00:00",
+          "slot": 1,
+          "status": "posted"
         }
       }
     },
