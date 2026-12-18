@@ -598,10 +598,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539631010062442496",
+      "posted_at": "2026-12-18T10:01:24.011634+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "We are shutting down (60+ free tools)",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539631010062442496/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7539631010062442496",
       "video_urn": "urn:li:video:D4E10AQGDNMMOSildGA"
     },
     "pod-2026-12-11": {
@@ -727,7 +731,7 @@
     }
   },
   "calls": {
-    "count": 19,
+    "count": 20,
     "day": "2026-12-18"
   },
   "issues": {},
