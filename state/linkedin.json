@@ -374,6 +374,20 @@
       "video_id": "urn:li:ugcPost:7539600777888161792",
       "video_urn": "urn:li:video:D4E10AQGipz-0rlLDiw"
     },
+    "2026-12-02": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-18T16:16:15.156315+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "5 lazy habits for better skin this winter",
+      "variant": "F",
+      "video_urn": "urn:li:video:D4E10AQFWNKx6DAU9Lw"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -778,7 +792,7 @@
     }
   },
   "calls": {
-    "count": 44,
+    "count": 49,
     "day": "2026-12-18"
   },
   "issues": {},
