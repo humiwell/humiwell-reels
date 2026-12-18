@@ -2884,9 +2884,21 @@
       }
     },
     "pod-2026-12-18": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "What if you chose this life?\n\nImagine you could dream any life you like, every night, 75 years at a time. First you'd pick the luxury. Then the adventure. And sooner or later, you'd pick not knowing what happens next.\n\nThat's the dream thought experiment from philosopher Alan Watts. He said you might end up dreaming the very life you're living right now.\n\nSave this for a day you wish things were different, and send it to someone who needs to hear it.\n\n#AlanWatts #Philosophy #Consciousness #Mindfulness #UKWellness",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "42ef663523bd819c81a3da3e6c083e2f"
+      },
       "order": [
         "A"
       ],
@@ -2894,7 +2906,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17901107301683021",
+          "status": "container"
         }
       }
     },
