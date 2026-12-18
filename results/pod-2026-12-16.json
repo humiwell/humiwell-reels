@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-16",
+  "key": "pod-2026-12-16",
+  "kind": "podcast",
+  "reel": "is-it-anxiety-or-excitement",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Is it anxiety or excitement?",
+      "length_s": 61.86,
+      "slot": 1,
+      "posted_at": "2026-12-16T11:45:58.478119+00:00",
+      "media_id": "17982743214174147",
+      "permalink": "https://www.instagram.com/reel/DhAh5n9BQfb/",
+      "raw": {
+        "reach": 144,
+        "views": 213,
+        "ig_reels_avg_watch_time": 6580,
+        "shares": 1,
+        "saved": 1,
+        "likes": 15,
+        "comments": 2,
+        "reels_skip_rate": 80.4,
+        "total_interactions": 19,
+        "follows": null
+      },
+      "reach": 144,
+      "views": 213,
+      "avg_watch_s": 6.58,
+      "watch_pct": 10.6,
+      "shares": 1,
+      "saved": 1,
+      "likes": 15,
+      "comments": 2,
+      "follows": null,
+      "skip_rate": 80.4,
+      "sends_per_1k": 6.9,
+      "saves_per_1k": 6.9,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}

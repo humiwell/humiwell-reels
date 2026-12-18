@@ -2482,8 +2482,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhAm9cUNU0d/",
         "page": "421f663523bd81ae8b35f21b1c329cd5",
-        "posted": true
+        "posted": true,
+        "winner": "A"
       },
       "order": [
         "B",
@@ -2492,7 +2494,7 @@
         "A"
       ],
       "reel": "parents-school-holidays",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900860116683021",
@@ -2658,7 +2660,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd810bb814df0cfb10cda3",
+        "posted": true
+      },
       "order": [
         "A",
         "B",
@@ -2855,7 +2860,7 @@
         "A"
       ],
       "reel": "is-it-anxiety-or-excitement",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900855409683021",
