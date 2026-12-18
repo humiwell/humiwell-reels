@@ -832,11 +832,15 @@
         "mode": "add",
         "track": "04-fascination-gregory-allison.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "School's out. 7 habits so parents don't burn out by Boxing Day",
-      "variant": "A"
+      "uploaded_at": "2026-12-18T18:01:18.439947+00:00",
+      "url": "https://youtube.com/shorts/P-Im6RSwcCw",
+      "variant": "A",
+      "video_id": "P-Im6RSwcCw"
     },
     "pod-2026-11-22": {
       "adopted": true,
