@@ -404,10 +404,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7539963151463911424",
+      "posted_at": "2026-12-19T08:01:14.570244+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "This December, skip the trends. 6 boring habits",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539963151463911424/",
       "variant": "H",
+      "video_id": "urn:li:ugcPost:7539963151463911424",
       "video_urn": "urn:li:video:D4E10AQGeZENHzMeApQ"
     },
     "2026-12-10": {
@@ -835,7 +839,7 @@
     }
   },
   "calls": {
-    "count": 7,
+    "count": 8,
     "day": "2026-12-19"
   },
   "issues": {},
