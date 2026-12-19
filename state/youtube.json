@@ -1365,6 +1365,20 @@
       "variant": "A",
       "video_id": "VIKukIt1V5A"
     },
+    "pod-2026-12-19": {
+      "attempts": 1,
+      "claimed_at": "2026-12-19T21:40:45.490931+00:00",
+      "marker": "hw-pod-2026-12-19-A",
+      "music": {
+        "mode": "bed",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Our cinema snack swap (Dune 3)",
+      "variant": "A"
+    },
     "song-2026-11-16": {
       "adopted": true,
       "attempts": 1,
