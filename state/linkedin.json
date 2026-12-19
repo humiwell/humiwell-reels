@@ -699,6 +699,20 @@
       "video_id": "urn:li:ugcPost:7539691378092449792",
       "video_urn": "urn:li:video:D4E10AQEfePLPf02VUA"
     },
+    "pod-2026-12-03": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-19T10:01:24.152778+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Perimenopause: track your symptoms",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQE5FiNJsrORJA"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -843,7 +857,7 @@
     }
   },
   "calls": {
-    "count": 8,
+    "count": 17,
     "day": "2026-12-19"
   },
   "issues": {},
