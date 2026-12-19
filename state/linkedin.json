@@ -934,6 +934,19 @@
       "video_id": "urn:li:ugcPost:7539657916514193408",
       "video_urn": "urn:li:video:D4E10AQFPqAt06xPgVg"
     },
+    "pod-2026-12-19": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-19T21:40:35.422534+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Our cinema snack swap (Dune 3)",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGD_dg_N1clYA"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -952,7 +965,7 @@
     }
   },
   "calls": {
-    "count": 52,
+    "count": 62,
     "day": "2026-12-19"
   },
   "issues": {},
