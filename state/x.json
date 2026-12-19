@@ -131,34 +131,19 @@
       "video_id": "6b25674b3e7ef5f48440029d"
     },
     "2026-12-16": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-19T17:03:38.615902+00:00",
       "marker": "hw-x-2026-12-16-E",
       "music": {
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_id": "6b26b8fbe82eb6aaa5fc7e1c",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "Brain stacking is all over TikTok: back-to-back puzzles, reading and journalling to build a better brain.\n\n#MentalWellbeingUK #CalmMind\nFree tools: link in bio",
-        "externalId": "hw-x-2026-12-16-E",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797699833524_056e786e4fd8e28f_2026-12-16_E_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-19T18:00:00Z"
-      },
       "scheduled_for": "2026-12-19T18:00:00Z",
-      "status": "posting",
-      "variant": "E"
+      "status": "scheduled",
+      "variant": "E",
+      "video_id": "6b26b8fbe82eb6aaa5fc7e1c"
     },
     "pod-2026-12-11": {
       "attempts": 1,
