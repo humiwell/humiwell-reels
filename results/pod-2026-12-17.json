@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-17",
+  "key": "pod-2026-12-17",
+  "kind": "podcast",
+  "reel": "are-we-teaching-kids-to-dislike-healthy-food",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Are we teaching kids to dislike healthy food?",
+      "length_s": 66.44,
+      "slot": 1,
+      "posted_at": "2026-12-17T11:45:51.113176+00:00",
+      "media_id": "18100037432678166",
+      "permalink": "https://www.instagram.com/reel/DhDGlnevUc-/",
+      "raw": {
+        "reach": 1254,
+        "views": 1525,
+        "ig_reels_avg_watch_time": 13670,
+        "shares": 5,
+        "saved": 12,
+        "likes": 43,
+        "comments": 8,
+        "reels_skip_rate": 45.3,
+        "total_interactions": 70,
+        "follows": null
+      },
+      "reach": 1254,
+      "views": 1525,
+      "avg_watch_s": 13.67,
+      "watch_pct": 20.6,
+      "shares": 5,
+      "saved": 12,
+      "likes": 43,
+      "comments": 8,
+      "follows": null,
+      "skip_rate": 45.3,
+      "sends_per_1k": 4.0,
+      "saves_per_1k": 9.6,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}

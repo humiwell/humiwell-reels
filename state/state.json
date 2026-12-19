@@ -2543,8 +2543,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhBd6VDPyjv/",
         "page": "421f663523bd814db609cb988016740d",
-        "posted": true
+        "posted": true,
+        "winner": "E"
       },
       "order": [
         "F",
@@ -2553,7 +2555,7 @@
         "B"
       ],
       "reel": "brain-doesnt-need-puzzles",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900968482683021",
@@ -2719,7 +2721,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd81958fecded8eb3ec4c2",
+        "posted": true
+      },
       "order": [
         "B",
         "F",
@@ -2951,7 +2956,7 @@
         "A"
       ],
       "reel": "are-we-teaching-kids-to-dislike-healthy-food",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17900985240683021",
