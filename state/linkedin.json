@@ -426,10 +426,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540023632480079873",
+      "posted_at": "2026-12-19T12:01:34.955445+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Half of work illness is stress or anxiety",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540023632480079873/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540023632480079873",
       "video_urn": "urn:li:video:D4E10AQEUpLmOfimZrw"
     },
     "2026-12-10": {
@@ -879,7 +883,7 @@
     }
   },
   "calls": {
-    "count": 24,
+    "count": 25,
     "day": "2026-12-19"
   },
   "issues": {},
