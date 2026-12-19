@@ -1374,16 +1374,16 @@
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
       "notion": {
-        "link_error": "0 rows dated 2026-12-19, so the robot can't tell which one is pod-2026-12-19",
-        "link_for": "https://youtube.com/shorts/55F3yshD1ek",
-        "link_tries": 1
+        "link": "https://youtube.com/shorts/55F3yshD1ek",
+        "page": "43bf663523bd81e4ab2fc1598690e27e"
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Our cinema snack swap (Dune 3)",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-19T21:40:45.490931+00:00",
       "url": "https://youtube.com/shorts/55F3yshD1ek",
       "variant": "A",
