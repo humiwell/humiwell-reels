@@ -146,47 +146,18 @@
       "video_id": "6b2567175de14343c68feaa2"
     },
     "2026-12-16": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-19T17:03:14.716889+00:00",
       "marker": "hw-tt-2026-12-16-E",
       "music": {
         "sound": "7133389378496006145"
       },
+      "post_id": "6b26b8d678a3331ae01d0909",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "Brain stacking is all over TikTok: back-to-back puzzles, reading and journalling to build a better brain.\n\nA Swansea University psychologist writing in The Conversation this month said there's little evidence it boosts brainpower. Getting better at a puzzle mostly makes you better at that puzzle. The enjoyment is real, which is why number 6 stays.\n\nThe Aviva 2025 sleep survey found 59% of us are kept awake by a busy mind. That's a better place to start than another app.\n\nDo you do a daily puzzle? Wordle counts.\n\nMore free tools: humiwell.co.uk/tools\n\n#MentalWellbeingUK #CalmMind #BrainHealth #HealthyHabitsUK #UKWellness",
-        "externalId": "hw-tt-2026-12-16-E",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-16/2026-12-16_E.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "scheduledFor": "2026-12-19T18:00:00Z",
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "7133389378496006145",
-            "musicSoundVolume": 50
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-19T18:00:00Z",
-      "status": "posting",
-      "variant": "E"
+      "status": "scheduled",
+      "variant": "E",
+      "video_id": "6b26b8d678a3331ae01d0909"
     },
     "pod-2026-12-11": {
       "attempts": 1,
