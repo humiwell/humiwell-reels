@@ -1,0 +1,22 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "our-cinema-snack-swap-dune-3",
+  "post_date": "2026-12-19",
+  "caption": "Comment CALORIES for your free calorie camera 📸\n\nOur cinema snack swap saves about 670 calories.\n\nOur usual film order was a portion of nachos (about 540 kcal), cheesy dip (about 200), guac (about 80) and salsa (about 20). That's around 840 kcal before the trailers finish.\n\nNow we keep the salsa and guac and swap the nachos for carrot sticks: about 170 kcal in total, around 5 g of fibre from the carrots, and less money spent at the cinema. These are our estimates for typical UK portions, using UK food composition figures, so yours will vary.\n\nSave this for your next cinema trip, and send it to the friend who always orders the nachos.\n\n#cinemasnacks #healthysnacks #snackswap #fibre #UKWellness",
+  "notion_page": "https://www.notion.so/43bf663523bd81e4ab2fc1598690e27e",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Our cinema snack swap (Dune 3)",
+      "file": "2026-12-19_our-cinema-snack-swap-dune-3.mp4",
+      "length_s": 37.93
+    }
+  ],
+  "freebie_link": "https://humiwell.co.uk/tools/calories/",
+  "instagram": "posted_by_hand",
+  "tiktok": {
+    "skip": true
+  }
+}
