@@ -448,10 +448,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540057623887265792",
+      "posted_at": "2026-12-19T14:16:41.338784+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "6 menopause mistakes that cost you money",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540057623887265792/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7540057623887265792",
       "video_urn": "urn:li:video:D4E10AQHliuttMM5ITA"
     },
     "2026-12-10": {
@@ -901,7 +905,7 @@
     }
   },
   "calls": {
-    "count": 32,
+    "count": 33,
     "day": "2026-12-19"
   },
   "issues": {},
