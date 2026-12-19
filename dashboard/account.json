@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T06:45:58+00:00",
+  "generated_at": "2026-12-19T12:47:43+00:00",
   "profile": {
     "id": "17841480490600627",
     "followers_count": 864,
-    "follows_count": 13,
+    "follows_count": 14,
     "media_count": 171,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-18T00:00:00+00:00",
     "until": "2026-12-19T00:00:00+00:00",
-    "reach": 3299,
-    "views": 5016,
+    "reach": 3324,
+    "views": 5049,
     "profile_views": 11,
     "accounts_engaged": 34,
     "total_interactions": 45,
@@ -27,7 +27,7 @@
     "since": "2026-11-21T00:00:00+00:00",
     "until": "2026-12-19T00:00:00+00:00",
     "reach": 145953,
-    "views": 290624,
+    "views": 290657,
     "profile_views": 518,
     "accounts_engaged": 1554,
     "total_interactions": 2879,
@@ -39,6 +39,52 @@
     }
   },
   "media": [
+    {
+      "id": "17893182126689885",
+      "caption": "Comment WINTER for your free daylight planner ☀️\n\n21 December is the shortest day of the year. London gets about 7 hours 49 minutes of dayli",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhIVVZ9B6FK/",
+      "timestamp": "2026-12-19T12:31:35+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "follows": null
+      },
+      "insights_at": "2026-12-19T12:47:43+00:00"
+    },
+    {
+      "id": "17877810393602235",
+      "caption": "Comment WINTER for your free daylight planner ☀️\n\n21 December is the shortest day of the year. London gets about 7 hours 49 minutes of dayli",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhH2a_QBBIn/",
+      "timestamp": "2026-12-19T08:01:29+0000",
+      "like_count": 5,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1542,
+        "reach": 914,
+        "saved": 2,
+        "shares": 1,
+        "likes": 5,
+        "comments": 0,
+        "total_interactions": 9,
+        "ig_reels_avg_watch_time": 9870,
+        "follows": null
+      },
+      "insights_at": "2026-12-19T12:47:43+00:00"
+    },
     {
       "id": "18141532189709509",
       "caption": "Comment WINTER for your free daylight planner ☀️\n\n21 December is the shortest day of the year. London gets about 7 hours 49 minutes of dayli",
@@ -230,7 +276,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhDGlnevUc-/",
       "timestamp": "2026-12-17T11:47:01+0000",
-      "like_count": 42,
+      "like_count": 43,
       "comments_count": 8,
       "is_trial": true,
       "insights": {
@@ -322,7 +368,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhAm9cUNU0d/",
       "timestamp": "2026-12-16T12:32:10+0000",
-      "like_count": 80,
+      "like_count": 81,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -345,7 +391,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhAh5n9BQfb/",
       "timestamp": "2026-12-16T11:47:45+0000",
-      "like_count": 15,
+      "like_count": 16,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
@@ -912,61 +958,15 @@
         "follows": null
       },
       "insights_at": "2026-12-19T06:45:58+00:00"
-    },
-    {
-      "id": "18658795639048756",
-      "caption": "Comment SLEEP for your free bedtime calculator 😴\n\nTwo extra hours in bed on Sunday feels like rest. Your body clock treats it more like a sh",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgyH08nuXLQ/",
-      "timestamp": "2026-12-10T21:30:17+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 130,
-        "reach": 105,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5664,
-        "follows": null
-      },
-      "insights_at": "2026-12-19T06:45:58+00:00"
-    },
-    {
-      "id": "17889318888626733",
-      "caption": "Comment SLEEP for your free bedtime calculator 😴\n\nTwo extra hours in bed on Sunday feels like rest. Your body clock treats it more like a sh",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DgxqeyFBr3y/",
-      "timestamp": "2026-12-10T17:13:50+0000",
-      "like_count": 2,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 194,
-        "reach": 138,
-        "saved": 1,
-        "shares": 0,
-        "likes": 2,
-        "comments": 0,
-        "total_interactions": 3,
-        "ig_reels_avg_watch_time": 7118,
-        "follows": null
-      },
-      "insights_at": "2026-12-19T06:45:58+00:00"
     }
   ],
   "trending_audio": [
     {
-      "id": "1459906625770261",
-      "title": "Christmas Wrapping",
-      "artist": "The Waitresses",
+      "id": "1724757909231222",
+      "title": "Avengers: Doomsday Theme",
+      "artist": "Vagda Music",
       "type": "music",
-      "duration_ms": 324733,
+      "duration_ms": 88739,
       "ads_eligible": false
     },
     {
@@ -978,11 +978,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1724757909231222",
-      "title": "Avengers: Doomsday Theme",
-      "artist": "Vagda Music",
+      "id": "1459906625770261",
+      "title": "Christmas Wrapping",
+      "artist": "The Waitresses",
       "type": "music",
-      "duration_ms": 88739,
+      "duration_ms": 324733,
       "ads_eligible": false
     },
     {
@@ -1002,35 +1002,11 @@
       "ads_eligible": false
     },
     {
-      "id": "2127460020800533",
-      "title": "Winter Wonderland (2012 Sony Remaster)",
-      "artist": "Darlene Love",
+      "id": "1504185981592554",
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "artist": "SIENNA SPIRO",
       "type": "music",
-      "duration_ms": 147133,
-      "ads_eligible": false
-    },
-    {
-      "id": "2287508518476177",
-      "title": "Dont Give up",
-      "artist": "Burden Ghost",
-      "type": "music",
-      "duration_ms": 210111,
-      "ads_eligible": false
-    },
-    {
-      "id": "1131397459622829",
-      "title": "Hot Cocoa Swing",
-      "artist": "Peaceful Reveries",
-      "type": "music",
-      "duration_ms": 146140,
-      "ads_eligible": false
-    },
-    {
-      "id": "909603828599648",
-      "title": "Rivers and Roads",
-      "artist": "The Head And The Heart",
-      "type": "music",
-      "duration_ms": 283899,
+      "duration_ms": 171493,
       "ads_eligible": false
     },
     {
@@ -1042,27 +1018,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1104440175955470",
-      "title": "Me Gan Gan",
-      "artist": "EF Moon",
+      "id": "4222440554715903",
+      "title": "Christmas Cheer",
+      "artist": "Mandy Madison",
       "type": "music",
-      "duration_ms": 141762,
-      "ads_eligible": false
-    },
-    {
-      "id": "1839682357340802",
-      "title": "NOT DONE YET",
-      "artist": "Tkandz",
-      "type": "music",
-      "duration_ms": 145655,
-      "ads_eligible": false
-    },
-    {
-      "id": "1058207179355751",
-      "title": "Avengers Doomsday Theme (Extended Version)",
-      "artist": "Ayhan Music",
-      "type": "music",
-      "duration_ms": 345000,
+      "duration_ms": 207120,
       "ads_eligible": false
     },
     {
@@ -1074,11 +1034,19 @@
       "ads_eligible": false
     },
     {
-      "id": "2073839156128914",
-      "title": "Atlantis (Sped Up Version)",
-      "artist": "Seafret, sped up + slowed",
+      "id": "2403619383769725",
+      "title": "Desert Chant (from \"Dune: Part Three\")",
+      "artist": "Timothée Chalamet, Hans Zimmer",
       "type": "music",
-      "duration_ms": 212443,
+      "duration_ms": 153999,
+      "ads_eligible": false
+    },
+    {
+      "id": "2127460020800533",
+      "title": "Winter Wonderland (2012 Sony Remaster)",
+      "artist": "Darlene Love",
+      "type": "music",
+      "duration_ms": 147133,
       "ads_eligible": false
     },
     {
@@ -1090,19 +1058,27 @@
       "ads_eligible": false
     },
     {
-      "id": "1162230486265554",
-      "title": "Vintage December",
-      "artist": "Peaceful Reveries",
+      "id": "675991622951253",
+      "title": "Back In Black",
+      "artist": "AC/DC",
       "type": "music",
-      "duration_ms": 122660,
+      "duration_ms": 256000,
       "ads_eligible": false
     },
     {
-      "id": "2403619383769725",
-      "title": "Desert Chant (from \"Dune: Part Three\")",
-      "artist": "Timothée Chalamet, Hans Zimmer",
+      "id": "1058207179355751",
+      "title": "Avengers Doomsday Theme (Extended Version)",
+      "artist": "Ayhan Music",
       "type": "music",
-      "duration_ms": 153999,
+      "duration_ms": 345000,
+      "ads_eligible": false
+    },
+    {
+      "id": "1839682357340802",
+      "title": "NOT DONE YET",
+      "artist": "Tkandz",
+      "type": "music",
+      "duration_ms": 145655,
       "ads_eligible": false
     },
     {
@@ -1114,11 +1090,35 @@
       "ads_eligible": false
     },
     {
-      "id": "1404956338212750",
-      "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-      "artist": "JADE, Lara Raj",
+      "id": "153895496555595",
+      "title": "All Caps (Instrumental)",
+      "artist": "MF Doom, Madlib",
       "type": "music",
-      "duration_ms": 213000,
+      "duration_ms": 131680,
+      "ads_eligible": false
+    },
+    {
+      "id": "1039468208486542",
+      "title": "Fuck Off To The Guilt",
+      "artist": "The Unhinged Lasses",
+      "type": "music",
+      "duration_ms": 201760,
+      "ads_eligible": false
+    },
+    {
+      "id": "1163136540019333",
+      "title": "Click Clack Symphony. (feat. Hans Zimmer) (Live at the Royal Albert Hall)",
+      "artist": "RAYE",
+      "type": "music",
+      "duration_ms": 301196,
+      "ads_eligible": false
+    },
+    {
+      "id": "1646008616992122",
+      "title": "Best Mistake X tell me what you want",
+      "artist": "NovaX, Sevven",
+      "type": "music",
+      "duration_ms": 155067,
       "ads_eligible": false
     },
     {
@@ -1138,27 +1138,27 @@
       "ads_eligible": false
     },
     {
-      "id": "269555593582936",
-      "title": "I'm with You",
-      "artist": "Avril Lavigne",
+      "id": "1938805010831316",
+      "title": "December Girl",
+      "artist": "Phkay",
       "type": "music",
-      "duration_ms": 223066,
+      "duration_ms": 239960,
       "ads_eligible": false
     },
     {
-      "id": "1294096914313937",
-      "title": "Chase the Sun",
-      "artist": "Planet Funk",
+      "id": "2287508518476177",
+      "title": "Dont Give up",
+      "artist": "Burden Ghost",
       "type": "music",
-      "duration_ms": 222400,
+      "duration_ms": 210111,
       "ads_eligible": false
     },
     {
-      "id": "1670535227978184",
-      "title": "vintage vuitton",
-      "artist": "earfzilla",
+      "id": "1404956338212750",
+      "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "artist": "JADE, Lara Raj",
       "type": "music",
-      "duration_ms": 86964,
+      "duration_ms": 213000,
       "ads_eligible": false
     }
   ],
