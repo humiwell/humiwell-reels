@@ -589,6 +589,19 @@
       "video_id": "urn:li:ugcPost:7539751830474579968",
       "video_urn": "urn:li:video:D4E10AQGGCftdfdiHig"
     },
+    "2026-12-16": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-19T18:01:18.402552+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "Skip the brain app. 6 habits instead",
+      "variant": "E",
+      "video_urn": "urn:li:video:D4E10AQFShRgnNFkUww"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -931,7 +944,7 @@
     }
   },
   "calls": {
-    "count": 44,
+    "count": 51,
     "day": "2026-12-19"
   },
   "issues": {},
