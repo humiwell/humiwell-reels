@@ -858,11 +858,15 @@
         "mode": "add",
         "track": "05-rain-over-kyoto-station-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Skip the brain app. 6 habits instead",
-      "variant": "E"
+      "uploaded_at": "2026-12-19T18:01:32.570417+00:00",
+      "url": "https://youtube.com/shorts/4PFQDuZyRtc",
+      "variant": "E",
+      "video_id": "4PFQDuZyRtc"
     },
     "pod-2026-11-22": {
       "adopted": true,
