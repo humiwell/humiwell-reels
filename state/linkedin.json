@@ -707,6 +707,10 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "notion": {
+        "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539993396979957761/",
+        "page": "42af663523bd818fbb5bd4bec354ce4d"
+      },
       "post_urn": "urn:li:ugcPost:7539993396979957761",
       "posted_at": "2026-12-19T10:01:24.152778+00:00",
       "reason": "version A (set in config)",
