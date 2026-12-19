@@ -440,6 +440,20 @@
       "video_id": "urn:li:ugcPost:7540023632480079873",
       "video_urn": "urn:li:video:D4E10AQEUpLmOfimZrw"
     },
+    "2026-12-05": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-19T14:16:41.338784+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "6 menopause mistakes that cost you money",
+      "variant": "B",
+      "video_urn": "urn:li:video:D4E10AQHliuttMM5ITA"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -887,7 +901,7 @@
     }
   },
   "calls": {
-    "count": 25,
+    "count": 32,
     "day": "2026-12-19"
   },
   "issues": {},
