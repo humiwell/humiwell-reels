@@ -596,10 +596,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540114169719726080",
+      "posted_at": "2026-12-19T18:01:18.402552+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Skip the brain app. 6 habits instead",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540114169719726080/",
       "variant": "E",
+      "video_id": "urn:li:ugcPost:7540114169719726080",
       "video_urn": "urn:li:video:D4E10AQFShRgnNFkUww"
     },
     "pod-2026-11-22": {
@@ -944,7 +948,7 @@
     }
   },
   "calls": {
-    "count": 51,
+    "count": 52,
     "day": "2026-12-19"
   },
   "issues": {},
