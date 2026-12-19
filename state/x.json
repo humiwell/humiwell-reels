@@ -277,6 +277,36 @@
       "variant": "A",
       "video_id": "6b251da3969f8c085a3fd433"
     },
+    "pod-2026-12-19": {
+      "attempts": 0,
+      "claimed_at": "2026-12-19T21:40:31.096827+00:00",
+      "marker": "hw-x-pod-2026-12-19-A",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "Our cinema snack swap saves about 670 calories.\n\nOur usual film order was a portion of nachos (about 540 kcal), cheesy dip (about 200), guac (about 80) and salsa (about 20).\n\n#cinemasnacks #healthysnacks\nFree tools: link in bio",
+        "externalId": "hw-x-pod-2026-12-19-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1797716458796_ba5c34b62c3a4442_pod-2026-12-19_A_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "publishNow": true
+      },
+      "scheduled_for": "2026-12-19T21:40:31.096827+00:00",
+      "status": "posting",
+      "variant": "A"
+    },
     "song-2026-12-14": {
       "attempts": 1,
       "claimed_at": "2026-12-14T20:11:52.868823+00:00",
