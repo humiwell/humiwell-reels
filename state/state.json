@@ -2734,7 +2734,11 @@
         },
         "B": {
           "container_id": "17901288684683021",
-          "status": "container"
+          "media_id": "18217402348368004",
+          "permalink": "https://www.instagram.com/reel/DhI0UuSBHU4/",
+          "posted_at": "2026-12-19T17:00:52.072712+00:00",
+          "slot": 1,
+          "status": "posted"
         },
         "F": {
           "status": "pending"
