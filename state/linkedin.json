@@ -773,10 +773,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540091477385805824",
+      "posted_at": "2026-12-19T16:31:08.429441+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Worry time: worry today, but only for 15 minutes",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540091477385805824/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540091477385805824",
       "video_urn": "urn:li:video:D4E10AQHluin3NsIbOA"
     },
     "pod-2026-12-11": {
@@ -923,7 +927,7 @@
     }
   },
   "calls": {
-    "count": 43,
+    "count": 44,
     "day": "2026-12-19"
   },
   "issues": {},
