@@ -2697,6 +2697,33 @@
         }
       }
     },
+    "2026-12-19": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "B",
+        "F",
+        "G",
+        "A"
+      ],
+      "reel": "christmas-gut",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "G": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
