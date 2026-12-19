@@ -396,6 +396,20 @@
       "video_id": "urn:li:ugcPost:7539725340005425153",
       "video_urn": "urn:li:video:D4E10AQFWNKx6DAU9Lw"
     },
+    "2026-12-03": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-19T08:01:14.570244+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "This December, skip the trends. 6 boring habits",
+      "variant": "H",
+      "video_urn": "urn:li:video:D4E10AQGeZENHzMeApQ"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -821,7 +835,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 7,
     "day": "2026-12-19"
   },
   "issues": {},
