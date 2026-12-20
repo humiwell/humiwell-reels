@@ -838,10 +838,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540359531566927873",
+      "posted_at": "2026-12-20T10:16:14.025393+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Sleep: you're ignoring your body clock",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540359531566927873/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540359531566927873",
       "video_urn": "urn:li:video:D4E10AQEIjSjqXae93Q"
     },
     "pod-2026-12-11": {
@@ -1009,7 +1013,7 @@
     }
   },
   "calls": {
-    "count": 17,
+    "count": 18,
     "day": "2026-12-20"
   },
   "issues": {},
