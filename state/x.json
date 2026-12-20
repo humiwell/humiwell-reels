@@ -320,34 +320,21 @@
       "video_id": "6b26f9f9e58dd0ae05fcadfa"
     },
     "pod-2026-12-20": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-20T21:07:47.122358+00:00",
       "marker": "hw-x-pod-2026-12-20-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b2843c563e215bfbb9f7d14",
+      "posted_at": "2026-12-20T21:08:33.856Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Why are men so hard to buy for?\n\nHow many socks and aftershave sets can one person own?\n\n#GiftIdeas #GiftsForHim\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-20-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797800898784_d0f0dad9c7e49ee5_pod-2026-12-20_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-20T21:07:47.122358+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2134757873653538870",
+      "variant": "A",
+      "video_id": "6b2843c563e215bfbb9f7d14"
     },
     "song-2026-12-14": {
       "attempts": 1,
