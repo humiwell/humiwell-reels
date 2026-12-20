@@ -1086,6 +1086,19 @@
       "video_id": "urn:li:ugcPost:7540169360485797888",
       "video_urn": "urn:li:video:D4E10AQGD_dg_N1clYA"
     },
+    "pod-2026-12-20": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-20T21:07:44.458386+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Humaira wraps a gift: our Vitality Trio",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGqm1vkBrv9zA"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -1104,7 +1117,7 @@
     }
   },
   "calls": {
-    "count": 53,
+    "count": 63,
     "day": "2026-12-20"
   },
   "issues": {},
