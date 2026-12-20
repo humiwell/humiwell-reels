@@ -830,6 +830,20 @@
       "video_id": "urn:li:ugcPost:7540091477385805824",
       "video_urn": "urn:li:video:D4E10AQHluin3NsIbOA"
     },
+    "pod-2026-12-06": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-20T10:16:14.025393+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Sleep: you're ignoring your body clock",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQEIjSjqXae93Q"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -995,7 +1009,7 @@
     }
   },
   "calls": {
-    "count": 7,
+    "count": 17,
     "day": "2026-12-20"
   },
   "issues": {},
