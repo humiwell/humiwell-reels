@@ -470,10 +470,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540325524296888320",
+      "posted_at": "2026-12-20T08:01:11.719197+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "6 lazy ways to hit 7,000 steps a day",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540325524296888320/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7540325524296888320",
       "video_urn": "urn:li:video:D4E10AQFCn4NOC-uGwQ"
     },
     "2026-12-10": {
@@ -987,7 +991,7 @@
     }
   },
   "calls": {
-    "count": 6,
+    "count": 7,
     "day": "2026-12-20"
   },
   "issues": {},
