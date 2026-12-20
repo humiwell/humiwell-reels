@@ -165,6 +165,49 @@
       "variant": "E",
       "video_id": "6b26b8d678a3331ae01d0909"
     },
+    "2026-12-17": {
+      "attempts": 0,
+      "claimed_at": "2026-12-20T17:02:20.907754+00:00",
+      "marker": "hw-tt-2026-12-17-A",
+      "music": {
+        "sound": "6773562969839110145"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "request": {
+        "content": "The colder and drier the air gets, the more products we pile on. Winter skin usually wants the opposite.\n\nThe NHS advice for dry skin is simple: moisturise often, skip perfumed products, and wash with warm rather than hot water.\n\nNumber 7 saves money as well as your face. If something irritates your skin, you'll know which one did it.\n\nHow many steps is your routine right now?\n\nMore free tools: humiwell.co.uk/tools\n\n#SkincareUK #WinterSkin #DrySkinCare #HealthyHabitsUK #UKWellness",
+        "externalId": "hw-tt-2026-12-17-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-17/2026-12-17_A.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "scheduledFor": "2026-12-20T18:00:00Z",
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "6773562969839110145",
+            "musicSoundVolume": 50
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false
+        }
+      },
+      "scheduled_for": "2026-12-20T18:00:00Z",
+      "status": "posting",
+      "variant": "A"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T00:16:28.861164+00:00",
