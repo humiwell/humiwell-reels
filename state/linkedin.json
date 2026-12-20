@@ -676,6 +676,19 @@
       "video_id": "urn:li:ugcPost:7540114169719726080",
       "video_urn": "urn:li:video:D4E10AQFShRgnNFkUww"
     },
+    "2026-12-17": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-20T18:01:24.301926+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "Your skin doesn't need 10 steps this winter. 7 simple habits",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQEqvOOy1SzSQg"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -1083,7 +1096,7 @@
     }
   },
   "calls": {
-    "count": 44,
+    "count": 52,
     "day": "2026-12-20"
   },
   "issues": {},
