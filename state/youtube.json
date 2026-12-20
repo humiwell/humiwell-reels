@@ -1423,11 +1423,15 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Humaira wraps a gift: our Vitality Trio",
-      "variant": "A"
+      "uploaded_at": "2026-12-20T21:07:29.646634+00:00",
+      "url": "https://youtube.com/shorts/qwq1JFRha3o",
+      "variant": "A",
+      "video_id": "qwq1JFRha3o"
     },
     "song-2026-11-16": {
       "adopted": true,
