@@ -904,10 +904,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540457670491807744",
+      "posted_at": "2026-12-20T16:46:11.069726+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Made of earth, made of stars",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540457670491807744/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540457670491807744",
       "video_urn": "urn:li:video:D4E10AQGHuNnyigR2ew"
     },
     "pod-2026-12-11": {
@@ -1075,7 +1079,7 @@
     }
   },
   "calls": {
-    "count": 43,
+    "count": 44,
     "day": "2026-12-20"
   },
   "issues": {},
