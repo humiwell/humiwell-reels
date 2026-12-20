@@ -875,6 +875,20 @@
       "variant": "E",
       "video_id": "4PFQDuZyRtc"
     },
+    "2026-12-17": {
+      "attempts": 1,
+      "claimed_at": "2026-12-20T18:01:23.705809+00:00",
+      "marker": "hw-2026-12-17-A",
+      "music": {
+        "mode": "add",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "uploading",
+      "title": "Your skin doesn't need 10 steps this winter. 7 simple habits",
+      "variant": "A"
+    },
     "pod-2026-11-22": {
       "adopted": true,
       "attempts": 1,
