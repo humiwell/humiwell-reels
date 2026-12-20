@@ -96,8 +96,8 @@ talking_head:
 # Song reels (batches/song-YYYY-MM-DD/): ONE version a day, lip-synced to our own AI song.
 # The song in the video is the only sound: the robot never adds a track and keeps the video's volume.
 song:
-  # Off since 10 Dec 2026: songs stopped (podcasts took their place).
-  enabled: false
+  # Songs stopped 10 Dec 2026 (podcasts took their place). On again for the app launch films only.
+  enabled: true
   slots: ["18:30"]
   # Scorecard issue this many days after the trial date (at results: issue_time).
   issue_days_after: 2
@@ -275,7 +275,7 @@ tiktok:
       - "6860563553322027009"   # A calm loop song of piano and synth
       - "7437199130570967057"   # In the Touch of Silence (Aghata Ashanti)
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
-  song:         {enabled: false, slot: "19:15", pick: A, music: none}
+  song:         {enabled: true, slot: "19:15", pick: A, music: none}    # the app launch films (ad versions)
   # Podcast: one calm piano track quietly under the voice, like Pearl of Wisdom at 12 on Instagram.
   podcast:
     enabled: true
@@ -314,7 +314,7 @@ linkedin:
   music: {repo: "humiwell/humiwell-music", folder: "linkedin", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}
   broll:        {enabled: true, slot: "18:00", pick: winner, music: add}    # rotates through linkedin/ by date
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
-  song:         {enabled: false, slot: "19:15", pick: A, music: none}
+  song:         {enabled: true, slot: "19:15", pick: A, music: none}    # the app launch films (ad versions)
   # Podcast: one fixed calm track quietly under the voice. Placeholder name until the Suno track is in the repo.
   # Catch-up (asked for by Sajjad on 13 Dec 2026): older B-roll winners and podcasts that are already on Instagram
   # and YouTube, oldest first, spread out so the Page never gets a burst: only between "hours" (UK), at least
@@ -347,7 +347,7 @@ x:
   music: {repo: "humiwell/humiwell-music", folder: "linkedin", local_dir: "", lufs: -14, fade_in: 0.3, fade_out: 0.8}
   broll:        {enabled: true, slot: "18:00", pick: winner, music: add}
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
-  song:         {enabled: false, slot: "19:15", pick: A, music: none}
+  song:         {enabled: true, slot: "19:15", pick: A, music: none}    # the app launch films (ad versions)
   podcast:      {enabled: true, start_date: "2026-12-11", slot: "11:45", pick: A, music: bed, bed_volume: 0.18, track: "linkedin/01-humiwell-new-light.mp3"}
 
 # Pinterest robot (pinterest/, .github/workflows/pinterest.yml, docs/PINTEREST.md): video Pins through Pinterest's

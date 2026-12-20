@@ -231,6 +231,8 @@ def run(cfg, state, manifests, client=None, log=print):
         lane_cfg = n_cfg.get(LANE_KEYS.get(key_kind(key), ""), {})
         if key_date(key) < start or not lane_cfg.get("data_source"):
             continue
+        if (manifests.get(key) or {}).get("notion") is False:
+            continue        # a batch with no Notion row on purpose (the app launch films), so no issue either
         rec = day.setdefault("notion", {})
         want_posted = not rec.get("posted") and _started_posting(day)
         report = _report(key) if day.get("results_done") and not rec.get("winner") else None

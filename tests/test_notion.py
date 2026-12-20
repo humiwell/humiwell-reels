@@ -164,3 +164,17 @@ def test_page_id_from_links():
     assert notion.page_id("https://www.notion.so/Hair-reel-" + "c" * 32 + "?pvs=4") == "c" * 32
     assert notion.page_id("cccccccc-cccc-cccc-cccc-cccccccccccc") == "c" * 32
     assert notion.page_id("nope") is None
+
+
+def test_manifest_notion_false_leaves_notion_alone(tmp_path, monkeypatch):
+    """The app launch films have no Notion row on purpose: no lookup, no update and no issue."""
+    cfg = setup(tmp_path, monkeypatch)
+    issues = []
+    monkeypatch.setattr(notion, "open_issue", lambda title, body, dry: issues.append(title))
+    key = "song-2026-11-30"
+    m = {"kind": "song", "post_date": "2026-11-30", "notion": False}
+    state = {"days": {key: {"variants": {"A": {"status": "posted"}}}}}
+    fake = FakeNotion()
+    notion.run(cfg, state, {key: m}, client=fake, log=lambda *_: None)
+    assert fake.queries == [] and fake.updates == [] and issues == []
+    assert "notion" not in state["days"][key]

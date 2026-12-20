@@ -1,0 +1,54 @@
+# Launch gate: every 2 hours, checks whether Apple has the new iOS version live (launch/plan.json).
+# Once it is, it queues the Workout and Calorie camera launch films, one a day from the next day, and opens an issue.
+# After that it only says "Already queued". See tools/launch_gate.py.
+name: Launch gate
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Practice: print what it would queue, change nothing"
+        type: boolean
+        default: true
+      pretend_version:
+        description: "Practice only: pretend the App Store has this version (e.g. 1.2.0)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: launch-gate
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Launch gate
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+            if [ -n "${{ inputs.pretend_version }}" ]; then
+              if [ "${{ inputs.dry_run }}" != "true" ]; then echo "pretend_version only works with dry_run"; exit 1; fi
+              ARGS="$ARGS --pretend-version ${{ inputs.pretend_version }}"
+            fi
+          fi
+          python tools/launch_gate.py $ARGS

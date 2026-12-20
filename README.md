@@ -157,6 +157,20 @@ under `linkedin:` in `config.yml`.
 It ships in practice mode (`dry_run: true`) and does nothing until the LinkedIn app, org id and login are set up.
 Setup, the login, what each issue means and going live: [docs/LINKEDIN.md](docs/LINKEDIN.md).
 
+## App launch films (launch gate, from 20 Dec 2026)
+
+Five Workout and Calorie camera films wait in the `launch-staging` release until Apple has iOS 1.2.0 live.
+The "Launch gate" workflow (Actions tab) checks the App Store every 2 hours. Once 1.2.0 is live it queues one film
+a day from the next day and opens an issue with the dates:
+
+- Instagram: the version ending "Comment APP for the link", as a trial reel at 18:30 with its own sound
+  (`batches/song-<date>`). The DM bot answers APP.
+- YouTube, TikTok, X and LinkedIn: the ad version at 19:15, own sound, own captions (`batches/song-<date>-ad`).
+- Facebook and sharing the trial reel to followers: by hand.
+
+Films, order and captions: `launch/plan.json`. To stop it before it queues, disable the "Launch gate" workflow.
+To stop one day after it queues, delete both of that day's song folders before 18:30.
+
 ## Files
 
 | Path | What it is |

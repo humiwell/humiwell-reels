@@ -84,7 +84,8 @@ def test_keys_lane_and_manifest():
 
 def test_song_and_talking_head_lanes_are_off():
     cfg = load_config()
-    assert not lane(cfg, "song")["enabled"] and not lane(cfg, "talking-head")["enabled"]
+    # The song lane is on again from 20 Dec 2026, but only for the app launch films (launch/plan.json).
+    assert lane(cfg, "song")["enabled"] and not lane(cfg, "talking-head")["enabled"]
     y = youtube_settings(cfg)
     # YouTube song lane stays on only for the songs already posted by hand (the catch-up).
     assert y["song"]["enabled"] and not y["talking_head"]["enabled"] and y["podcast"]["enabled"]
