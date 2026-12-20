@@ -514,10 +514,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540423702174203904",
+      "posted_at": "2026-12-20T14:31:18.839435+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "6 fibre mistakes in your weekly shop",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540423702174203904/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7540423702174203904",
       "video_urn": "urn:li:video:D4E10AQGKB0CNp6bnBg"
     },
     "2026-12-10": {
@@ -1053,7 +1057,7 @@
     }
   },
   "calls": {
-    "count": 32,
+    "count": 33,
     "day": "2026-12-20"
   },
   "issues": {},
