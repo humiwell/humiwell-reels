@@ -683,10 +683,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540476592335122432",
+      "posted_at": "2026-12-20T18:01:24.301926+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Your skin doesn't need 10 steps this winter. 7 simple habits",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540476592335122432/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540476592335122432",
       "video_urn": "urn:li:video:D4E10AQEqvOOy1SzSQg"
     },
     "pod-2026-11-22": {
@@ -1096,7 +1100,7 @@
     }
   },
   "calls": {
-    "count": 52,
+    "count": 53,
     "day": "2026-12-20"
   },
   "issues": {},
