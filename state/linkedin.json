@@ -1093,10 +1093,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540523494619541504",
+      "posted_at": "2026-12-20T21:07:44.458386+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Humaira wraps a gift: our Vitality Trio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540523494619541504/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540523494619541504",
       "video_urn": "urn:li:video:D4E10AQGqm1vkBrv9zA"
     },
     "song-2026-12-14": {
@@ -1117,7 +1121,7 @@
     }
   },
   "calls": {
-    "count": 63,
+    "count": 64,
     "day": "2026-12-20"
   },
   "issues": {},
