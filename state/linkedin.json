@@ -896,6 +896,20 @@
       "video_id": "urn:li:ugcPost:7540359531566927873",
       "video_urn": "urn:li:video:D4E10AQEIjSjqXae93Q"
     },
+    "pod-2026-12-08": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-20T16:46:11.069726+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Made of earth, made of stars",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGHuNnyigR2ew"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -1061,7 +1075,7 @@
     }
   },
   "calls": {
-    "count": 33,
+    "count": 43,
     "day": "2026-12-20"
   },
   "issues": {},
