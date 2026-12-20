@@ -2758,6 +2758,33 @@
         }
       }
     },
+    "2026-12-20": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "F",
+        "C",
+        "A",
+        "B"
+      ],
+      "reel": "running-on-fumes",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "C": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
