@@ -462,6 +462,20 @@
       "video_id": "urn:li:ugcPost:7540057623887265792",
       "video_urn": "urn:li:video:D4E10AQHliuttMM5ITA"
     },
+    "2026-12-06": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-20T08:01:11.719197+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "6 lazy ways to hit 7,000 steps a day",
+      "variant": "F",
+      "video_urn": "urn:li:video:D4E10AQFCn4NOC-uGwQ"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -973,7 +987,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 6,
     "day": "2026-12-20"
   },
   "issues": {},
