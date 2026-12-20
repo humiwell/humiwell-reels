@@ -492,10 +492,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540389809475751936",
+      "posted_at": "2026-12-20T12:16:36.626414+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "6 winter mistakes that strain your heart",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540389809475751936/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7540389809475751936",
       "video_urn": "urn:li:video:D4E10AQFqeOLOa0tjlg"
     },
     "2026-12-10": {
@@ -1031,7 +1035,7 @@
     }
   },
   "calls": {
-    "count": 24,
+    "count": 25,
     "day": "2026-12-20"
   },
   "issues": {},
