@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T06:46:03+00:00",
+  "generated_at": "2026-12-20T12:53:28+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 870,
+    "followers_count": 873,
     "follows_count": 14,
     "media_count": 172,
     "username": "humiwell"
@@ -10,11 +10,11 @@
   "account_day": {
     "since": "2026-12-19T00:00:00+00:00",
     "until": "2026-12-20T00:00:00+00:00",
-    "reach": 9850,
-    "views": 16842,
-    "profile_views": 29,
-    "accounts_engaged": 95,
-    "total_interactions": 118,
+    "reach": 10265,
+    "views": 17529,
+    "profile_views": 36,
+    "accounts_engaged": 101,
+    "total_interactions": 125,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -26,11 +26,11 @@
   "account_28d": {
     "since": "2026-11-22T00:00:00+00:00",
     "until": "2026-12-20T00:00:00+00:00",
-    "reach": 148131,
-    "views": 297468,
-    "profile_views": 529,
-    "accounts_engaged": 1545,
-    "total_interactions": 2887,
+    "reach": 148358,
+    "views": 298155,
+    "profile_views": 536,
+    "accounts_engaged": 1550,
+    "total_interactions": 2894,
     "follows_and_unfollows": {
       "total": null,
       "follows": 166,
@@ -40,13 +40,59 @@
   },
   "media": [
     {
+      "id": "17931233046446276",
+      "caption": "Comment BLOAT for your free bloat test 🌿\n\nEvery December someone tells you you'll put on half a stone by New Year. The research says it's us",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhK6HzgB9Nh/",
+      "timestamp": "2026-12-20T12:31:31+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "follows": null
+      },
+      "insights_at": "2026-12-20T12:53:28+00:00"
+    },
+    {
+      "id": "18136618357856541",
+      "caption": "Comment BLOAT for your free bloat test 🌿\n\nEvery December someone tells you you'll put on half a stone by New Year. The research says it's us",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhKbQHCvm9e/",
+      "timestamp": "2026-12-20T08:01:58+0000",
+      "like_count": 3,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1793,
+        "reach": 1138,
+        "saved": 1,
+        "shares": 0,
+        "likes": 3,
+        "comments": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 9617,
+        "follows": null
+      },
+      "insights_at": "2026-12-20T12:53:28+00:00"
+    },
+    {
       "id": "18140762236654812",
       "caption": "Comment CALORIES for your free calorie camera 📸\n\nOur cinema snack swap saves about 670 calories.\n\nOur usual film order was a portion of nach",
       "media_type": "VIDEO",
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhJTKnPMf0s/",
       "timestamp": "2026-12-19T21:32:02+0000",
-      "like_count": 39,
+      "like_count": 49,
       "comments_count": 11,
       "is_trial": false,
       "insights": {
@@ -92,7 +138,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhI0UuSBHU4/",
       "timestamp": "2026-12-19T17:02:33+0000",
-      "like_count": 20,
+      "like_count": 22,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -115,7 +161,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhIVVZ9B6FK/",
       "timestamp": "2026-12-19T12:31:35+0000",
-      "like_count": 4,
+      "like_count": 5,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -345,7 +391,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhDGlnevUc-/",
       "timestamp": "2026-12-17T11:47:01+0000",
-      "like_count": 44,
+      "like_count": 45,
       "comments_count": 8,
       "is_trial": true,
       "insights": {
@@ -437,7 +483,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhAm9cUNU0d/",
       "timestamp": "2026-12-16T12:32:10+0000",
-      "like_count": 83,
+      "like_count": 84,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -912,63 +958,9 @@
         "follows": null
       },
       "insights_at": "2026-12-20T06:46:03+00:00"
-    },
-    {
-      "id": "18156890554543787",
-      "caption": "Men will blame their age for years before they blame the takeaway at 11pm.\n\nThe habits that change how a man looks are the same ones that ch",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dg2U-GquLM-/",
-      "timestamp": "2026-12-12T12:42:01+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 154,
-        "reach": 121,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4741,
-        "follows": null
-      },
-      "insights_at": "2026-12-20T06:46:03+00:00"
-    },
-    {
-      "id": "17892682422689192",
-      "caption": "Men will blame their age for years before they blame the takeaway at 11pm.\n\nThe habits that change how a man looks are the same ones that ch",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dg2U4Szh0N_/",
-      "timestamp": "2026-12-12T12:41:16+0000",
-      "like_count": 1,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 1350,
-        "reach": 1091,
-        "saved": 0,
-        "shares": 0,
-        "likes": 1,
-        "comments": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4616,
-        "follows": null
-      },
-      "insights_at": "2026-12-20T06:46:03+00:00"
     }
   ],
   "trending_audio": [
-    {
-      "id": "1724757909231222",
-      "title": "Avengers: Doomsday Theme",
-      "artist": "Vagda Music",
-      "type": "music",
-      "duration_ms": 88739,
-      "ads_eligible": false
-    },
     {
       "id": "629092835708696",
       "title": "Margaret (feat. Bleachers)",
@@ -978,27 +970,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1459906625770261",
-      "title": "Christmas Wrapping",
-      "artist": "The Waitresses",
+      "id": "1724757909231222",
+      "title": "Avengers: Doomsday Theme",
+      "artist": "Vagda Music",
       "type": "music",
-      "duration_ms": 324733,
-      "ads_eligible": false
-    },
-    {
-      "id": "1048131670701688",
-      "title": "All Caps",
-      "artist": "Madlib, MF Doom",
-      "type": "music",
-      "duration_ms": 130479,
-      "ads_eligible": false
-    },
-    {
-      "id": "1096392371473815",
-      "title": "Lofi Lovee",
-      "artist": "Ved Sharma, Asees Kaur, Harsh Limbachiya",
-      "type": "music",
-      "duration_ms": 210000,
+      "duration_ms": 88739,
       "ads_eligible": false
     },
     {
@@ -1010,14 +986,6 @@
       "ads_eligible": false
     },
     {
-      "id": "1157167213366996",
-      "title": "December Lights",
-      "artist": "Peaceful Reveries",
-      "type": "music",
-      "duration_ms": 136940,
-      "ads_eligible": false
-    },
-    {
       "id": "4222440554715903",
       "title": "Christmas Cheer",
       "artist": "Mandy Madison",
@@ -1026,35 +994,27 @@
       "ads_eligible": false
     },
     {
-      "id": "9232213250155726",
-      "title": "Turn The Lights Off (Album Version)",
-      "artist": "KATO, Jon",
+      "id": "1459906625770261",
+      "title": "Christmas Wrapping",
+      "artist": "The Waitresses",
       "type": "music",
-      "duration_ms": 177386,
+      "duration_ms": 324733,
       "ads_eligible": false
     },
     {
-      "id": "2403619383769725",
-      "title": "Desert Chant (from \"Dune: Part Three\")",
-      "artist": "Timothée Chalamet, Hans Zimmer",
+      "id": "1157167213366996",
+      "title": "December Lights",
+      "artist": "Peaceful Reveries",
       "type": "music",
-      "duration_ms": 153999,
+      "duration_ms": 136940,
       "ads_eligible": false
     },
     {
-      "id": "2127460020800533",
-      "title": "Winter Wonderland (2012 Sony Remaster)",
-      "artist": "Darlene Love",
+      "id": "1048131670701688",
+      "title": "All Caps",
+      "artist": "Madlib, MF Doom",
       "type": "music",
-      "duration_ms": 147133,
-      "ads_eligible": false
-    },
-    {
-      "id": "570825619948363",
-      "title": "FourFiveSeconds",
-      "artist": "Rihanna, Kanye West, Paul McCartney",
-      "type": "music",
-      "duration_ms": 188238,
+      "duration_ms": 130479,
       "ads_eligible": false
     },
     {
@@ -1066,27 +1026,19 @@
       "ads_eligible": false
     },
     {
-      "id": "1058207179355751",
-      "title": "Avengers Doomsday Theme (Extended Version)",
-      "artist": "Ayhan Music",
+      "id": "9232213250155726",
+      "title": "Turn The Lights Off (Album Version)",
+      "artist": "KATO, Jon",
       "type": "music",
-      "duration_ms": 345000,
+      "duration_ms": 177386,
       "ads_eligible": false
     },
     {
-      "id": "1839682357340802",
-      "title": "NOT DONE YET",
-      "artist": "Tkandz",
+      "id": "2058998797514397",
+      "title": "Last Christmas",
+      "artist": "Wham!",
       "type": "music",
-      "duration_ms": 145655,
-      "ads_eligible": false
-    },
-    {
-      "id": "1984441422514692",
-      "title": "GIVE IT ALL",
-      "artist": "BigXthaPlug",
-      "type": "music",
-      "duration_ms": 120000,
+      "duration_ms": 262960,
       "ads_eligible": false
     },
     {
@@ -1098,22 +1050,6 @@
       "ads_eligible": false
     },
     {
-      "id": "1039468208486542",
-      "title": "Fuck Off To The Guilt",
-      "artist": "The Unhinged Lasses",
-      "type": "music",
-      "duration_ms": 201760,
-      "ads_eligible": false
-    },
-    {
-      "id": "1163136540019333",
-      "title": "Click Clack Symphony. (feat. Hans Zimmer) (Live at the Royal Albert Hall)",
-      "artist": "RAYE",
-      "type": "music",
-      "duration_ms": 301196,
-      "ads_eligible": false
-    },
-    {
       "id": "1646008616992122",
       "title": "Best Mistake X tell me what you want",
       "artist": "NovaX, Sevven",
@@ -1122,19 +1058,11 @@
       "ads_eligible": false
     },
     {
-      "id": "29351448924484620",
-      "title": "Nenchaadiye (From \"Prempaatta\")",
-      "artist": "Ankit Menon, Suhail Koya, Nihal Sadiq",
+      "id": "1984441422514692",
+      "title": "GIVE IT ALL",
+      "artist": "BigXthaPlug",
       "type": "music",
-      "duration_ms": 170636,
-      "ads_eligible": false
-    },
-    {
-      "id": "239679380301358",
-      "title": "Trap Queen",
-      "artist": "Fetty Wap",
-      "type": "music",
-      "duration_ms": 222093,
+      "duration_ms": 120000,
       "ads_eligible": false
     },
     {
@@ -1146,19 +1074,91 @@
       "ads_eligible": false
     },
     {
-      "id": "2287508518476177",
-      "title": "Dont Give up",
-      "artist": "Burden Ghost",
+      "id": "2403619383769725",
+      "title": "Desert Chant (from \"Dune: Part Three\")",
+      "artist": "Timothée Chalamet, Hans Zimmer",
       "type": "music",
-      "duration_ms": 210111,
+      "duration_ms": 153999,
       "ads_eligible": false
     },
     {
-      "id": "1404956338212750",
-      "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-      "artist": "JADE, Lara Raj",
+      "id": "239679380301358",
+      "title": "Trap Queen",
+      "artist": "Fetty Wap",
       "type": "music",
-      "duration_ms": 213000,
+      "duration_ms": 222093,
+      "ads_eligible": false
+    },
+    {
+      "id": "779220141805623",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "type": "music",
+      "duration_ms": 241562,
+      "ads_eligible": false
+    },
+    {
+      "id": "1058207179355751",
+      "title": "Avengers Doomsday Theme (Extended Version)",
+      "artist": "Ayhan Music",
+      "type": "music",
+      "duration_ms": 345000,
+      "ads_eligible": false
+    },
+    {
+      "id": "29351448924484620",
+      "title": "Nenchaadiye (From \"Prempaatta\")",
+      "artist": "Ankit Menon, Suhail Koya, Nihal Sadiq",
+      "type": "music",
+      "duration_ms": 170636,
+      "ads_eligible": false
+    },
+    {
+      "id": "570825619948363",
+      "title": "FourFiveSeconds",
+      "artist": "Rihanna, Kanye West, Paul McCartney",
+      "type": "music",
+      "duration_ms": 188238,
+      "ads_eligible": false
+    },
+    {
+      "id": "536748444537069",
+      "title": "Doomsday (feat. Pebbles The Invisible Girl)",
+      "artist": "MF DOOM",
+      "type": "music",
+      "duration_ms": 298053,
+      "ads_eligible": false
+    },
+    {
+      "id": "2103329370496195",
+      "title": "XMAS",
+      "artist": "Kylie Minogue",
+      "type": "music",
+      "duration_ms": 195956,
+      "ads_eligible": false
+    },
+    {
+      "id": "2383926925733368",
+      "title": "My Only Vice (feat. The Weeknd)",
+      "artist": "Justice, The Weeknd",
+      "type": "music",
+      "duration_ms": 299887,
+      "ads_eligible": false
+    },
+    {
+      "id": "560024674458451",
+      "title": "Sparkle & Shine",
+      "artist": "Nativity! Cast",
+      "type": "music",
+      "duration_ms": 143733,
+      "ads_eligible": false
+    },
+    {
+      "id": "1063362048042399",
+      "title": "Ready For Christmas",
+      "artist": "Tabitha Meeks, Ryan Corn",
+      "type": "music",
+      "duration_ms": 111711,
       "ads_eligible": false
     }
   ],
