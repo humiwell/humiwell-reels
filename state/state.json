@@ -2604,8 +2604,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhECq0nBEUT/",
         "page": "421f663523bd814b8835fd06aca1f257",
-        "posted": true
+        "posted": true,
+        "winner": "A"
       },
       "order": [
         "C",
@@ -2614,7 +2616,7 @@
         "F"
       ],
       "reel": "skin-doesnt-need-10-steps",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901038817683021",
@@ -2780,7 +2782,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd812586b5e0b78d45ec7a",
+        "posted": true
+      },
       "order": [
         "F",
         "C",
@@ -3046,7 +3051,7 @@
         "A"
       ],
       "reel": "the-dream-you-d-choose-alan-watts",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901107301683021",
