@@ -355,7 +355,7 @@ x:
 pinterest:
   enabled: true
   # true = practice mode: shows what it WOULD pin, uploads nothing. The sandbox is always practice (no video Pins there).
-  dry_run: false
+  dry_run: true            # practice until Standard access: Trial apps get 403 "may not create Pins in production" (tested 21 Dec)
   # Live API since 21 Dec 2026 (Trial access: Pins are only visible to the account until Standard access is approved).
   api_base: "https://api.pinterest.com/v5"
   # Empty = the day of the first live run (no backfill).
