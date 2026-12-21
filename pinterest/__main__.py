@@ -304,6 +304,9 @@ def main(argv):
         return preview(cfg, s, manifests, arg)
     if cmd == "test-upload":
         return test_upload(cfg, s, manifests, arg)
+    if cmd == "demo":
+        from .demo import demo
+        return demo(cfg, s, manifests, arg)
     print(f"Unknown command {cmd!r}.\n{__doc__}")
     return 1
 
