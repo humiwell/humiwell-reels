@@ -1432,6 +1432,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Our cinema snack swap (Dune 3)",
       "upload_status": "processed",
