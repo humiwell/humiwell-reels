@@ -3101,9 +3101,22 @@
       }
     },
     "pod-2026-12-21": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment SUPPS to check what you actually need \ud83d\udc8a\n\nSnapping at your family over the smallest things?\n\nYour brain needs vitamin B6 to make GABA, a chemical messenger that acts like a brake on nerve activity, and vitamin B12 to keep your nervous system healthy. When you're short of certain nutrients, it can change how you feel, think and concentrate.\n\nIn the UK's National Diet and Nutrition Survey (2019 to 2023), 14% of adults aged 19 to 64 had low blood folate levels. If you're constantly irritable, mentally exhausted or just don't feel like yourself, ask your GP whether your vitamin B12, folate, iron and thyroid levels need checking. There can be several reasons behind how you feel, so give yourself a chance to understand why before you blame yourself.\n\nSave this for the next time you snap, and send it to someone who's been running on empty.\n\n#vitaminB12 #folate #moodandfood #nutrition #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/supps/",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "43cf663523bd8138ac56ce57dfe2bfb1"
+      },
       "order": [
         "A"
       ],
@@ -3111,7 +3124,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17901522210683021",
+          "status": "container"
         }
       }
     },
