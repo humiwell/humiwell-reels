@@ -1237,15 +1237,19 @@
       "music": {
         "mode": "none"
       },
+      "post_urn": "urn:li:ugcPost:7540857811912560640",
+      "posted_at": "2026-12-21T19:16:23.304062+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Still logging your workouts in your notes app?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540857811912560640/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540857811912560640",
       "video_urn": "urn:li:video:D4E10AQHXP_92wUzA9g"
     }
   },
   "calls": {
-    "count": 54,
+    "count": 55,
     "day": "2026-12-21"
   },
   "issues": {},
