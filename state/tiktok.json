@@ -357,43 +357,18 @@
       "video_id": "6b204d723c1f90b510ccb112"
     },
     "song-2026-12-21-ad": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-21T17:15:52.914820+00:00",
       "marker": "hw-tt-song-2026-12-21-ad-A",
       "music": {
         "sound": null
       },
+      "post_id": "6b295ecd4cf23466b9f558f8",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Still logging workouts in your notes app? 😅 Every set in a tap, how-to steps for every move, progress charts and every past workout on one calendar. Free app, search Humiwell 📲 #gymtok #workoutlog #gymnotes #progressiveoverload #fyp",
-        "externalId": "hw-tt-song-2026-12-21-ad-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-song-2026-12-21-ad/2026-12-21_launch-notes-app-ad.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "scheduledFor": "2026-12-21T19:15:00Z",
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-21T19:15:00Z",
-      "status": "posting",
-      "variant": "A"
+      "status": "scheduled",
+      "variant": "A",
+      "video_id": "6b295ecd4cf23466b9f558f8"
     }
   },
   "issues": {}
