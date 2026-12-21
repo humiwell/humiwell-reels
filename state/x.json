@@ -399,33 +399,18 @@
       "video_id": "6b204d963c1f90b510ccb16f"
     },
     "song-2026-12-21-ad": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-21T18:16:14.783330+00:00",
       "marker": "hw-x-song-2026-12-21-ad-A",
       "music": {
         "mode": "none"
       },
+      "post_id": "6b296cff7ebbc8242361c813",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Still logging workouts in your notes app? Humiwell saves every set in a tap, shows how to do every move and charts your progress. Free, search Humiwell. #gym #fitness\n\nFree tools: link in bio",
-        "externalId": "hw-x-song-2026-12-21-ad-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797876988880_dfc446d6d00dd91e_song-2026-12-21-ad_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-21T19:15:00Z"
-      },
       "scheduled_for": "2026-12-21T19:15:00Z",
-      "status": "posting",
-      "variant": "A"
+      "status": "scheduled",
+      "variant": "A",
+      "video_id": "6b296cff7ebbc8242361c813"
     }
   },
   "blocked": null,
