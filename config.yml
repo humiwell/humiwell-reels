@@ -351,17 +351,17 @@ x:
   podcast:      {enabled: true, start_date: "2026-12-11", slot: "11:45", pick: A, music: bed, bed_volume: 0.18, track: "linkedin/01-humiwell-new-light.mp3"}
 
 # Pinterest robot (pinterest/, .github/workflows/pinterest.yml, docs/PINTEREST.md): video Pins through Pinterest's
-# own API v5 (free). Waiting on: the Humiwell business account, the developer app, then Standard access.
+# own API v5 (free). Live from 21 Dec 2026 on Trial access (Pins only visible to the account until Standard access).
 pinterest:
   enabled: true
   # true = practice mode: shows what it WOULD pin, uploads nothing. The sandbox is always practice (no video Pins there).
-  dry_run: true
+  dry_run: false
   # Live API since 21 Dec 2026 (Trial access: Pins are only visible to the account until Standard access is approved).
   api_base: "https://api.pinterest.com/v5"
   # Empty = the day of the first live run (no backfill).
-  start_date: ""
+  start_date: "2026-12-21"
   # board_id wins; else the board called board_name (found once and remembered). `boards --create` prints the id.
-  board_id: ""
+  board_id: "221661681599147116"
   board_name: "Healthy habits"
   max_posts_per_day: 2
   max_age_days: 5          # 5 so the B-roll fallback at trial + fallback_after_days (5) can still post
