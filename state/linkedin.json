@@ -983,6 +983,20 @@
       "video_id": "urn:li:ugcPost:7540722045899182080",
       "video_urn": "urn:li:video:D4E10AQGcrTIvGQ7dhA"
     },
+    "pod-2026-12-10": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-21T14:01:18.644448+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Manifestation and the yellow cars",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQEkHfqAwcpcvw"
+    },
     "pod-2026-12-11": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T01:01:00.405445+00:00",
@@ -1190,7 +1204,7 @@
     }
   },
   "calls": {
-    "count": 29,
+    "count": 39,
     "day": "2026-12-21"
   },
   "issues": {},
