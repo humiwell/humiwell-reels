@@ -2819,6 +2819,33 @@
         }
       }
     },
+    "2026-12-21": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "G",
+        "A",
+        "B",
+        "F"
+      ],
+      "reel": "eating-out-christmas",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "G": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -3065,6 +3092,21 @@
           "posted_at": "2026-12-18T11:45:52.192420+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-21": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "humaira-snapping-at-your-family-b-vitamins-and-irr",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
