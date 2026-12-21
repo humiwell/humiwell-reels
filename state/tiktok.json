@@ -372,7 +372,7 @@
       "post_id": "6b295ecd4cf23466b9f558f8",
       "reason": "version A (set in config)",
       "scheduled_for": "2026-12-21T19:15:00Z",
-      "status": "scheduled",
+      "status": "publishing",
       "variant": "A",
       "video_id": "6b295ecd4cf23466b9f558f8"
     }
