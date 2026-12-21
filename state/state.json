@@ -3160,7 +3160,10 @@
       }
     },
     "song-2026-12-21": {
-      "audio": null,
+      "audio": {
+        "id": null,
+        "note": "own sound (song reel), no track added"
+      },
       "kind": "song",
       "order": [
         "A"
@@ -3169,7 +3172,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17901564849683021",
+          "status": "container"
         }
       }
     },
