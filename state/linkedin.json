@@ -536,10 +536,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540688000712609792",
+      "posted_at": "2026-12-21T08:01:34.139038+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "6 habits couples get wrong together",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540688000712609792/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7540688000712609792",
       "video_urn": "urn:li:video:D4E10AQFG83er8prH_A"
     },
     "2026-12-10": {
@@ -1139,7 +1143,7 @@
     }
   },
   "calls": {
-    "count": 6,
+    "count": 7,
     "day": "2026-12-21"
   },
   "issues": {},
