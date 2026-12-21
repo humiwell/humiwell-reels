@@ -1,44 +1,113 @@
 {
-  "generated_at": "2026-12-21T06:46:02+00:00",
+  "generated_at": "2026-12-21T16:16:57+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 883,
-    "follows_count": 15,
-    "media_count": 173,
+    "followers_count": 884,
+    "follows_count": 13,
+    "media_count": 175,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-20T00:00:00+00:00",
     "until": "2026-12-21T00:00:00+00:00",
-    "reach": 6869,
-    "views": 12193,
-    "profile_views": 25,
-    "accounts_engaged": 78,
-    "total_interactions": 85,
+    "reach": 7001,
+    "views": 12550,
+    "profile_views": 27,
+    "accounts_engaged": 80,
+    "total_interactions": 87,
     "follows_and_unfollows": {
       "total": null,
-      "follows": null,
-      "unfollows": null,
-      "net": null
+      "follows": 12,
+      "unfollows": 1,
+      "net": 11
     }
   },
-  "follows_1d": null,
+  "follows_1d": 11,
   "account_28d": {
     "since": "2026-11-23T00:00:00+00:00",
     "until": "2026-12-21T00:00:00+00:00",
     "reach": 148186,
-    "views": 300279,
-    "profile_views": 534,
+    "views": 300638,
+    "profile_views": 536,
     "accounts_engaged": 1495,
-    "total_interactions": 2803,
+    "total_interactions": 2805,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 171,
-      "unfollows": 30,
-      "net": 141
+      "follows": 183,
+      "unfollows": 31,
+      "net": 152
     }
   },
   "media": [
+    {
+      "id": "18118650899154849",
+      "caption": "Most of us arrive at Christmas Day already exhausted, then wonder why we can't enjoy it.\n\nThe cost doesn't help. MoneySuperMarket estimates ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhNe6bFInpX/",
+      "timestamp": "2026-12-21T12:31:27+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1421,
+        "reach": 871,
+        "saved": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8878,
+        "follows": null
+      },
+      "insights_at": "2026-12-21T16:16:57+00:00"
+    },
+    {
+      "id": "18220169776362427",
+      "caption": "Comment SUPPS to check what you actually need 💊\n\nSnapping at your family over the smallest things?\n\nYour brain needs vitamin B6 to make GABA",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhNZyHduIy5/",
+      "timestamp": "2026-12-21T11:47:08+0000",
+      "like_count": 15,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 211,
+        "reach": 153,
+        "saved": 0,
+        "shares": 0,
+        "likes": 15,
+        "comments": 0,
+        "total_interactions": 15,
+        "ig_reels_avg_watch_time": 6990,
+        "follows": null
+      },
+      "insights_at": "2026-12-21T16:16:57+00:00"
+    },
+    {
+      "id": "17973309771236430",
+      "caption": "Most of us arrive at Christmas Day already exhausted, then wonder why we can't enjoy it.\n\nThe cost doesn't help. MoneySuperMarket estimates ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhNAA65RJwc/",
+      "timestamp": "2026-12-21T08:01:31+0000",
+      "like_count": 5,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1536,
+        "reach": 937,
+        "saved": 2,
+        "shares": 2,
+        "likes": 5,
+        "comments": 0,
+        "total_interactions": 9,
+        "ig_reels_avg_watch_time": 10377,
+        "follows": null
+      },
+      "insights_at": "2026-12-21T16:16:57+00:00"
+    },
     {
       "id": "17927889132223162",
       "caption": "Comment TRIO for your free herbal trio guide: shilajit, ashwagandha and black seed, where each one comes from and how people have taken them",
@@ -46,7 +115,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhLzzm-MhIr/",
       "timestamp": "2026-12-20T20:55:59+0000",
-      "like_count": 29,
+      "like_count": 35,
       "comments_count": 0,
       "is_trial": false,
       "insights": {
@@ -69,7 +138,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhLxDThx2Y7/",
       "timestamp": "2026-12-20T20:31:32+0000",
-      "like_count": 2,
+      "like_count": 4,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -115,7 +184,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhK6HzgB9Nh/",
       "timestamp": "2026-12-20T12:31:31+0000",
-      "like_count": 8,
+      "like_count": 11,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -276,7 +345,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhGnj6nBW28/",
       "timestamp": "2026-12-18T20:32:43+0000",
-      "like_count": 6,
+      "like_count": 7,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -345,7 +414,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhFrYr4hpPx/",
       "timestamp": "2026-12-18T11:47:02+0000",
-      "like_count": 11,
+      "like_count": 13,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -460,7 +529,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhDGlnevUc-/",
       "timestamp": "2026-12-17T11:47:01+0000",
-      "like_count": 46,
+      "like_count": 48,
       "comments_count": 8,
       "is_trial": true,
       "insights": {
@@ -552,7 +621,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhAm9cUNU0d/",
       "timestamp": "2026-12-16T12:32:10+0000",
-      "like_count": 85,
+      "like_count": 86,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -575,7 +644,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhAh5n9BQfb/",
       "timestamp": "2026-12-16T11:47:45+0000",
-      "like_count": 16,
+      "like_count": 18,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
@@ -690,7 +759,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg99HKgME4H/",
       "timestamp": "2026-12-15T11:48:00+0000",
-      "like_count": 15,
+      "like_count": 17,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
@@ -759,7 +828,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg8J7y-M0OR/",
       "timestamp": "2026-12-14T19:01:50+0000",
-      "like_count": 22,
+      "like_count": 23,
       "comments_count": 4,
       "is_trial": false,
       "insights": {
@@ -782,7 +851,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg78Pr3IRrt/",
       "timestamp": "2026-12-14T17:01:26+0000",
-      "like_count": 28,
+      "like_count": 29,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -828,7 +897,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg7YUiJt0kQ/",
       "timestamp": "2026-12-14T11:48:06+0000",
-      "like_count": 17,
+      "like_count": 19,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -874,7 +943,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/Dg5viowBFYZ/",
       "timestamp": "2026-12-13T20:32:03+0000",
-      "like_count": 122,
+      "like_count": 124,
       "comments_count": 6,
       "is_trial": true,
       "insights": {
@@ -886,75 +955,6 @@
         "comments": 6,
         "total_interactions": 173,
         "ig_reels_avg_watch_time": 17357,
-        "follows": null
-      },
-      "insights_at": "2026-12-21T06:46:02+00:00"
-    },
-    {
-      "id": "17984286144133455",
-      "caption": "Comment PROTEIN for your free protein calculator 🥚\n\nEveryone in their 20s is drinking protein shakes. The people who might need more protein",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dg5Xc6DTKnU/",
-      "timestamp": "2026-12-13T17:01:28+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 176,
-        "reach": 129,
-        "saved": 0,
-        "shares": 1,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 5879,
-        "follows": null
-      },
-      "insights_at": "2026-12-21T06:46:02+00:00"
-    },
-    {
-      "id": "18117669587622485",
-      "caption": "Would you like a nutrition plan written around the food you already eat?\n\nWe now offer personal nutrition plans, written by Humaira Shah, ou",
-      "media_type": "CAROUSEL_ALBUM",
-      "media_product_type": "FEED",
-      "permalink": "https://www.instagram.com/p/Dg5NNzcgIyo/",
-      "timestamp": "2026-12-13T15:31:30+0000",
-      "like_count": 17,
-      "comments_count": 4,
-      "is_trial": false,
-      "insights": {
-        "views": 675,
-        "reach": 283,
-        "saved": 0,
-        "shares": 3,
-        "likes": 17,
-        "comments": 4,
-        "total_interactions": 24,
-        "ig_reels_avg_watch_time": null,
-        "follows": 0
-      },
-      "insights_at": "2026-12-21T06:46:02+00:00"
-    },
-    {
-      "id": "18120350822033534",
-      "caption": "Comment GLOW for your free look-less-tired picks ✨\n\nThe most expensive thing in most bathroom cabinets is doing the least work.\n\nI've bought",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dg44kZcBlOl/",
-      "timestamp": "2026-12-13T12:31:37+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 155,
-        "reach": 115,
-        "saved": 1,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6250,
         "follows": null
       },
       "insights_at": "2026-12-21T06:46:02+00:00"
@@ -970,35 +970,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1724757909231222",
-      "title": "Avengers: Doomsday Theme",
-      "artist": "Vagda Music",
-      "type": "music",
-      "duration_ms": 88739,
-      "ads_eligible": false
-    },
-    {
-      "id": "1504185981592554",
-      "title": "The End Of The World (From “Avengers: Doomsday”)",
-      "artist": "SIENNA SPIRO",
-      "type": "music",
-      "duration_ms": 171493,
-      "ads_eligible": false
-    },
-    {
       "id": "4222440554715903",
       "title": "Christmas Cheer",
       "artist": "Mandy Madison",
       "type": "music",
       "duration_ms": 207120,
-      "ads_eligible": false
-    },
-    {
-      "id": "1459906625770261",
-      "title": "Christmas Wrapping",
-      "artist": "The Waitresses",
-      "type": "music",
-      "duration_ms": 324733,
       "ads_eligible": false
     },
     {
@@ -1010,11 +986,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1048131670701688",
-      "title": "All Caps",
-      "artist": "Madlib, MF Doom",
+      "id": "1724757909231222",
+      "title": "Avengers: Doomsday Theme",
+      "artist": "Vagda Music",
       "type": "music",
-      "duration_ms": 130479,
+      "duration_ms": 88739,
       "ads_eligible": false
     },
     {
@@ -1026,43 +1002,19 @@
       "ads_eligible": false
     },
     {
+      "id": "1504185981592554",
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "artist": "SIENNA SPIRO",
+      "type": "music",
+      "duration_ms": 171493,
+      "ads_eligible": false
+    },
+    {
       "id": "9232213250155726",
       "title": "Turn The Lights Off (Album Version)",
       "artist": "KATO, Jon",
       "type": "music",
       "duration_ms": 177386,
-      "ads_eligible": false
-    },
-    {
-      "id": "2058998797514397",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "type": "music",
-      "duration_ms": 262960,
-      "ads_eligible": false
-    },
-    {
-      "id": "153895496555595",
-      "title": "All Caps (Instrumental)",
-      "artist": "MF Doom, Madlib",
-      "type": "music",
-      "duration_ms": 131680,
-      "ads_eligible": false
-    },
-    {
-      "id": "1646008616992122",
-      "title": "Best Mistake X tell me what you want",
-      "artist": "NovaX, Sevven",
-      "type": "music",
-      "duration_ms": 155067,
-      "ads_eligible": false
-    },
-    {
-      "id": "1984441422514692",
-      "title": "GIVE IT ALL",
-      "artist": "BigXthaPlug",
-      "type": "music",
-      "duration_ms": 120000,
       "ads_eligible": false
     },
     {
@@ -1074,19 +1026,27 @@
       "ads_eligible": false
     },
     {
-      "id": "2403619383769725",
-      "title": "Desert Chant (from \"Dune: Part Three\")",
-      "artist": "Timothée Chalamet, Hans Zimmer",
+      "id": "1459906625770261",
+      "title": "Christmas Wrapping",
+      "artist": "The Waitresses",
       "type": "music",
-      "duration_ms": 153999,
+      "duration_ms": 324733,
       "ads_eligible": false
     },
     {
-      "id": "239679380301358",
-      "title": "Trap Queen",
-      "artist": "Fetty Wap",
+      "id": "2058998797514397",
+      "title": "Last Christmas",
+      "artist": "Wham!",
       "type": "music",
-      "duration_ms": 222093,
+      "duration_ms": 262960,
+      "ads_eligible": false
+    },
+    {
+      "id": "1646008616992122",
+      "title": "Best Mistake X tell me what you want",
+      "artist": "NovaX, Sevven",
+      "type": "music",
+      "duration_ms": 155067,
       "ads_eligible": false
     },
     {
@@ -1098,43 +1058,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1058207179355751",
-      "title": "Avengers Doomsday Theme (Extended Version)",
-      "artist": "Ayhan Music",
+      "id": "2073839156128914",
+      "title": "Atlantis (Sped Up Version)",
+      "artist": "Seafret, sped up + slowed",
       "type": "music",
-      "duration_ms": 345000,
-      "ads_eligible": false
-    },
-    {
-      "id": "29351448924484620",
-      "title": "Nenchaadiye (From \"Prempaatta\")",
-      "artist": "Ankit Menon, Suhail Koya, Nihal Sadiq",
-      "type": "music",
-      "duration_ms": 170636,
-      "ads_eligible": false
-    },
-    {
-      "id": "570825619948363",
-      "title": "FourFiveSeconds",
-      "artist": "Rihanna, Kanye West, Paul McCartney",
-      "type": "music",
-      "duration_ms": 188238,
-      "ads_eligible": false
-    },
-    {
-      "id": "536748444537069",
-      "title": "Doomsday (feat. Pebbles The Invisible Girl)",
-      "artist": "MF DOOM",
-      "type": "music",
-      "duration_ms": 298053,
-      "ads_eligible": false
-    },
-    {
-      "id": "2103329370496195",
-      "title": "XMAS",
-      "artist": "Kylie Minogue",
-      "type": "music",
-      "duration_ms": 195956,
+      "duration_ms": 212443,
       "ads_eligible": false
     },
     {
@@ -1146,11 +1074,43 @@
       "ads_eligible": false
     },
     {
-      "id": "560024674458451",
-      "title": "Sparkle & Shine",
-      "artist": "Nativity! Cast",
+      "id": "1048131670701688",
+      "title": "All Caps",
+      "artist": "Madlib, MF Doom",
       "type": "music",
-      "duration_ms": 143733,
+      "duration_ms": 130479,
+      "ads_eligible": false
+    },
+    {
+      "id": "153895496555595",
+      "title": "All Caps (Instrumental)",
+      "artist": "MF Doom, Madlib",
+      "type": "music",
+      "duration_ms": 131680,
+      "ads_eligible": false
+    },
+    {
+      "id": "1984441422514692",
+      "title": "GIVE IT ALL",
+      "artist": "BigXthaPlug",
+      "type": "music",
+      "duration_ms": 120000,
+      "ads_eligible": false
+    },
+    {
+      "id": "239679380301358",
+      "title": "Trap Queen",
+      "artist": "Fetty Wap",
+      "type": "music",
+      "duration_ms": 222093,
+      "ads_eligible": false
+    },
+    {
+      "id": "2403619383769725",
+      "title": "Desert Chant (from \"Dune: Part Three\")",
+      "artist": "Timothée Chalamet, Hans Zimmer",
+      "type": "music",
+      "duration_ms": 153999,
       "ads_eligible": false
     },
     {
@@ -1159,6 +1119,46 @@
       "artist": "Tabitha Meeks, Ryan Corn",
       "type": "music",
       "duration_ms": 111711,
+      "ads_eligible": false
+    },
+    {
+      "id": "536748444537069",
+      "title": "Doomsday (feat. Pebbles The Invisible Girl)",
+      "artist": "MF DOOM",
+      "type": "music",
+      "duration_ms": 298053,
+      "ads_eligible": false
+    },
+    {
+      "id": "29351448924484620",
+      "title": "Nenchaadiye (From \"Prempaatta\")",
+      "artist": "Ankit Menon, Suhail Koya, Nihal Sadiq",
+      "type": "music",
+      "duration_ms": 170636,
+      "ads_eligible": false
+    },
+    {
+      "id": "1117783991074524",
+      "title": "All Dressed Up for Christmas",
+      "artist": "Wendy Vale",
+      "type": "music",
+      "duration_ms": 212440,
+      "ads_eligible": false
+    },
+    {
+      "id": "963038759730365",
+      "title": "Eyes Without a Face (Instrumental)",
+      "artist": "Comme Un Coeur",
+      "type": "music",
+      "duration_ms": 231685,
+      "ads_eligible": false
+    },
+    {
+      "id": "308100040244144",
+      "title": "Rockin' Around the Christmas Tree (feat. The Ladybugs)",
+      "artist": "Joshua Lee Turner",
+      "type": "music",
+      "duration_ms": 130240,
       "ads_eligible": false
     }
   ],
