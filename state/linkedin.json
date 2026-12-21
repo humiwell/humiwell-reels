@@ -1230,10 +1230,22 @@
       "variant": "A",
       "video_id": "urn:li:ugcPost:7538335053144035329",
       "video_urn": "urn:li:video:D4E10AQH0KYKzdto46Q"
+    },
+    "song-2026-12-21-ad": {
+      "caption_source": "manifest linkedin.caption",
+      "claimed_at": "2026-12-21T19:16:23.304062+00:00",
+      "music": {
+        "mode": "none"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Still logging your workouts in your notes app?",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQHXP_92wUzA9g"
     }
   },
   "calls": {
-    "count": 47,
+    "count": 54,
     "day": "2026-12-21"
   },
   "issues": {},
