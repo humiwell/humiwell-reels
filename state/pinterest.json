@@ -1,9 +1,28 @@
 {
-  "batches": {},
+  "batches": {
+    "pod-2026-12-21": {
+      "board_id": "221661681599147116",
+      "claimed_at": "2026-12-21T15:11:03.801198+00:00",
+      "description_source": "cleaned-up Instagram caption",
+      "link": "https://humiwell.co.uk/tools/supps/?utm_source=pinterest&utm_medium=social&utm_campaign=humiwell_reels&utm_content=pod-2026-12-21",
+      "media_id": "4141753555151682560",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Humaira: snapping at your family? B vitamins and irritability",
+      "variant": "A"
+    }
+  },
   "board": {},
-  "calls": {},
+  "calls": {
+    "count": 27,
+    "day": "2026-12-21"
+  },
   "issues": {},
-  "live_since": null,
+  "live_since": "2026-12-21",
   "token": {
     "api_base": "https://api.pinterest.com/v5",
     "expires_at": "2027-01-20T15:06:01.478246+00:00",
