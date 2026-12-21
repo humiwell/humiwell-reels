@@ -172,6 +172,36 @@
       "variant": "A",
       "video_id": "6b280a453c0eb0d0137b2e50"
     },
+    "2026-12-18": {
+      "attempts": 0,
+      "claimed_at": "2026-12-21T17:03:26.634741+00:00",
+      "marker": "hw-x-2026-12-18-H",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "request": {
+        "content": "21 December is the shortest day of the year. London gets about 7 hours 49 minutes of daylight, according to Royal Museums Greenwich, and further north gets even less.\n\n#WinterSolstice #SADAwareness\nFree tools: link in bio",
+        "externalId": "hw-x-2026-12-18-H",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1797872616149_23a9580d541b3d4a_2026-12-18_H_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "scheduledFor": "2026-12-21T18:00:00Z"
+      },
+      "scheduled_for": "2026-12-21T18:00:00Z",
+      "status": "posting",
+      "variant": "H"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
