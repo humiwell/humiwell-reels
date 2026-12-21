@@ -306,6 +306,50 @@
       "variant": "A",
       "video_id": "6b251d4f969f8c085a3fd3be"
     },
+    "pod-2026-12-21": {
+      "attempts": 0,
+      "claimed_at": "2026-12-21T11:47:28.393585+00:00",
+      "marker": "hw-tt-pod-2026-12-21-A",
+      "music": {
+        "sound": "7315740140126685185"
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "Snapping at your family over the smallest things?\n\nYour brain needs vitamin B6 to make GABA, a chemical messenger that acts like a brake on nerve activity, and vitamin B12 to keep your nervous system healthy. When you're short of certain nutrients, it can change how you feel, think and concentrate.\n\nIn the UK's National Diet and Nutrition Survey (2019 to 2023), 14% of adults aged 19 to 64 had low blood folate levels. If you're constantly irritable, mentally exhausted or just don't feel like yourself, ask your GP whether your vitamin B12, folate, iron and thyroid levels need checking. There can be several reasons behind how you feel, so give yourself a chance to understand why before you blame yourself.\n\nFree tool from this video: humiwell.co.uk/tools/supps\n\n#vitaminB12 #folate #moodandfood #nutrition #UKWellness",
+        "externalId": "hw-tt-pod-2026-12-21-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-21/2026-12-21_humaira-snapping-at-your-family-b-vitamins-and-irr.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7315740140126685185",
+            "musicSoundVolume": 12
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false,
+          "videoOriginalSoundVolume": 100
+        }
+      },
+      "scheduled_for": "2026-12-21T11:47:28.393585+00:00",
+      "status": "posting",
+      "variant": "A"
+    },
     "song-2026-12-14": {
       "attempts": 1,
       "claimed_at": "2026-12-14T20:11:25.621274+00:00",
