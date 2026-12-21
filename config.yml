@@ -359,7 +359,7 @@ pinterest:
   # Live API since 21 Dec 2026 (Trial access: Pins are only visible to the account until Standard access is approved).
   api_base: "https://api.pinterest.com/v5"
   # Empty = the day of the first live run (no backfill).
-  start_date: "2026-12-21"
+  start_date: "2026-12-18"   # B-roll: the 18 Dec winner goes at 18:00 on 21 Dec, same as YouTube/TikTok
   # board_id wins; else the board called board_name (found once and remembered). `boards --create` prints the id.
   board_id: "221661681599147116"
   board_name: "Healthy habits"
@@ -381,4 +381,4 @@ pinterest:
   broll:        {enabled: true, slot: "18:00", pick: winner, music: add}
   talking_head: {enabled: false, slot: "12:30", pick: winner, music: none}
   song:         {enabled: false, slot: "19:15", pick: A, music: none}
-  podcast:      {enabled: true, slot: "11:45", pick: A, music: bed, bed_volume: 0.18, track: "linkedin/01-humiwell-new-light.mp3"}
+  podcast:      {enabled: true, start_date: "2026-12-21", slot: "11:45", pick: A, music: bed, bed_volume: 0.18, track: "linkedin/01-humiwell-new-light.mp3"}
