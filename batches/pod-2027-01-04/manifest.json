@@ -1,0 +1,18 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "reel": "humaira-still-bloated-keep-a-food-diary-style-2",
+  "post_date": "2027-01-04",
+  "caption": "Comment GUT for your free gut diary 📓\n\nCut out gluten, switched your milk, and you're still bloated?\n\nCutting foods out at random can leave you eating less and still guessing. In the Food Standards Agency's Food and You 2 survey (Wave 11, 2025), around a quarter of people in England, Wales and Northern Ireland said they get a bad or unpleasant physical reaction after certain foods, or avoid foods because of it.\n\nTry this instead:\n• For 4 weeks, write down everything you eat and drink, the ingredients and the time\n• Note any symptoms afterwards: bloating, cramps, diarrhoea\n• Take the diary to a dietitian or nutritionist to spot the patterns\n• With their guidance, remove one suspected food for a few weeks, then bring it back slowly and see if the symptoms return\n\nYou shouldn't have to fear your next meal.\n\nSave this for your next food shop, and send it to the friend who's cut out half the supermarket.\n\n#bloating #guthealth #fooddiary #eliminationdiet #UKWellness",
+  "notion_page": "https://app.notion.com/p/43df663523bd8175aff9cc03ef28b643",
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Humaira: still bloated? keep a food diary (style 2)",
+      "file": "2027-01-04_humaira-still-bloated-keep-a-food-diary-style-2.mp4",
+      "length_s": 55.43
+    }
+  ],
+  "freebie_link": "https://humiwell.co.uk/tools/gut/"
+}
