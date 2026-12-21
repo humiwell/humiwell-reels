@@ -88,7 +88,7 @@ def main(argv=None):
     problems = []
     if (w, h) != (1080, 1920):
         problems.append(f"video is {w}x{h}, needs 1080x1920")
-    top = 180 if a.posted_by_hand else 90
+    top = 180      # up to 3 minutes, posted by the robot or by hand (raised from 90 s, 21 Dec 2026)
     if not 3 <= seconds <= top:
         problems.append(f"video is {seconds:.1f} s, it must be 3 to {top} s")
     if not has_audio:

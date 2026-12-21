@@ -28,11 +28,13 @@ def test_suffix_keys_and_dates():
         check_manifest(dict(m, key_suffix="2"), "pod-2026-12-012")
 
 
-def test_hand_posted_may_be_up_to_3_minutes_robot_reels_90_s():
+def test_every_reel_may_be_up_to_3_minutes():
+    # Raised from 90 s for robot reels on 21 Dec 2026 (Sajjad): hand-posted and robot reels both up to 180 s.
     check_manifest(hand(length=170), "pod-2026-12-01")
     m = hand(length=170); m.pop("instagram")
+    check_manifest(m, "pod-2026-12-01")
     with pytest.raises(ValueError):
-        check_manifest(m, "pod-2026-12-01")
+        check_manifest(hand(length=181), "pod-2026-12-01")
 
 
 def test_instagram_robot_never_sees_hand_posted_batches():

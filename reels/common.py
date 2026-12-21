@@ -254,7 +254,7 @@ def check_manifest(m, folder_name):
         if v["id"] in ids:
             raise ValueError(f"variant id {v['id']} used twice")
         ids.add(v["id"])
-        top = 180 if by_hand(m) else 90      # YouTube Shorts take up to 3 minutes; robot reels up to 90 s
+        top = 180      # Instagram reels and YouTube Shorts take up to 3 minutes (raised from 90 s, Sajjad 21 Dec 2026)
         if not 3 <= float(v["length_s"]) <= top:
             raise ValueError(f"variant {v['id']} length_s should be 3 to {top} seconds")
 

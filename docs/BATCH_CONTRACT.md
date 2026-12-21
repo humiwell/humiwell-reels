@@ -13,7 +13,7 @@ One release per posting day.
 |---|---|
 | Release tag | `day-YYYY-MM-DD` (the posting date, UK) |
 | File names | `YYYY-MM-DD_A.mp4` ... `YYYY-MM-DD_H.mp4` |
-| Format | MP4, H.264, 1080x1920, 23 to 60 fps, 3 to 90 s (about 10 s), under 100 MB |
+| Format | MP4, H.264, 1080x1920, 23 to 60 fps, 3 to 180 s (about 10 s), under 100 MB |
 | Sound | Silent is fine (the robot adds a track from `audio: approved_ids` from second 0) |
 
 Upload with the GitHub CLI, for example:
@@ -119,7 +119,7 @@ Same contract with these differences:
 | Manifest | add `"kind": "song"`; exactly **one** variant (id `A`); no `audio_id` or `audio_title` |
 | Release tag | `day-song-YYYY-MM-DD` |
 | File name | `YYYY-MM-DD_<song-name>.mp4` (lowercase, hyphens, no spaces) |
-| Format | MP4, H.264, 1080x1920, 30 fps, under 90 s, under 100 MB, **with the song as its own audio** |
+| Format | MP4, H.264, 1080x1920, 30 fps, under 180 s, under 100 MB, **with the song as its own audio** |
 | Audio | the robot adds **no** track and keeps the video's own sound (no `audio_configuration`) |
 | Slots | `song.slots` in config.yml (one a day, 18:30 UK) |
 | Results | a "Song results ..." scorecard issue `song.issue_days_after` (2) days after the trial date. There is no winner: share it to followers if the numbers look good |
@@ -139,14 +139,14 @@ Podcasts skip trial reels. Send each finished edit with the helper, which does s
 ```
 
 - Release tag `day-pod-<date>`, manifest `batches/pod-<date>/manifest.json`, `kind: podcast`, exactly one variant `A`.
-- File: 1080x1920, 3 to 90 s, with the voice track, under 100 MB, no music in it.
+- File: 1080x1920, 3 to 180 s (3 minutes; raised from 90 s on 21 Dec 2026), with the voice track, under 100 MB, no music in it.
 - The robot posts at 11:45 UK on the date, to the main feed, with the `podcast.audio_ids` track
   (Pearl of Wisdom) at volume 12 under the voice at 100.
 - Gate: it reads the Notion Podcasts row first. Approved or Scheduled: posts, using the caption in the page's
   Caption code block. Posted: skips (done by hand). Anything else: waits, and an issue opens. Not posted by the
   end of the date: skipped, with an issue. The YouTube Short follows within minutes (the robot starts the Shorts
   robot right after posting).
-- Already on Instagram (posted by hand)? Add `--posted-by-hand` (YouTube only, up to 180 s), `--kind song` for a
+- Already on Instagram (posted by hand)? Add `--posted-by-hand` (YouTube only), `--kind song` for a
   song, `--key-suffix -2` for a second one on the same date. Use the Instagram caption as the caption file.
 - Facebook: paused since 10 Dec 2026 (`facebook: enabled: false` in config.yml). Sajjad shares each robot reel to
   Facebook by hand from the Instagram app, so views and likes stay linked to the Instagram post.
