@@ -1158,10 +1158,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540744983654367232",
+      "posted_at": "2026-12-21T11:47:53.470103+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Humaira: snapping at your family? B vitamins and irritability",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540744983654367232/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540744983654367232",
       "video_urn": "urn:li:video:D4E10AQF-AdeAjb0vHg"
     },
     "song-2026-12-14": {
@@ -1182,7 +1186,7 @@
     }
   },
   "calls": {
-    "count": 28,
+    "count": 29,
     "day": "2026-12-21"
   },
   "issues": {},
