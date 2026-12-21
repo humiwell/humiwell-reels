@@ -2665,8 +2665,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhIVVZ9B6FK/",
         "page": "421f663523bd810bb814df0cfb10cda3",
-        "posted": true
+        "posted": true,
+        "winner": "H"
       },
       "order": [
         "A",
@@ -2675,7 +2677,7 @@
         "H"
       ],
       "reel": "shortest-day",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901147516683021",
@@ -2841,7 +2843,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd8157bd68fb6545e8db0d",
+        "posted": true
+      },
       "order": [
         "G",
         "A",
