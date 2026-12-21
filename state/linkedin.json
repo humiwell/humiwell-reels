@@ -528,6 +528,20 @@
       "video_id": "urn:li:ugcPost:7540423702174203904",
       "video_urn": "urn:li:video:D4E10AQGKB0CNp6bnBg"
     },
+    "2026-12-09": {
+      "caption_source": "cleaned-up Instagram caption",
+      "catch_up": true,
+      "claimed_at": "2026-12-21T08:01:34.139038+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "status": "posting",
+      "title": "6 habits couples get wrong together",
+      "variant": "B",
+      "video_urn": "urn:li:video:D4E10AQFG83er8prH_A"
+    },
     "2026-12-10": {
       "caption_source": "cleaned-up Instagram caption",
       "claimed_at": "2026-12-13T18:01:40.031234+00:00",
@@ -1125,7 +1139,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 6,
     "day": "2026-12-21"
   },
   "issues": {},
