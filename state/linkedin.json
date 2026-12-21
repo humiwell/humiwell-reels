@@ -991,10 +991,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540778591744335872",
+      "posted_at": "2026-12-21T14:01:18.644448+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Manifestation and the yellow cars",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540778591744335872/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540778591744335872",
       "video_urn": "urn:li:video:D4E10AQEkHfqAwcpcvw"
     },
     "pod-2026-12-11": {
@@ -1204,7 +1208,7 @@
     }
   },
   "calls": {
-    "count": 39,
+    "count": 40,
     "day": "2026-12-21"
   },
   "issues": {},
