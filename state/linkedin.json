@@ -719,6 +719,19 @@
       "video_id": "urn:li:ugcPost:7540476592335122432",
       "video_urn": "urn:li:video:D4E10AQEqvOOy1SzSQg"
     },
+    "2026-12-18": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-21T18:01:15.969657+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "The shortest day is almost here. 6 habits for it",
+      "variant": "H",
+      "video_urn": "urn:li:video:D4E10AQEXIzT3sMBhOg"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -1212,7 +1225,7 @@
     }
   },
   "calls": {
-    "count": 40,
+    "count": 46,
     "day": "2026-12-21"
   },
   "issues": {},
