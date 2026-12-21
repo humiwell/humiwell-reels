@@ -186,47 +186,18 @@
       "video_id": "6b280a21d49c6fb35d966fc9"
     },
     "2026-12-18": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-21T17:02:52.270678+00:00",
       "marker": "hw-tt-2026-12-18-H",
       "music": {
         "sound": "6860563553322027009"
       },
+      "post_id": "6b295bc100196e118dba18fc",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "21 December is the shortest day of the year. London gets about 7 hours 49 minutes of daylight, according to Royal Museums Greenwich, and further north gets even less.\n\nFrom tomorrow the days get longer, a little at a time.\n\nSAD lamps are popular, but the NHS says there isn't enough evidence for them to be offered on the NHS, although many people find them helpful. Daylight is free, so number 1 comes first.\n\nWhat's the first thing you'll do when the evenings get lighter?\n\nMore free tools: humiwell.co.uk/tools\n\n#WinterSolstice #SADAwareness #WinterHealthUK #ShortestDay #UKWellness",
-        "externalId": "hw-tt-2026-12-18-H",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-18/2026-12-18_H.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "scheduledFor": "2026-12-21T18:00:00Z",
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "6860563553322027009",
-            "musicSoundVolume": 50
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-21T18:00:00Z",
-      "status": "posting",
-      "variant": "H"
+      "status": "scheduled",
+      "variant": "H",
+      "video_id": "6b295bc100196e118dba18fc"
     },
     "pod-2026-12-11": {
       "attempts": 1,
