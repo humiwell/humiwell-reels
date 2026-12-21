@@ -58,8 +58,9 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Install ffmpeg (only when it is needed)
-        if: env.CONNECTED == 'true' || env.STEP == 'preview'
-        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+        if: (env.CONNECTED == 'true' && contains('run preview test-upload', env.STEP)) || env.STEP == 'preview'
+        timeout-minutes: 20
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg)
       - name: Pinterest robot
         env:
           BATCH: ${{ inputs.batch }}
