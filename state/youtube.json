@@ -1447,11 +1447,15 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Humaira: snapping at your family? B vitamins and irritability",
-      "variant": "A"
+      "uploaded_at": "2026-12-21T11:47:40.778702+00:00",
+      "url": "https://youtube.com/shorts/eyd13e5DbJE",
+      "variant": "A",
+      "video_id": "eyd13e5DbJE"
     },
     "song-2026-11-16": {
       "adopted": true,
