@@ -1,0 +1,29 @@
+{
+  "contract_version": 1,
+  "kind": "song",
+  "reel": "launch-ninety-seven-and-a-half",
+  "post_date": "2026-12-26",
+  "caption": "Comment APP and we'll send you the link 📲\n\nLast week you benched 95. Today, 97.5. Would you have known?\n\nWorkout is new in Humiwell. Log each set in a tap with last week's numbers beside you and watch your personal bests climb. Ready-made plans or your own routine, with how-to steps for every exercise.\n\nHungry after? The Calorie camera is in there too, with 60+ free tools. Free on iPhone and Android.\n\n#humiwell #workoutlog #personalbest #gymprogress #benchpress",
+  "notion": false,
+  "youtube": {
+    "skip": true
+  },
+  "tiktok": {
+    "skip": true
+  },
+  "x": {
+    "skip": true
+  },
+  "linkedin": {
+    "skip": true
+  },
+  "variants": [
+    {
+      "id": "A",
+      "lever": "app launch",
+      "hook": "Last week 95. Today 97.5.",
+      "file": "2026-12-26_launch-ninety-seven-and-a-half.mp4",
+      "length_s": 39.4
+    }
+  ]
+}

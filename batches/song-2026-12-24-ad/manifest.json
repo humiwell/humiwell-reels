@@ -1,0 +1,32 @@
+{
+  "contract_version": 1,
+  "kind": "song",
+  "key_suffix": "-ad",
+  "reel": "launch-without-the-guesswork-ad",
+  "post_date": "2026-12-24",
+  "instagram": "posted_by_hand",
+  "caption": "Log every set, follow how-to steps for nearly 300 exercises, watch each lift climb on its own chart, and let your goal set your calories and protein. Free in Humiwell, on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/",
+  "notion": false,
+  "youtube": {
+    "title": "Build muscle without the guesswork #shorts",
+    "description": "Log every set, follow how-to steps for nearly 300 exercises, watch each lift climb on its own chart, and let your goal set your calories and protein. Free in Humiwell, on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/"
+  },
+  "tiktok": {
+    "caption": "Build muscle without the guesswork. Nearly 300 exercises with how-to steps and a chart for every lift. Free app, search Humiwell 📲 #gymtok #buildmuscle #workoutlog #proteintracking #fyp"
+  },
+  "x": {
+    "caption": "Build muscle without the guesswork: nearly 300 exercises with how-to steps and a chart for every lift. Free in Humiwell. #gym #buildmuscle"
+  },
+  "linkedin": {
+    "caption": "Building muscle shouldn't mean guesswork. Humiwell logs every set, has how-to steps for nearly 300 exercises, charts each lift over time and sets calories and protein from your goal.\n\nWorkout and the Calorie camera are free in the Humiwell app, with 60+ tools for body and mind: https://humiwell.co.uk/app/\n\n#fitness #nutrition #wellbeing"
+  },
+  "variants": [
+    {
+      "id": "A",
+      "lever": "app launch",
+      "hook": "Build muscle without the guesswork.",
+      "file": "2026-12-24_launch-without-the-guesswork-ad.mp4",
+      "length_s": 32.25
+    }
+  ]
+}

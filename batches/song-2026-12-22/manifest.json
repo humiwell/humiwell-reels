@@ -1,0 +1,29 @@
+{
+  "contract_version": 1,
+  "kind": "song",
+  "reel": "launch-notes-app",
+  "post_date": "2026-12-22",
+  "caption": "Comment APP and we'll send you the link 📲\n\nStill logging your workouts in your notes app? Here's what you're missing:\n\n1. Every set saved in a tap, with last week's numbers beside you\n2. How to do every exercise, step by step\n3. Charts that show your progress, week by week\n4. Every past workout on one calendar\n5. Snap your meal and see the calories and protein\n\nAll free in Humiwell, with 60+ tools for body and mind. On iPhone and Android.\n\n#humiwell #gymnotes #workoutlog #progressiveoverload #gymtok",
+  "notion": false,
+  "youtube": {
+    "skip": true
+  },
+  "tiktok": {
+    "skip": true
+  },
+  "x": {
+    "skip": true
+  },
+  "linkedin": {
+    "skip": true
+  },
+  "variants": [
+    {
+      "id": "A",
+      "lever": "app launch",
+      "hook": "Still logging your workouts in your notes app?",
+      "file": "2026-12-22_launch-notes-app.mp4",
+      "length_s": 32.81
+    }
+  ]
+}

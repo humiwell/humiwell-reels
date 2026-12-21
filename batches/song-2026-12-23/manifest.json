@@ -1,0 +1,29 @@
+{
+  "contract_version": 1,
+  "kind": "song",
+  "reel": "launch-get-stronger",
+  "post_date": "2026-12-23",
+  "caption": "Comment APP and we'll send you the link 📲\n\nYour goal? Get stronger. Humiwell sets your daily protein to match.\n\nIn the gym, log every set in a tap. Not sure how to do a move? The steps are right there. At dinner, snap your plate and see what's on it. And every week, watch your graphs climb.\n\nYour workouts, your food, your goals, all in one free app with 60+ tools. On iPhone and Android.\n\n#humiwell #getstronger #highprotein #workoutlog #ukgym",
+  "notion": false,
+  "youtube": {
+    "skip": true
+  },
+  "tiktok": {
+    "skip": true
+  },
+  "x": {
+    "skip": true
+  },
+  "linkedin": {
+    "skip": true
+  },
+  "variants": [
+    {
+      "id": "A",
+      "lever": "app launch",
+      "hook": "Your goal? Get stronger.",
+      "file": "2026-12-23_launch-get-stronger.mp4",
+      "length_s": 27.5
+    }
+  ]
+}
