@@ -124,6 +124,8 @@ def test_every_real_manifest(capsys):
             for gone in ("Comment ", "Save this", "send it to", "Tag them", "link in bio"):
                 assert gone not in d, (key, gone)
         # The tools page is always linked (as the freebie line itself when the freebie IS the tools page).
-        assert "Free tools and guides: https://humiwell.co.uk/tools/" in d or "tools: https://humiwell.co.uk/tools/" in d
+        # The app launch films (reel "launch-...") link to the app instead.
+        assert ("Free tools and guides: https://humiwell.co.uk/tools/" in d or "tools: https://humiwell.co.uk/tools/" in d
+                or (str(m.get("reel", "")).startswith("launch-") and "https://humiwell.co.uk/app/" in d))
         assert d.splitlines()[-1].count("#") <= 3
         print("  " + d.replace("\n", "\n  "))

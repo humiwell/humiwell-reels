@@ -299,7 +299,7 @@ linkedin:
   org_id: "146507009"
   # Empty = the day of the first live run, so nothing older is posted (no backfill).
   start_date: ""
-  max_posts_per_day: 2
+  max_posts_per_day: 3     # 3 while the app launch films run (podcast + B-roll + launch film)
   max_age_days: 5          # 5 so the B-roll fallback at trial + fallback_after_days (5) can still post
   fallback_after_days: 5
   # LinkedIn API version (year + month). LinkedIn retires each version after about a year.
@@ -336,7 +336,7 @@ x:
   start_date: "2026-12-10"   # B-roll from the 10 Dec trial (its winner was due 13 Dec 18:00)
   username: humiwell
   account_id: "6b1e907661e263d4a2b50b5b"   # @humiwell, connected in Zernio 13 Dec 2026
-  max_posts_per_day: 2
+  max_posts_per_day: 3     # 3 while the app launch films run (podcast + B-roll + launch film)
   max_age_days: 5          # 5 so the B-roll fallback at trial + fallback_after_days (5) can still post
   fallback_after_days: 5
   max_seconds: 140

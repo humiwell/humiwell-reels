@@ -1,0 +1,32 @@
+{
+  "contract_version": 1,
+  "kind": "song",
+  "key_suffix": "-ad",
+  "reel": "launch-notes-app-ad",
+  "post_date": "2026-12-21",
+  "instagram": "posted_by_hand",
+  "caption": "Humiwell saves every set in a tap, shows you how to do every exercise, charts your progress and keeps every past workout on one calendar. Snap your meal for the calories and protein too. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/",
+  "notion": false,
+  "youtube": {
+    "title": "Still logging workouts in your notes app? #shorts",
+    "description": "Humiwell saves every set in a tap, shows you how to do every exercise, charts your progress and keeps every past workout on one calendar. Snap your meal for the calories and protein too. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/"
+  },
+  "tiktok": {
+    "caption": "Still logging workouts in your notes app? 😅 Every set in a tap, how-to steps for every move, progress charts and every past workout on one calendar. Free app, search Humiwell 📲 #gymtok #workoutlog #gymnotes #progressiveoverload #fyp"
+  },
+  "x": {
+    "caption": "Still logging workouts in your notes app? Humiwell saves every set in a tap, shows how to do every move and charts your progress. Free, search Humiwell. #gym #fitness"
+  },
+  "linkedin": {
+    "caption": "Still logging workouts in a notes app? Humiwell now saves every set in a tap, shows how to do each exercise step by step, charts progress week by week and keeps every past workout on one calendar.\n\nWorkout and the Calorie camera are free in the Humiwell app, with 60+ tools for body and mind: https://humiwell.co.uk/app/\n\n#fitness #nutrition #wellbeing"
+  },
+  "variants": [
+    {
+      "id": "A",
+      "lever": "app launch",
+      "hook": "Still logging your workouts in your notes app?",
+      "file": "2026-12-21_launch-notes-app-ad.mp4",
+      "length_s": 32.81
+    }
+  ]
+}

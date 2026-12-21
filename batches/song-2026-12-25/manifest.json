@@ -1,9 +1,9 @@
 {
   "contract_version": 1,
   "kind": "song",
-  "reel": "launch-the-plate",
+  "reel": "launch-ninety-seven-and-a-half",
   "post_date": "2026-12-25",
-  "caption": "Comment APP and we'll send you the link 📲\n\nDinner arrived in a cloud of smoke. Lovely. But how many calories were under it?\n\nSnap your meal with the Calorie camera in Humiwell and it works out the calories, protein, carbs and fat in seconds. Then log your workout set by set and watch your progress build.\n\nBoth live in the Humiwell app, with a plan shaped around what you want more of and 60+ free tools. Free on iPhone and Android.\n\n#humiwell #caloriecounter #workoutlog #gymtok #ukfitness",
+  "caption": "Comment APP and we'll send you the link 📲\n\nLast week you benched 95. Today, 97.5. Would you have known?\n\nWorkout is new in Humiwell. Log each set in a tap with last week's numbers beside you and watch your personal bests climb. Ready-made plans or your own routine, with how-to steps for every exercise.\n\nHungry after? The Calorie camera is in there too, with 60+ free tools. Free on iPhone and Android.\n\n#humiwell #workoutlog #personalbest #gymprogress #benchpress",
   "notion": false,
   "youtube": {
     "skip": true
@@ -21,9 +21,9 @@
     {
       "id": "A",
       "lever": "app launch",
-      "hook": "How many calories were under it?",
-      "file": "2026-12-25_launch-the-plate.mp4",
-      "length_s": 35.2
+      "hook": "Last week 95. Today 97.5.",
+      "file": "2026-12-25_launch-ninety-seven-and-a-half.mp4",
+      "length_s": 39.4
     }
   ]
 }

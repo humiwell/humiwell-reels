@@ -366,7 +366,10 @@ def test_every_real_caption_is_clean_professional_and_fits(key):
     low = cap.lower()
     for bad in ("link in bio", "save this", "tag a friend", "tag them", "send this to", "comment "):
         assert bad not in low, (key, bad)
-    assert "Free wellness tools: https://humiwell.co.uk/tools/" in cap
+    if (m.get("linkedin") or {}).get("caption") and str(m.get("reel", "")).startswith("launch-"):   # launch ad films link to the app
+        assert "https://humiwell.co.uk/app/" in cap
+    else:
+        assert "Free wellness tools: https://humiwell.co.uk/tools/" in cap
     last = cap.splitlines()[-1]
     if X.T.hashtags(m["caption"]):
         assert last.startswith("#") and len(last.split()) <= 3
@@ -647,7 +650,7 @@ def test_config_linkedin_block_is_valid_and_safe():
     assert settings.problems(s) == []
     assert s["dry_run"] is False and s["scopes"] == "r_organization_social w_organization_social"
     assert s["podcast"]["slot"] == "11:45" and s["broll"]["slot"] == "18:00" and s["broll"]["pick"] == "winner"
-    assert s["music"]["folder"] == "linkedin" and s["max_posts_per_day"] == 2
+    assert s["music"]["folder"] == "linkedin" and s["max_posts_per_day"] in (2, 3)   # 3 while the app launch films run
 
 
 def test_settings_problems_are_reported():

@@ -1,9 +1,9 @@
 {
   "contract_version": 1,
   "kind": "song",
-  "reel": "launch-without-the-guesswork",
+  "reel": "launch-the-plate",
   "post_date": "2026-12-24",
-  "caption": "Comment APP and we'll send you the link 📲\n\nBuild muscle without the guesswork.\n\nLog every set in a tap with last time's numbers beside you. Nearly 300 exercises, each with simple how-to steps. Watch every lift climb on its own chart and see which muscles you've trained this week. Tell Humiwell your goal and it sets your calories and protein for the day, then snap your plate and it counts them for you.\n\nWorkout and the Calorie camera, free in Humiwell with 60+ tools for body and mind. On iPhone and Android.\n\n#humiwell #buildmuscle #workoutlog #proteintracking #ukfitness",
+  "caption": "Comment APP and we'll send you the link 📲\n\nDinner arrived in a cloud of smoke. Lovely. But how many calories were under it?\n\nSnap your meal with the Calorie camera in Humiwell and it works out the calories, protein, carbs and fat in seconds. Then log your workout set by set and watch your progress build.\n\nBoth live in the Humiwell app, with a plan shaped around what you want more of and 60+ free tools. Free on iPhone and Android.\n\n#humiwell #caloriecounter #workoutlog #gymtok #ukfitness",
   "notion": false,
   "youtube": {
     "skip": true
@@ -21,9 +21,9 @@
     {
       "id": "A",
       "lever": "app launch",
-      "hook": "Build muscle without the guesswork.",
-      "file": "2026-12-24_launch-without-the-guesswork.mp4",
-      "length_s": 32.25
+      "hook": "How many calories were under it?",
+      "file": "2026-12-24_launch-the-plate.mp4",
+      "length_s": 35.2
     }
   ]
 }

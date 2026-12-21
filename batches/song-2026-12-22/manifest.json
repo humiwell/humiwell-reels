@@ -1,9 +1,9 @@
 {
   "contract_version": 1,
   "kind": "song",
-  "reel": "launch-notes-app",
+  "reel": "launch-get-stronger",
   "post_date": "2026-12-22",
-  "caption": "Comment APP and we'll send you the link 📲\n\nStill logging your workouts in your notes app? Here's what you're missing:\n\n1. Every set saved in a tap, with last week's numbers beside you\n2. How to do every exercise, step by step\n3. Charts that show your progress, week by week\n4. Every past workout on one calendar\n5. Snap your meal and see the calories and protein\n\nAll free in Humiwell, with 60+ tools for body and mind. On iPhone and Android.\n\n#humiwell #gymnotes #workoutlog #progressiveoverload #gymtok",
+  "caption": "Comment APP and we'll send you the link 📲\n\nYour goal? Get stronger. Humiwell sets your daily protein to match.\n\nIn the gym, log every set in a tap. Not sure how to do a move? The steps are right there. At dinner, snap your plate and see what's on it. And every week, watch your graphs climb.\n\nYour workouts, your food, your goals, all in one free app with 60+ tools. On iPhone and Android.\n\n#humiwell #getstronger #highprotein #workoutlog #ukgym",
   "notion": false,
   "youtube": {
     "skip": true
@@ -21,9 +21,9 @@
     {
       "id": "A",
       "lever": "app launch",
-      "hook": "Still logging your workouts in your notes app?",
-      "file": "2026-12-22_launch-notes-app.mp4",
-      "length_s": 32.81
+      "hook": "Your goal? Get stronger.",
+      "file": "2026-12-22_launch-get-stronger.mp4",
+      "length_s": 27.5
     }
   ]
 }

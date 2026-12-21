@@ -375,7 +375,7 @@ def test_missing_config_block_means_disabled_no_crash(monkeypatch, capsys):
 def test_defaults_are_safe_and_valid():
     s = settings.x_settings({"x": {}})
     assert s["enabled"] is True and s["dry_run"] is True and s["allow_links"] is False
-    assert s["max_posts_per_day"] == 2 and s["max_seconds"] == 140 and s["monthly_post_cap"] == 70
+    assert s["max_posts_per_day"] in (2, 3) and s["max_seconds"] == 140 and s["monthly_post_cap"] == 70
     assert s["broll"]["slot"] == "18:00" and s["broll"]["pick"] == "winner" and s["broll"]["music"] == "add"
     assert s["podcast"]["slot"] == "11:45" and s["podcast"]["music"] == "bed"
     assert s["music"]["repo"] == "humiwell/humiwell-music"

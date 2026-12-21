@@ -31,9 +31,11 @@ def test_every_film_makes_an_instagram_batch_and_an_ad_batch():
         assert cfile.endswith("-comment.mp4") and afile.endswith("-ad.mp4")
 
 
-def test_not_live_yet_does_nothing(monkeypatch, capsys):
+def test_not_live_yet_does_nothing(monkeypatch, capsys, tmp_path):
     monkeypatch.setattr(G, "live_version", lambda plan: "1.1.0")
     monkeypatch.setattr(sys, "argv", ["launch_gate.py"])
-    monkeypatch.setattr(G, "PLAN", G.PLAN)
+    plan = tmp_path / "plan.json"
+    plan.write_text(json.dumps(dict(PLAN, queued_from=None)), encoding="utf-8")
+    monkeypatch.setattr(G, "PLAN", plan)
     assert G.main() == 0
     assert "Not live yet" in capsys.readouterr().out

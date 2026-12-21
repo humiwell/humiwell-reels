@@ -2,31 +2,31 @@
   "contract_version": 1,
   "kind": "song",
   "key_suffix": "-ad",
-  "reel": "launch-the-plate-ad",
+  "reel": "launch-ninety-seven-and-a-half-ad",
   "post_date": "2026-12-25",
   "instagram": "posted_by_hand",
-  "caption": "Snap your meal with the Calorie camera in Humiwell and see the calories, protein, carbs and fat in seconds. Then log your workout set by set and watch your progress build. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/",
+  "caption": "Humiwell's Workout log keeps last week's numbers beside every set, so you always know what to beat. How-to steps for every exercise, and the Calorie camera for after. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/",
   "notion": false,
   "youtube": {
-    "title": "How many calories are on your plate? #shorts",
-    "description": "Snap your meal with the Calorie camera in Humiwell and see the calories, protein, carbs and fat in seconds. Then log your workout set by set and watch your progress build. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/"
+    "title": "Last week 95. Today 97.5. #shorts",
+    "description": "Humiwell's Workout log keeps last week's numbers beside every set, so you always know what to beat. How-to steps for every exercise, and the Calorie camera for after. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/"
   },
   "tiktok": {
-    "caption": "How many calories are on your plate? Snap it and Humiwell tells you the calories, protein, carbs and fat. Then log your workout set by set. Free app, search Humiwell 📲 #caloriecounter #gymtok #workoutlog #highprotein #fyp"
+    "caption": "Last week 95. Today 97.5. Would you have known? Humiwell keeps last week's numbers beside every set. Free app, search Humiwell 📲 #gymtok #personalbest #benchpress #workoutlog #fyp"
   },
   "x": {
-    "caption": "How many calories are on your plate? Snap it with Humiwell and see the calories, protein, carbs and fat in seconds. Free on iPhone and Android, search Humiwell. #calories #fitness"
+    "caption": "Last week 95. Today 97.5. Would you have known? Humiwell keeps last week's numbers beside every set. Free, search Humiwell. #gym #fitness"
   },
   "linkedin": {
-    "caption": "How many calories are on the plate? The Calorie camera in Humiwell estimates calories, protein, carbs and fat from a photo, and the new Workout log tracks every set.\n\nWorkout and the Calorie camera are free in the Humiwell app, with 60+ tools for body and mind: https://humiwell.co.uk/app/\n\n#fitness #nutrition #wellbeing"
+    "caption": "Last week 95 kg, today 97.5. Humiwell's new Workout log keeps last week's numbers beside every set, tracks personal bests and has how-to steps for every exercise.\n\nWorkout and the Calorie camera are free in the Humiwell app, with 60+ tools for body and mind: https://humiwell.co.uk/app/\n\n#fitness #nutrition #wellbeing"
   },
   "variants": [
     {
       "id": "A",
       "lever": "app launch",
-      "hook": "How many calories were under it?",
-      "file": "2026-12-25_launch-the-plate-ad.mp4",
-      "length_s": 35.2
+      "hook": "Last week 95. Today 97.5.",
+      "file": "2026-12-25_launch-ninety-seven-and-a-half-ad.mp4",
+      "length_s": 39.4
     }
   ]
 }

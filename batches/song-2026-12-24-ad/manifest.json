@@ -2,31 +2,31 @@
   "contract_version": 1,
   "kind": "song",
   "key_suffix": "-ad",
-  "reel": "launch-without-the-guesswork-ad",
+  "reel": "launch-the-plate-ad",
   "post_date": "2026-12-24",
   "instagram": "posted_by_hand",
-  "caption": "Log every set, follow how-to steps for nearly 300 exercises, watch each lift climb on its own chart, and let your goal set your calories and protein. Free in Humiwell, on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/",
+  "caption": "Snap your meal with the Calorie camera in Humiwell and see the calories, protein, carbs and fat in seconds. Then log your workout set by set and watch your progress build. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/",
   "notion": false,
   "youtube": {
-    "title": "Build muscle without the guesswork #shorts",
-    "description": "Log every set, follow how-to steps for nearly 300 exercises, watch each lift climb on its own chart, and let your goal set your calories and protein. Free in Humiwell, on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/"
+    "title": "How many calories are on your plate? #shorts",
+    "description": "Snap your meal with the Calorie camera in Humiwell and see the calories, protein, carbs and fat in seconds. Then log your workout set by set and watch your progress build. Free on iPhone and Android, with 60+ tools for body and mind.\n\nGet Humiwell free: https://humiwell.co.uk/app/"
   },
   "tiktok": {
-    "caption": "Build muscle without the guesswork. Nearly 300 exercises with how-to steps and a chart for every lift. Free app, search Humiwell 📲 #gymtok #buildmuscle #workoutlog #proteintracking #fyp"
+    "caption": "How many calories are on your plate? Snap it and Humiwell tells you the calories, protein, carbs and fat. Then log your workout set by set. Free app, search Humiwell 📲 #caloriecounter #gymtok #workoutlog #highprotein #fyp"
   },
   "x": {
-    "caption": "Build muscle without the guesswork: nearly 300 exercises with how-to steps and a chart for every lift. Free in Humiwell. #gym #buildmuscle"
+    "caption": "How many calories are on your plate? Snap it with Humiwell and see the calories, protein, carbs and fat in seconds. Free on iPhone and Android, search Humiwell. #calories #fitness"
   },
   "linkedin": {
-    "caption": "Building muscle shouldn't mean guesswork. Humiwell logs every set, has how-to steps for nearly 300 exercises, charts each lift over time and sets calories and protein from your goal.\n\nWorkout and the Calorie camera are free in the Humiwell app, with 60+ tools for body and mind: https://humiwell.co.uk/app/\n\n#fitness #nutrition #wellbeing"
+    "caption": "How many calories are on the plate? The Calorie camera in Humiwell estimates calories, protein, carbs and fat from a photo, and the new Workout log tracks every set.\n\nWorkout and the Calorie camera are free in the Humiwell app, with 60+ tools for body and mind: https://humiwell.co.uk/app/\n\n#fitness #nutrition #wellbeing"
   },
   "variants": [
     {
       "id": "A",
       "lever": "app launch",
-      "hook": "Build muscle without the guesswork.",
-      "file": "2026-12-24_launch-without-the-guesswork-ad.mp4",
-      "length_s": 32.25
+      "hook": "How many calories were under it?",
+      "file": "2026-12-24_launch-the-plate-ad.mp4",
+      "length_s": 35.2
     }
   ]
 }
