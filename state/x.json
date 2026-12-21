@@ -341,34 +341,21 @@
       "video_id": "6b2843c563e215bfbb9f7d14"
     },
     "pod-2026-12-21": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-21T11:47:50.893482+00:00",
       "marker": "hw-x-pod-2026-12-21-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b29121908028daec3fc96df",
+      "posted_at": "2026-12-21T11:48:52.276Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Snapping at your family over the smallest things?\n\nYour brain needs vitamin B6 to make GABA, a chemical messenger that acts like a brake on nerve activity, and vitamin B12 to keep your nervous system healthy.\n\n#vitaminB12 #folate\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-21-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797853718872_0dde837616c20027_pod-2026-12-21_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-21T11:47:50.893482+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2134979409815708138",
+      "variant": "A",
+      "video_id": "6b29121908028daec3fc96df"
     },
     "song-2026-12-14": {
       "attempts": 1,
