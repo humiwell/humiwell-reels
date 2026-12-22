@@ -1497,11 +1497,16 @@
         "mode": "add",
         "track": "02-the-swan-the-soundlings.mp3"
       },
+      "notion": {
+        "link": "https://youtube.com/shorts/wtcuXH4hMgA",
+        "page": "43cf663523bd8138ac56ce57dfe2bfb1"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "You’re safe. It’s just thoughts. #shorts",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-22T00:04:05.650000+00:00",
       "url": "https://youtube.com/shorts/wtcuXH4hMgA",
       "variant": "A",
