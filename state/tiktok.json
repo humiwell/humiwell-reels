@@ -393,6 +393,45 @@
       "url": "https://www.tiktok.com/@humiwell/video/7721838179677949223",
       "variant": "A",
       "video_id": "6b295ecd4cf23466b9f558f8"
+    },
+    "song-2026-12-22-bramble": {
+      "attempts": 0,
+      "claimed_at": "2026-12-22T11:30:36.123876+00:00",
+      "marker": "hw-tt-song-2026-12-22-bramble-A",
+      "music": {
+        "sound": null
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "Meet Bramble. He's a hedgehog and he's already better at switching off than I am.\n\nDo two breaths with him. I'll wait.\n\n(He opened his eyes after one breath. In his defence, there was a butterfly on his nose. I've got no excuse.)\n\nSave this for when your day gets a bit much, or send it to someone who's having one of those weeks.\n\n#boxbreathing #breathewithme #hedgehog #slowdown #humiwell",
+        "externalId": "hw-tt-song-2026-12-22-bramble-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-song-2026-12-22-bramble/2026-12-22_bramble-breathing.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false
+        }
+      },
+      "scheduled_for": "2026-12-22T11:30:36.123876+00:00",
+      "status": "posting",
+      "variant": "A"
     }
   },
   "issues": {}
