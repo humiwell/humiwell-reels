@@ -146,3 +146,14 @@ def test_manifest_can_skip_youtube(cfg, y, tmp_path):
     m["youtube"] = {"skip": True}
     d = pick.decide(cfg, y, f"song-{T}", m, ig(A="posted"), None, at("2026-12-12T20:00"), tmp_path)
     assert d.status == "skip" and "skip" in d.reason
+
+
+def test_manifest_slot_overrides_the_lane_slot_for_that_reel_only(cfg, y, tmp_path):
+    m = dict(song(), instagram="posted_by_hand", slot="11:30")   # Bramble, 22 Dec 2026: sent out straight away
+    d = pick.decide(cfg, y, f"song-{T}-x", m, None, None, at("2026-12-12T11:20"), tmp_path)
+    assert d.status == "waiting" and d.due_at == at("2026-12-12T11:30")
+    d = pick.decide(cfg, y, f"song-{T}-x", m, None, None, at("2026-12-12T11:31"), tmp_path)
+    assert d.status == "due"
+    d = pick.decide(cfg, y, f"song-{T}-y", dict(song(), instagram="posted_by_hand"), None, None,
+                    at("2026-12-12T11:31"), tmp_path)
+    assert d.status == "waiting"   # no "slot": the lane's own 19:15

@@ -99,7 +99,8 @@ def decide(cfg, y, key, manifest, ig_day, rec, now, root=ROOT):
     posted = posted_ids(manifest, ig_day)
     ids = [v["id"] for v in manifest.get("variants", [])]
     pick = str(L.get("pick", "winner"))
-    hhmm = L.get("slot", "18:00")
+    # A manifest may carry its own "slot" (HH:MM UK) for one reel, e.g. a hand-posted reel sent out now.
+    hhmm = str(manifest.get("slot") or L.get("slot", "18:00"))
     if pick != "winner":
         d.variant = pick
         d.due_at = slot_at(cfg, trial, hhmm)
