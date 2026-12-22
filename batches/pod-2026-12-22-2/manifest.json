@@ -1,0 +1,59 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "key_suffix": "-2",
+  "reel": "progress-post",
+  "post_date": "2026-12-22",
+  "instagram": "posted_by_hand",
+  "caption": "To everyone working quietly towards something they deeply believe in, especially on the days when it feels like nothing is changing:\n\nYou’ve come further than you realise. Every small effort, every difficult day you pushed through, and every time you chose to show up counts.\n\nOne day, you’ll look back and see how much those seemingly insignificant steps added up to.\n\nKeep going. Your efforts are not going unnoticed. 🤍\n\n#keepgoing #progress #motivation #UKWellness",
+  "youtube": {
+    "title": "Today's progress felt like this. This year's looks like this. #shorts",
+    "description": "To everyone working quietly towards something they deeply believe in, especially on the days when it feels like nothing is changing:\n\nYou’ve come further than you realise. Every small effort, every difficult day you pushed through, and every time you chose to show up counts.\n\nOne day, you’ll look back and see how much those seemingly insignificant steps added up to.\n\nKeep going. Your efforts are not going unnoticed. 🤍\n\nFollow Humiwell for calm, simple wellbeing.\n\n#keepgoing #motivation #progress",
+    "music_override": {
+      "music": "add",
+      "track": "03-snowfall-asher-fulero.mp3"
+    }
+  },
+  "tiktok": {
+    "caption": "To everyone working quietly towards something they deeply believe in, especially on the days when it feels like nothing is changing:\n\nYou’ve come further than you realise. Every small effort, every difficult day you pushed through, and every time you chose to show up counts.\n\nOne day, you’ll look back and see how much those seemingly insignificant steps added up to.\n\nKeep going. Your efforts are not going unnoticed. 🤍 #keepgoing #motivation #progress #selfgrowth #fyp",
+    "music_override": {
+      "sounds": [
+        "7437199130570967057"
+      ],
+      "sound_volume": 70,
+      "voice_volume": 0
+    }
+  },
+  "x": {
+    "caption": "To everyone working quietly towards something they believe in: you've come further than you realise. Every small step and every day you showed up counts. Keep going 🤍 #KeepGoing #Motivation",
+    "music_override": {
+      "music": "add",
+      "track": "linkedin/01-humiwell-new-light.mp3"
+    }
+  },
+  "linkedin": {
+    "caption": "To everyone working quietly towards something they deeply believe in, especially on the days when it feels like nothing is changing:\n\nYou’ve come further than you realise. Every small effort, every difficult day you pushed through, and every time you chose to show up counts.\n\nOne day, you’ll look back and see how much those seemingly insignificant steps added up to.\n\nKeep going. Your efforts are not going unnoticed.\n\n#consistency #progress #wellbeing",
+    "music_override": {
+      "music": "add",
+      "track": "linkedin/01-humiwell-new-light.mp3"
+    }
+  },
+  "pinterest": {
+    "title": "Today's progress vs this year's progress",
+    "music_override": {
+      "music": "add",
+      "track": "linkedin/01-humiwell-new-light.mp3"
+    }
+  },
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "Today's progress felt like this.",
+      "file": "2026-12-22_progress-post.mp4",
+      "length_s": 12.0
+    }
+  ],
+  "tools_link": false,
+  "notion_page": "https://www.notion.so/43ef663523bd81f1af23fb911d8e9f33"
+}
