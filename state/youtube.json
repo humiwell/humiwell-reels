@@ -1489,6 +1489,20 @@
       "variant": "A",
       "video_id": "eyd13e5DbJE"
     },
+    "pod-2026-12-21-2": {
+      "attempts": 1,
+      "claimed_at": "2026-12-22T00:04:05.650000+00:00",
+      "marker": "hw-pod-2026-12-21-2-A",
+      "music": {
+        "mode": "add",
+        "track": "02-the-swan-the-soundlings.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "You’re safe. It’s just thoughts. #shorts",
+      "variant": "A"
+    },
     "song-2026-11-16": {
       "adopted": true,
       "attempts": 1,
