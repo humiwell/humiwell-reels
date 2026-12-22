@@ -134,7 +134,8 @@ parable:
   # Test reel > audio-shortlist with a search). Sajjad picks it. Add more ids to rotate them by date.
   # The robot NEVER posts a parable without one of these ids and never falls back to trending audio:
   # while this list is empty it posts nothing and opens an issue saying so.
-  audio_ids: []
+  # Pearl of Wisdom (Lyle Workman), the podcast track, picked by Sajjad for parables on 22 Dec 2026.
+  audio_ids: ["373762533071591"]
   # Quiet under the voice (1 to 100), and the narration at full volume.
   audio_volume: 12
   video_volume: 100

@@ -80,7 +80,7 @@ def test_lane_settings_from_config():
     cfg = load_config()
     L = lane(cfg, "parable")
     assert L["enabled"] is False                       # built switched off
-    assert L["slots"] == ["19:30"] and L["audio_ids"] == []
+    assert L["slots"] == ["19:30"] and L["audio_ids"] == ["373762533071591"]   # Pearl of Wisdom
     assert L["audio_volume"] == 12 and L["video_volume"] == 100
     assert L["feed"] and L["needs_approval"] and L["strict_audio"] and L["audio"]
     n = cfg["notion"]["parable"]
