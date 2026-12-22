@@ -1274,15 +1274,19 @@
       "music": {
         "mode": "none"
       },
+      "post_urn": "urn:li:ugcPost:7541103189241131009",
+      "posted_at": "2026-12-22T11:31:14.502886+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Meet Bramble",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541103189241131009/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7541103189241131009",
       "video_urn": "urn:li:video:D4E10AQGnb2eoBqh89g"
     }
   },
   "calls": {
-    "count": 31,
+    "count": 32,
     "day": "2026-12-22"
   },
   "issues": {},
