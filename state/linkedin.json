@@ -1222,10 +1222,14 @@
         "mode": "add",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7540930329994407936",
+      "posted_at": "2026-12-22T00:04:12.089982+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "You're safe. It's just thoughts",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540930329994407936/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7540930329994407936",
       "video_urn": "urn:li:video:D4E10AQH5_20XdnDgVg"
     },
     "song-2026-12-14": {
@@ -1262,7 +1266,7 @@
     }
   },
   "calls": {
-    "count": 13,
+    "count": 14,
     "day": "2026-12-22"
   },
   "issues": {},
