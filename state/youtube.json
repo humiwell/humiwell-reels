@@ -1802,11 +1802,17 @@
       "music": {
         "mode": "none"
       },
+      "notion": {
+        "link_error": "0 rows dated 2026-12-22, so the robot can't tell which one is song-2026-12-22-bramble",
+        "link_for": "https://youtube.com/shorts/qprFrr18zIU",
+        "link_tries": 1
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Breathe with Bramble the hedgehog #shorts",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-22T11:30:55.337568+00:00",
       "url": "https://youtube.com/shorts/qprFrr18zIU",
       "variant": "A",
