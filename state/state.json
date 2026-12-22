@@ -3197,9 +3197,22 @@
       }
     },
     "pod-2026-12-22": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment THOUGHTS for your free thought check: a short guided page that helps you put a harsh thought on trial and find a fairer one.\n\n\"I always mess things up.\" Would that verdict hold up in court? \u2696\ufe0f\n\nOne missed deadline can turn into a sentence that follows you home. Instead of accepting it, try a simple evidence check: write the thought down, make the case for it with what actually happened, then give the defence a turn with the examples that don't fit.\n\nThe idea comes from cognitive restructuring, a well-known CBT technique. Psychiatrist Dr Irismar Reis de Oliveira published a formal courtroom version, the Trial-Based Thought Record, in 2008 (Revista Brasileira de Psiquiatria).\n\nSave this for the next time one mistake starts to feel like who you are, and send it to someone who is too hard on themselves.\n\n#Overthinking #SelfTalk #MentalHealthTips #Mindset #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/thoughts/",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "43df663523bd815f917cf209e1ad4634"
+      },
       "order": [
         "A"
       ],
@@ -3207,7 +3220,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17901645246683021",
+          "status": "container"
         }
       }
     },
