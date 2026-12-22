@@ -1521,11 +1521,17 @@
         "mode": "add",
         "track": "03-snowfall-asher-fulero.mp3"
       },
+      "notion": {
+        "link_error": "2 rows dated 2026-12-22, so the robot can't tell which one is pod-2026-12-22-2",
+        "link_for": "https://youtube.com/shorts/63Sx__X0gC0",
+        "link_tries": 1
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Today's progress felt like this. This year's looks like this. #shorts",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-22T11:46:10.944023+00:00",
       "url": "https://youtube.com/shorts/63Sx__X0gC0",
       "variant": "A",
@@ -1823,7 +1829,7 @@
       "notion": {
         "link_error": "0 rows dated 2026-12-22, so the robot can't tell which one is song-2026-12-22-bramble",
         "link_for": "https://youtube.com/shorts/qprFrr18zIU",
-        "link_tries": 2
+        "link_tries": 3
       },
       "privacy": "public",
       "privacy_requested": "public",
