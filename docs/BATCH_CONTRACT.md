@@ -151,6 +151,9 @@ Podcasts skip trial reels. Send each finished edit with the helper, which does s
 - A silent hand-posted reel (no voice, e.g. "Just thoughts", pod-2026-12-21-2): send it as a podcast and give each platform block a `music_override` (keys `music`, `track`, `bed_volume`, `sounds`, `sound_volume`, `voice_volume`), e.g. `"youtube": {"music_override": {"music": "add", "track": "02-the-swan-the-soundlings.mp3"}}`, `"tiktok": {"music_override": {"sounds": ["<Commercial Music Library id>"], "sound_volume": 70, "voice_volume": 0}}`. Give the MP4 a silent audio track so the checks pass.
 - Facebook: paused since 10 Dec 2026 (`facebook: enabled: false` in config.yml). Sajjad shares each robot reel to
   Facebook by hand from the Instagram app, so views and likes stay linked to the Instagram post.
+- Send one reel at its own time (for example straight away): add `"slot": "HH:MM"` (UK time) to its manifest.
+  Only that reel moves; the YouTube, TikTok, X, LinkedIn and Pinterest robots all follow it. Bramble, 22 Dec 2026,
+  used `"slot": "11:30"`, then the four robots were started by hand (`gh workflow run "TikTok robot"` etc.).
 - Test: Test reel, step `pod-post`, video_url `pod-<date>`, confirm `POST` publishes it once outside the robot.
 
 ## 2c. Post one version now (outside the slots)
