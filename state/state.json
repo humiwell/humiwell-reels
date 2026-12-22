@@ -2880,6 +2880,33 @@
         }
       }
     },
+    "2026-12-22": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "A",
+        "B",
+        "F",
+        "D"
+      ],
+      "reel": "christmas-full-house",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "D": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -3164,6 +3191,21 @@
         }
       }
     },
+    "pod-2026-12-22": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "sajjad-put-that-thought-on-trial-style-2",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        }
+      }
+    },
     "song-2026-12-21": {
       "audio": {
         "id": null,
@@ -3183,6 +3225,20 @@
           "posted_at": "2026-12-21T18:30:53.519948+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "song-2026-12-22": {
+      "audio": null,
+      "kind": "song",
+      "order": [
+        "A"
+      ],
+      "reel": "launch-get-stronger",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
