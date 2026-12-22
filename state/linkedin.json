@@ -1267,10 +1267,22 @@
       "variant": "A",
       "video_id": "urn:li:ugcPost:7540857811912560640",
       "video_urn": "urn:li:video:D4E10AQHXP_92wUzA9g"
+    },
+    "song-2026-12-22-bramble": {
+      "caption_source": "manifest linkedin.caption",
+      "claimed_at": "2026-12-22T11:31:14.502886+00:00",
+      "music": {
+        "mode": "none"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Meet Bramble",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGnb2eoBqh89g"
     }
   },
   "calls": {
-    "count": 14,
+    "count": 31,
     "day": "2026-12-22"
   },
   "issues": {},
