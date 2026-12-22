@@ -2726,8 +2726,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhI0UuSBHU4/",
         "page": "421f663523bd81958fecded8eb3ec4c2",
-        "posted": true
+        "posted": true,
+        "winner": "B"
       },
       "order": [
         "B",
@@ -2736,7 +2738,7 @@
         "A"
       ],
       "reel": "christmas-gut",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901403221683021",
@@ -2902,7 +2904,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd810d990cfbcfe266b087",
+        "posted": true
+      },
       "order": [
         "A",
         "B",
