@@ -404,34 +404,21 @@
       "video_id": "6b29be9082fc3a931dad8d00"
     },
     "pod-2026-12-22": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-22T11:49:00.221895+00:00",
       "marker": "hw-x-pod-2026-12-22-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b2a63d7f8dc3f6650d92ac5",
+      "posted_at": "2026-12-22T11:49:59.040Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "\"I always mess things up.\" Would that verdict hold up in court?\n\nOne missed deadline can turn into a sentence that follows you home.\n\n#Overthinking #SelfTalk\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-22-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797940179955_9a582e6cba3c3787_pod-2026-12-22_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-22T11:49:00.221895+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2135342078141857830",
+      "variant": "A",
+      "video_id": "6b2a63d7f8dc3f6650d92ac5"
     },
     "pod-2026-12-22-2": {
       "attempts": 1,
