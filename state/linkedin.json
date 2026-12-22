@@ -1243,10 +1243,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7541107654841114624",
+      "posted_at": "2026-12-22T11:48:59.276421+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Sajjad: put that thought on trial (style 2)",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541107654841114624/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7541107654841114624",
       "video_urn": "urn:li:video:D4E10AQG368df_r75BA"
     },
     "pod-2026-12-22-2": {
@@ -1320,7 +1324,7 @@
     }
   },
   "calls": {
-    "count": 48,
+    "count": 49,
     "day": "2026-12-22"
   },
   "issues": {},
