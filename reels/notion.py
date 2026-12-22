@@ -320,6 +320,8 @@ def write_link(client, cfg, key, prop, url, mem, ig_state=None, manifests=None, 
     Never raises: Notion must never stop a robot from posting."""
     if client is None or not url:
         return "off"
+    if ((manifests or {}).get(key) or {}).get("notion") is False:
+        return "off"            # "notion": false = no row of its own; never write into another batch's row
     if mem.get("link") == url or (mem.get("done") and "link" not in mem):
         return "done"           # "done" without "link": written by the Shorts robot before 13 Dec 2026
     if mem.get("link_skipped") == url:

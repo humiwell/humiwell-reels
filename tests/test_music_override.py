@@ -16,3 +16,16 @@ def test_override_only_music_keys_and_only_its_platform():
     assert out["slot"] == "11:45"          # not a music key: ignored
     assert L["sound_volume"] == 12          # lane settings untouched
     assert with_music_override(L, m, "x") is L
+
+
+def test_notion_false_never_writes_a_link():
+    from reels.notion import write_link
+
+    class Boom:
+        def __getattr__(self, name):
+            raise AssertionError("Notion must not be called")
+
+    mem = {}
+    out = write_link(Boom(), {}, "pod-2026-12-21-2", "TikTok", "https://x.test/1", mem,
+                     manifests={"pod-2026-12-21-2": {"notion": False}})
+    assert out == "off" and mem == {}
