@@ -892,6 +892,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
+      "results_done": true,
       "status": "uploaded",
       "title": "Your skin doesn't need 10 steps this winter. 7 simple habits",
       "upload_status": "processed",
