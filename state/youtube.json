@@ -1513,6 +1513,20 @@
       "variant": "A",
       "video_id": "wtcuXH4hMgA"
     },
+    "pod-2026-12-22": {
+      "attempts": 1,
+      "claimed_at": "2026-12-22T11:48:45.370308+00:00",
+      "marker": "hw-pod-2026-12-22-A",
+      "music": {
+        "mode": "bed",
+        "track": "06-akatsuki-rising-the-mini-vandals.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Sajjad: put that thought on trial (style 2)",
+      "variant": "A"
+    },
     "pod-2026-12-22-2": {
       "attempts": 1,
       "claimed_at": "2026-12-22T11:46:10.944023+00:00",
@@ -1522,16 +1536,16 @@
         "track": "03-snowfall-asher-fulero.mp3"
       },
       "notion": {
-        "link_error": "2 rows dated 2026-12-22, so the robot can't tell which one is pod-2026-12-22-2",
-        "link_for": "https://youtube.com/shorts/63Sx__X0gC0",
-        "link_tries": 1
+        "link": "https://youtube.com/shorts/63Sx__X0gC0",
+        "page": "43ef663523bd81f1af23fb911d8e9f33"
       },
       "privacy": "public",
       "privacy_requested": "public",
+      "processed": true,
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Today's progress felt like this. This year's looks like this. #shorts",
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "uploaded_at": "2026-12-22T11:46:10.944023+00:00",
       "url": "https://youtube.com/shorts/63Sx__X0gC0",
       "variant": "A",
