@@ -1521,11 +1521,15 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Sajjad: put that thought on trial (style 2)",
-      "variant": "A"
+      "uploaded_at": "2026-12-22T11:48:45.370308+00:00",
+      "url": "https://youtube.com/shorts/zSpPWI2jCDs",
+      "variant": "A",
+      "video_id": "zSpPWI2jCDs"
     },
     "pod-2026-12-22-2": {
       "attempts": 1,
