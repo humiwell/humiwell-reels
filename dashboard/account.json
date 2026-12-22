@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T00:12:06+00:00",
+  "generated_at": "2026-12-22T06:46:01+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 895,
+    "followers_count": 897,
     "follows_count": 14,
     "media_count": 177,
     "username": "humiwell"
@@ -10,11 +10,11 @@
   "account_day": {
     "since": "2026-12-21T00:00:00+00:00",
     "until": "2026-12-22T00:00:00+00:00",
-    "reach": 6364,
-    "views": 10922,
-    "profile_views": 32,
-    "accounts_engaged": 71,
-    "total_interactions": 295,
+    "reach": 8013,
+    "views": 14378,
+    "profile_views": 34,
+    "accounts_engaged": 92,
+    "total_interactions": 330,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -26,11 +26,11 @@
   "account_28d": {
     "since": "2026-11-24T00:00:00+00:00",
     "until": "2026-12-22T00:00:00+00:00",
-    "reach": 150126,
-    "views": 308636,
-    "profile_views": 546,
-    "accounts_engaged": 1528,
-    "total_interactions": 3012,
+    "reach": 151311,
+    "views": 312092,
+    "profile_views": 548,
+    "accounts_engaged": 1545,
+    "total_interactions": 3047,
     "follows_and_unfollows": {
       "total": null,
       "follows": 182,
@@ -46,7 +46,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhOtCZYMCKG/",
       "timestamp": "2026-12-21T23:56:28+0000",
-      "like_count": 6,
+      "like_count": 17,
       "comments_count": 0,
       "is_trial": false,
       "insights": {
@@ -142,17 +142,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1421,
-        "reach": 871,
+        "views": 1687,
+        "reach": 1115,
         "saved": 0,
         "shares": 0,
         "likes": 1,
         "comments": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 8878,
+        "ig_reels_avg_watch_time": 9234,
         "follows": null
       },
-      "insights_at": "2026-12-21T16:16:57+00:00"
+      "insights_at": "2026-12-22T06:46:01+00:00"
     },
     {
       "id": "18220169776362427",
@@ -165,17 +165,17 @@
       "comments_count": 2,
       "is_trial": true,
       "insights": {
-        "views": 211,
-        "reach": 153,
+        "views": 239,
+        "reach": 171,
         "saved": 0,
         "shares": 0,
-        "likes": 15,
-        "comments": 0,
-        "total_interactions": 15,
-        "ig_reels_avg_watch_time": 6990,
+        "likes": 20,
+        "comments": 2,
+        "total_interactions": 22,
+        "ig_reels_avg_watch_time": 7026,
         "follows": null
       },
-      "insights_at": "2026-12-21T16:16:57+00:00"
+      "insights_at": "2026-12-22T06:46:01+00:00"
     },
     {
       "id": "17973309771236430",
@@ -184,21 +184,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhNAA65RJwc/",
       "timestamp": "2026-12-21T08:01:31+0000",
-      "like_count": 23,
+      "like_count": 34,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1536,
-        "reach": 937,
-        "saved": 2,
+        "views": 9099,
+        "reach": 4463,
+        "saved": 12,
         "shares": 2,
-        "likes": 5,
+        "likes": 34,
         "comments": 0,
-        "total_interactions": 9,
-        "ig_reels_avg_watch_time": 10377,
+        "total_interactions": 48,
+        "ig_reels_avg_watch_time": 17096,
         "follows": null
       },
-      "insights_at": "2026-12-21T16:16:57+00:00"
+      "insights_at": "2026-12-22T06:46:01+00:00"
     },
     {
       "id": "17927889132223162",
@@ -207,7 +207,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhLzzm-MhIr/",
       "timestamp": "2026-12-20T20:55:59+0000",
-      "like_count": 39,
+      "like_count": 40,
       "comments_count": 2,
       "is_trial": false,
       "insights": {
@@ -299,7 +299,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhKbQHCvm9e/",
       "timestamp": "2026-12-20T08:01:58+0000",
-      "like_count": 4,
+      "like_count": 5,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
