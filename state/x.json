@@ -411,6 +411,10 @@
         "mode": "add",
         "track": "01-humiwell-new-light.mp3"
       },
+      "notion": {
+        "link": "https://twitter.com/i/web/status/2135341009714245669",
+        "page": "43ef663523bd81f1af23fb911d8e9f33"
+      },
       "post_id": "6b2a5fd5b16f90dab40f818a",
       "posted_at": "2026-12-22T11:45:44.317Z",
       "reason": "version A (set in config)",
