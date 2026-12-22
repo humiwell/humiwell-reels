@@ -17,7 +17,7 @@ import subprocess
 from datetime import datetime
 from pathlib import Path
 
-from reels.common import key_date, local_tz, open_issue, video_url
+from reels.common import key_date, local_tz, open_issue, video_url, with_music_override
 from reels.results import issue_due
 from shorts import pick
 from shorts.media import ffmpeg_bin, pick_track
@@ -177,7 +177,7 @@ class Robot:
             self.log("The Pinterest call limit for today is used up. Pinning waits until tomorrow.")
             return None
         for d in due:
-            L = lane_settings(self.s, d.kind)
+            L = with_music_override(lane_settings(self.s, d.kind), self.manifests.get(d.key), "pinterest")
             mode = L.get("music", "none")
             track = None
             if mode != "none":

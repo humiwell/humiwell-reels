@@ -88,6 +88,18 @@ def batch_key(m):
     return PREFIXES.get(batch_kind(m), "") + m["post_date"] + str(m.get("key_suffix", ""))
 
 
+MUSIC_OVERRIDE_KEYS = ("music", "track", "bed_volume", "sounds", "sound_volume", "voice_volume")
+
+
+def with_music_override(L, manifest, platform):
+    """The lane settings with this one batch's own music, if its manifest has
+    "<platform>": {"music_override": {...}} (music, track, bed_volume, sounds, sound_volume, voice_volume).
+    For a one-off reel whose sound differs from its lane, e.g. a silent reel sent as a podcast."""
+    o = (((manifest or {}).get(platform) or {}).get("music_override")) or {}
+    extra = {k: v for k, v in o.items() if k in MUSIC_OVERRIDE_KEYS}
+    return {**L, **extra} if extra else L
+
+
 BY_HAND = "posted_by_hand"
 
 

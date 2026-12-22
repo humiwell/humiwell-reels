@@ -19,7 +19,7 @@ use) and the robot attaches one with musicSoundInfo. B-roll is silent, so it nev
 import re
 from datetime import date, datetime, timedelta
 
-from reels.common import key_date, key_kind, local_tz, open_issue, video_url
+from reels.common import key_date, key_kind, local_tz, open_issue, video_url, with_music_override
 from shorts import pick
 from shorts import text as T
 
@@ -258,7 +258,7 @@ class Robot:
             self.log(f"Already {self.posts_today()} TikTok posts today (max_posts_per_day). Waiting until tomorrow.")
             return None
         for d in due:
-            L = lane_settings(self.t, d.kind)
+            L = with_music_override(lane_settings(self.t, d.kind), self.manifests.get(d.key), "tiktok")
             rec = self.state["batches"].get(d.key) or {}
             sound = None
             if L.get("music", "none") == "sound":

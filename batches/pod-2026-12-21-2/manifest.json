@@ -1,0 +1,57 @@
+{
+  "contract_version": 1,
+  "kind": "podcast",
+  "key_suffix": "-2",
+  "reel": "just-thoughts",
+  "post_date": "2026-12-21",
+  "instagram": "posted_by_hand",
+  "caption": "I sat under this tree to clear my head. About a minute in, my brain reminded me about the rent and an email I still haven't replied to 🌳\n\nThoughts will keep turning up, and you don't have to deal with each one the moment it arrives. Notice it and let it burn out on its own. Most of them were never emergencies anyway.\n\nFollow @humiwell if wellness is your thing.\n\n#meditation #overthinking #mindfulness #UKWellness",
+  "notion": false,
+  "youtube": {
+    "title": "You’re safe. It’s just thoughts. #shorts",
+    "description": "I sat under this tree to clear my head. About a minute in, my brain reminded me about the rent and an email I still haven't replied to 🌳\n\nThoughts will keep turning up, and you don't have to deal with each one the moment it arrives. Notice it and let it burn out on its own. Most of them were never emergencies anyway.\n\nFollow Humiwell if wellness is your thing.\n\n#meditation #overthinking #mindfulness #UKWellness",
+    "music_override": {
+      "music": "add",
+      "track": "02-the-swan-the-soundlings.mp3"
+    }
+  },
+  "tiktok": {
+    "caption": "I sat under this tree to clear my head. About a minute in, my brain reminded me about the rent and an email I still haven't replied to 🌳 Notice the thought and let it burn out on its own. Most of them were never emergencies anyway. Follow @humiwell if wellness is your thing. #meditation #overthinking #mindfulness #mentalhealth #fyp",
+    "music_override": {
+      "sounds": [
+        "7122520992454281217"
+      ],
+      "sound_volume": 70,
+      "voice_volume": 0
+    }
+  },
+  "x": {
+    "caption": "I sat under this tree to clear my head, and within a minute my brain brought up the rent. Most thoughts were never emergencies anyway. #meditation #mindfulness",
+    "music_override": {
+      "music": "add",
+      "track": "linkedin/01-humiwell-new-light.mp3"
+    }
+  },
+  "linkedin": {
+    "caption": "I sat under this tree to clear my head, and within about a minute my mind had moved on to the rent and an email I still haven't answered.\n\nThoughts will keep turning up, and you don't have to deal with each one the moment it arrives. You can notice it and let it pass. Most of them were never emergencies anyway.\n\nFollow Humiwell if wellbeing is your thing.\n\n#mindfulness #wellbeing #mentalhealth",
+    "music_override": {
+      "music": "add",
+      "track": "linkedin/01-humiwell-new-light.mp3"
+    }
+  },
+  "pinterest": {
+    "music_override": {
+      "music": "add",
+      "track": "linkedin/01-humiwell-new-light.mp3"
+    }
+  },
+  "variants": [
+    {
+      "id": "A",
+      "lever": "podcast",
+      "hook": "You're safe. It's just thoughts.",
+      "file": "2026-12-21_just-thoughts.mp4",
+      "length_s": 10.5
+    }
+  ]
+}

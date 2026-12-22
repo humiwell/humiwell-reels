@@ -19,7 +19,7 @@ tried again until someone runs `python -m x resume`.
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from reels.common import key_date, local_tz, open_issue, video_url
+from reels.common import key_date, local_tz, open_issue, video_url, with_music_override
 from shorts import pick
 from shorts.media import pick_track
 
@@ -275,7 +275,7 @@ class Robot:
             self.persist()
             return None
         for d in due:
-            L = lane_settings(self.s, d.kind)
+            L = with_music_override(lane_settings(self.s, d.kind), self.manifests.get(d.key), "x")
             secs, limit = self.seconds(d), int(self.s.get("max_seconds", 140))
             if secs is not None and secs > limit:
                 self._too_long(d, VideoTooLong(secs, limit))

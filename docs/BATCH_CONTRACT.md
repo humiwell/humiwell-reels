@@ -148,6 +148,7 @@ Podcasts skip trial reels. Send each finished edit with the helper, which does s
   robot right after posting).
 - Already on Instagram (posted by hand)? Add `--posted-by-hand` (YouTube only), `--kind song` for a
   song, `--key-suffix -2` for a second one on the same date. Use the Instagram caption as the caption file.
+- A silent hand-posted reel (no voice, e.g. "Just thoughts", pod-2026-12-21-2): send it as a podcast and give each platform block a `music_override` (keys `music`, `track`, `bed_volume`, `sounds`, `sound_volume`, `voice_volume`), e.g. `"youtube": {"music_override": {"music": "add", "track": "02-the-swan-the-soundlings.mp3"}}`, `"tiktok": {"music_override": {"sounds": ["<Commercial Music Library id>"], "sound_volume": 70, "voice_volume": 0}}`. Give the MP4 a silent audio track so the checks pass.
 - Facebook: paused since 10 Dec 2026 (`facebook: enabled: false` in config.yml). Sajjad shares each robot reel to
   Facebook by hand from the Instagram app, so views and likes stay linked to the Instagram post.
 - Test: Test reel, step `pod-post`, video_url `pod-<date>`, confirm `POST` publishes it once outside the robot.

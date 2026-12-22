@@ -15,7 +15,7 @@ linkedin: daily_call_limit (80, under the Development tier's 100 a day).
 from datetime import datetime
 from pathlib import Path
 
-from reels.common import key_date, local_tz, open_issue, video_url
+from reels.common import key_date, local_tz, open_issue, video_url, with_music_override
 from reels.results import issue_due
 from shorts import pick
 from shorts.media import pick_track
@@ -165,7 +165,7 @@ class Robot:
             self.log("The LinkedIn call limit for today is used up. Posting waits until tomorrow.")
             return None
         for d in due:
-            L = lane_settings(self.s, d.kind)
+            L = with_music_override(lane_settings(self.s, d.kind), self.manifests.get(d.key), "linkedin")
             mode = L.get("music", "none")
             track = None
             if mode != "none":
@@ -265,7 +265,7 @@ class Robot:
             self.log(f"Catch-up: {len(due)} older video(s) still to post. Not now: {why}.")
             return None
         for d in due:
-            L = lane_settings(self.s, d.kind)
+            L = with_music_override(lane_settings(self.s, d.kind), self.manifests.get(d.key), "linkedin")
             mode, track = L.get("music", "none"), None
             if mode != "none":
                 track = self._track(d.key, self.state["batches"].get(d.key) or {}, L)

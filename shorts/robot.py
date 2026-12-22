@@ -17,7 +17,7 @@ import json
 from datetime import datetime, time, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from reels.common import key_kind, local_tz, open_issue, video_url
+from reels.common import key_kind, local_tz, open_issue, video_url, with_music_override
 
 from . import pick, store, text
 from .media import pick_track
@@ -250,7 +250,7 @@ class Robot:
             self.log(f"Already {self.uploads_today()} uploads today (max_uploads_per_day). Waiting until tomorrow.")
             return None
         for d in due:
-            L = lane_settings(self.y, d.kind)
+            L = with_music_override(lane_settings(self.y, d.kind), self.manifests.get(d.key), "youtube")
             mode = L.get("music", "none")
             track = None
             if mode != "none":
