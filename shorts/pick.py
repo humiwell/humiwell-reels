@@ -14,13 +14,14 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from reels.common import ROOT, batch_kind, by_hand, key_date, local_tz
+from reels.common import INSTAGRAM_ONLY_KINDS, ROOT, batch_kind, by_hand, key_date, local_tz
 from reels.results import issue_due
 
 from .settings import lane_settings
 
-KIND_ORDER = {"broll": 0, "talking-head": 1, "song": 2, "podcast": 3}
-LANE_NAMES = {"broll": "B-roll", "talking-head": "talking head", "song": "song", "podcast": "podcast"}
+KIND_ORDER = {"broll": 0, "talking-head": 1, "song": 2, "podcast": 3, "parable": 4}
+LANE_NAMES = {"broll": "B-roll", "talking-head": "talking head", "song": "song", "podcast": "podcast",
+              "parable": "parable"}
 
 
 @dataclass
@@ -82,6 +83,10 @@ def decide(cfg, y, key, manifest, ig_day, rec, now, root=ROOT):
         return d
     if rec.get("status") == "failed":
         d.status, d.reason = "failed", "gave up after 3 tries (see the issue). Delete its entry in state/youtube.json to try again"
+        return d
+    if kind in INSTAGRAM_ONLY_KINDS:
+        # Parables stay on Instagram for now: YouTube, TikTok, LinkedIn, X and Pinterest all decide here.
+        d.status, d.reason = "skip", f"{d.lane}s are Instagram only for now"
         return d
     if ((manifest.get("youtube") or {}).get("skip")):
         d.status, d.reason = "skip", "the manifest says \"youtube\": {\"skip\": true}"

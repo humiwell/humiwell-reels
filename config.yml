@@ -119,6 +119,28 @@ podcast:
   # true = only post when the Notion row says Approved.
   needs_approval: true
 
+# Parable reels (batches/par-YYYY-MM-DD/, from 22 Dec 2026): animated wisdom stories told by one narrator, about
+# 80-89 s, two a week. They work exactly like podcasts: ONE version on its Notion date, straight to the main feed
+# (not a trial reel), only if its row in the Parables database says Approved (or Scheduled), with the caption
+# written on that Notion page, and the row is set to Posted afterwards. Instagram only for now: YouTube, TikTok,
+# LinkedIn, X, Pinterest and Facebook leave parables alone. Send a parable with tools/send_parable.py.
+parable:
+  # THE OFF SWITCH. false = the robot never posts a parable (any parable batches just wait, nothing is reported).
+  # Change to true only once Sajjad has approved the lane AND put a track id in audio_ids below.
+  enabled: false
+  # Posting time, UK time.
+  slots: ["19:30"]
+  # The calm track that plays quietly under the narration: Instagram track ids (the robot's own ids, from
+  # Test reel > audio-shortlist with a search). Sajjad picks it. Add more ids to rotate them by date.
+  # The robot NEVER posts a parable without one of these ids and never falls back to trending audio:
+  # while this list is empty it posts nothing and opens an issue saying so.
+  audio_ids: []
+  # Quiet under the voice (1 to 100), and the narration at full volume.
+  audio_volume: 12
+  video_volume: 100
+  # true = only post when the Notion row says Approved.
+  needs_approval: true
+
 results:
   # The winner issue opens at this UK time, this many days after the trial date
   # (trial on 12 Nov -> issue on 15 Nov at 17:00), using whatever data exists by then.
@@ -150,6 +172,9 @@ notion:
     days_after_trial: 0
   podcast:
     data_source: "421f6635-23bd-81ba-90b6-000bf292bde7"   # Podcasts
+    days_after_trial: 0
+  parable:
+    data_source: "43ef6635-23bd-81e8-81f4-000b940b3bd1"   # Parables (title property "Story")
     days_after_trial: 0
 
 # Facebook Page: after Instagram posts a batch in these lanes, the robot posts the same video and caption to the

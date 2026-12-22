@@ -20,13 +20,14 @@ from datetime import date, timedelta
 import requests
 
 from . import results
-from .common import key_date, key_kind, open_issue
+from .common import FEED_KINDS, key_date, key_kind, open_issue
 
 API = "https://api.notion.com/v1"
 VERSION = "2025-09-03"
 # When a date has more than one row, these statuses mark the one the robot is posting.
 LIVE_STATUSES = ("Approved", "Scheduled", "Posted", "Hooks approved")
-LANE_KEYS = {"broll": "broll", "talking-head": "talking_head", "song": "song", "podcast": "podcast"}
+LANE_KEYS = {"broll": "broll", "talking-head": "talking_head", "song": "song", "podcast": "podcast",
+             "parable": "parable"}
 
 
 class NotionError(Exception):
@@ -107,7 +108,7 @@ def _plain(block):
 
 
 def page_caption(client, page_id):
-    """The Instagram caption written on a podcast page: the first code block under a "Caption" heading."""
+    """The Instagram caption written on a podcast or parable page: the first code block under a "Caption" heading."""
     seen_heading = False
     for b in client.blocks(page_id):
         t = b.get("type", "")
@@ -203,7 +204,7 @@ def check(cfg, manifests, client=None, log=print):
             if keys:
                 pid = find_row(client, lane_cfg, keys[0], manifests.get(keys[0]))
                 log(f"  next day {keys[0]} -> row {pid}")
-                if kind == "podcast":
+                if kind in FEED_KINDS:
                     cap = page_caption(client, pid)
                     log(f"  status {_status_of(client.page(pid))!r}; caption on the page: "
                         + (f"{len(cap)} characters, starts {cap.splitlines()[0][:60]!r}" if cap else "NONE FOUND"))
@@ -278,7 +279,7 @@ def run(cfg, state, manifests, client=None, log=print):
 # ---- post links (every lane) ----------------------------------------------------
 LINK_MAX_TRIES = 12             # a link Notion keeps refusing is tried this many runs, then left alone
 INSTAGRAM_PROP = "Instagram"
-INSTAGRAM_KINDS = ("broll", "podcast")
+INSTAGRAM_KINDS = ("broll", "podcast", "parable")
 
 
 def set_url(client, page_id, prop, url):
@@ -378,7 +379,7 @@ def instagram_link(key, day):
     B-roll day once its results are written (the same link as "Winner link"). None until there is one."""
     variants = day.get("variants") or {}
     posted = {v: r.get("permalink") for v, r in variants.items() if r.get("status") == "posted" and r.get("permalink")}
-    if key_kind(key) == "podcast" or (len(variants) == 1 and posted):
+    if key_kind(key) in FEED_KINDS or (len(variants) == 1 and posted):
         return next(iter(posted.values()), None)
     if not day.get("results_done"):
         return None
@@ -389,7 +390,7 @@ def instagram_link(key, day):
 
 
 def instagram_links(cfg, state, manifests, client, dry=False, log=print):
-    """The Instagram robot's part: the "Instagram" link on every podcast and B-roll row it can find."""
+    """The Instagram robot's part: the "Instagram" link on every podcast, parable and B-roll row it can find."""
     counts = {}
     for key, day in sorted(state.get("days", {}).items()):
         if key_kind(key) not in INSTAGRAM_KINDS:

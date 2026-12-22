@@ -72,11 +72,21 @@ REQUIRED_VARIANT_KEYS = ("id", "lever", "hook", "file", "length_s")
 #   podcast       batches/pod-YYYY-MM-DD/    podcast reels (from 10 Dec 2026): one version, straight to the
 #                                            main feed (not a trial) with a quiet track under the voice,
 #                                            and only if its Notion row says Approved
-KINDS = ("broll", "talking-head", "song", "podcast")
+#   parable       batches/par-YYYY-MM-DD/    parable reels (from 22 Dec 2026): an animated wisdom story with one
+#                                            narrator. Works exactly like a podcast (one version, main feed, quiet
+#                                            track, Notion approval) but has its own slot, track and Notion database
+KINDS = ("broll", "talking-head", "song", "podcast", "parable")
 TH_PREFIX = "th-"
 SONG_PREFIX = "song-"
 POD_PREFIX = "pod-"
-PREFIXES = {"broll": "", "talking-head": TH_PREFIX, "song": SONG_PREFIX, "podcast": POD_PREFIX}
+PAR_PREFIX = "par-"
+PREFIXES = {"broll": "", "talking-head": TH_PREFIX, "song": SONG_PREFIX, "podcast": POD_PREFIX,
+            "parable": PAR_PREFIX}
+# "Feed lanes": one version that goes straight to the main feed (not a trial reel), only with a track from the
+# lane's own audio_ids, and only when its Notion row says Approved. No winner issue (nothing to compare).
+FEED_KINDS = ("podcast", "parable")
+# Kinds the other platforms (YouTube, TikTok, LinkedIn, X, Pinterest, Facebook) do not copy yet.
+INSTAGRAM_ONLY_KINDS = ("parable",)
 
 
 def batch_kind(m):
@@ -118,12 +128,14 @@ def key_kind(key):
         return "song"
     if key.startswith(POD_PREFIX):
         return "podcast"
+    if key.startswith(PAR_PREFIX):
+        return "parable"
     return "talking-head" if key.startswith(TH_PREFIX) else "broll"
 
 
 def key_date(key):
     """The trial date of a batch key: 'song-2026-11-16', 'th-2026-11-16' and '2026-11-16' all give '2026-11-16'."""
-    for prefix in (SONG_PREFIX, TH_PREFIX, POD_PREFIX):
+    for prefix in (SONG_PREFIX, TH_PREFIX, POD_PREFIX, PAR_PREFIX):
         if key.startswith(prefix):
             return key[len(prefix):][:10]
     return key[:10]
@@ -150,18 +162,10 @@ def lane(cfg, kind):
                 "issue_days_after": int(so.get("issue_days_after", 2)),
                 "audio": False}
     if kind == "podcast":
-        po = cfg.get("podcast") or {}
-        return {"enabled": po.get("enabled", True),
-                "slots": po.get("slots", ["11:45"]),
-                "audio_volume": int(po.get("audio_volume", 12)),
-                "video_volume": int(po.get("video_volume", 100)),
-                "issue_days_after": int(po.get("issue_days_after", 2)),
-                "audio": True,
-                # Straight to the main feed, not a trial reel.
-                "feed": True,
-                # The only tracks a podcast may use (Instagram's own ids), rotated by date.
-                "audio_ids": [str(x) for x in (po.get("audio_ids") or []) if str(x).strip()],
-                "needs_approval": po.get("needs_approval", True)}
+        return _feed_lane(cfg.get("podcast") or {}, enabled=True, slots=["11:45"])
+    if kind == "parable":
+        # Off unless config.yml says parable: enabled: true. It never posts without one of its own tracks.
+        return dict(_feed_lane(cfg.get("parable") or {}, enabled=False, slots=["19:30"]), strict_audio=True)
     th = cfg.get("talking_head") or {}
     return {"enabled": th.get("enabled", True),
             "slots": th.get("slots", []),
@@ -169,6 +173,22 @@ def lane(cfg, kind):
             "video_volume": int(th.get("video_volume", 100)),
             "issue_days_after": int(th.get("issue_days_after", 2)),
             "audio": True}
+
+
+def _feed_lane(block, enabled, slots):
+    """Settings for a feed lane (podcast, parable) from its block in config.yml. enabled and slots are the
+    defaults when the block leaves them out."""
+    return {"enabled": block.get("enabled", enabled),
+            "slots": block.get("slots", slots),
+            "audio_volume": int(block.get("audio_volume", 12)),
+            "video_volume": int(block.get("video_volume", 100)),
+            "issue_days_after": int(block.get("issue_days_after", 2)),
+            "audio": True,
+            # Straight to the main feed, not a trial reel.
+            "feed": True,
+            # The only tracks this lane may use (Instagram's own ids), rotated by date.
+            "audio_ids": [str(x) for x in (block.get("audio_ids") or []) if str(x).strip()],
+            "needs_approval": block.get("needs_approval", True)}
 
 
 def lane_slot_times(cfg, kind, day, manifests=None):
@@ -236,8 +256,8 @@ def check_manifest(m, folder_name):
         raise ValueError(f"folder should be {batch_key(m)} for this post_date and kind, not {folder_name}")
     if not 1 <= len(m["variants"]) <= 8:
         raise ValueError("needs 1 to 8 variants")
-    if batch_kind(m) == "podcast" and len(m["variants"]) != 1:
-        raise ValueError("a podcast batch has exactly one version")
+    if batch_kind(m) in FEED_KINDS and len(m["variants"]) != 1:
+        raise ValueError(f"a {batch_kind(m)} batch has exactly one version")
     if batch_kind(m) == "song":
         if len(m["variants"]) != 1:
             raise ValueError("a song batch has exactly one version")

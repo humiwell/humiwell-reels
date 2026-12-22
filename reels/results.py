@@ -4,7 +4,7 @@ import csv
 import json
 from datetime import date, datetime, timedelta
 
-from .common import ROOT, key_date, key_kind, lane, local_tz, open_issue, save_state
+from .common import FEED_KINDS, ROOT, key_date, key_kind, lane, local_tz, open_issue, save_state
 from .graph import GraphError
 
 METRICS = ["reach", "views", "ig_reels_avg_watch_time", "shares", "saved", "likes",
@@ -95,7 +95,7 @@ def run(cfg, state, graph, manifests, now, log=print):
             continue
         write_report(d, report)
         written.append(d)
-        if key_kind(d) != "podcast":   # podcasts go straight to the feed: nothing to decide, so no issue
+        if key_kind(d) not in FEED_KINDS:   # podcasts and parables go straight to the feed: nothing to decide, no issue
             title, body = issue_text(report)
             open_issue(title, body, dry, labels=("robot", "results"))
         day["results_done"] = True

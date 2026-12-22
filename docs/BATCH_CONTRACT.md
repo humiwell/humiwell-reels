@@ -156,6 +156,29 @@ Podcasts skip trial reels. Send each finished edit with the helper, which does s
   used `"slot": "11:30"`, then the four robots were started by hand (`gh workflow run "TikTok robot"` etc.).
 - Test: Test reel, step `pod-post`, video_url `pod-<date>`, confirm `POST` publishes it once outside the robot.
 
+## 2g. Parable batches (1 version, main feed, from 22 Dec 2026, switched OFF until Sajjad approves)
+
+Animated wisdom stories with one narrator, two a week. They work exactly like podcasts (section 2f) with their own
+slot, track list and Notion database. Send each finished episode with the helper, which does sections 1 and 2:
+
+```bash
+.venv/Scripts/python tools/send_parable.py --date 2026-12-29 --video "<.../Parables/episodes/NN-slug/NN-slug.mp4>" [--notion <Parables row link>] [--story "<name>"] [--caption-file <file>] [--replace] [--no-push]
+```
+
+- Release tag `day-par-<date>`, manifest `batches/par-<date>/manifest.json`, `kind: parable`, exactly one variant `A`.
+- File: 1080x1920, under 90 s (Instagram's music stops at 90 s), with the narration, under 100 MB, no music in it.
+- Caption: `NN-slug-caption.txt` beside the MP4 unless `--caption-file` says otherwise. The Notion page's caption wins.
+- Off switch: `parable: enabled: false` in config.yml. While it is false the robot never queues or posts a parable
+  and reports nothing about parable batches (they just wait).
+- The robot posts at `parable: slots` (19:30 UK) on the date, to the main feed, with a track from
+  `parable: audio_ids` at volume 12 under the narration at 100. It never uses trending audio: an empty list means
+  nothing is posted and a "Parable audio is not attaching" issue opens.
+- Gate: it reads the row in the Notion Parables database (`notion: parable: data_source`), found by `notion_page`
+  or by Date. Approved or Scheduled: posts, using the caption code block under the page's Caption heading, then
+  sets the row to Posted. Posted already: skips. Anything else: waits, and an issue opens. Notion unreadable: no post.
+- No winner issue (nothing to compare). Instagram only for now: YouTube, TikTok, LinkedIn, X, Pinterest and
+  Facebook leave parable batches alone.
+
 ## 2c. Post one version now (outside the slots)
 
 To post a version straight away (a live test, or a day pushed late), add an entry to `requests/post_now.json` on main:

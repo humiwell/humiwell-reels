@@ -40,6 +40,7 @@ The next run uses it.
 | Use a sound for one day only | `pin_by_date: {"2026-11-16": "1234567890"}` |
 | Avoid a sound | add its id to `block_ids`, or a word to `block_words` |
 | Prefer creator sounds | `prefer: original_sound` |
+| Switch parables on (main feed, 19:30, Notion approval) | put the calm track's id in `parable: audio_ids:`, then `parable: enabled: true` (see docs/BATCH_CONTRACT.md, 2g) |
 
 The sound used for each reel (title, artist, id) is in the run log and in the results file.
 
