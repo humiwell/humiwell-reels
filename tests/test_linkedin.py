@@ -368,6 +368,8 @@ def test_every_real_caption_is_clean_professional_and_fits(key):
         assert bad not in low, (key, bad)
     if (m.get("linkedin") or {}).get("caption") and str(m.get("reel", "")).startswith("launch-"):   # launch ad films link to the app
         assert "https://humiwell.co.uk/app/" in cap
+    elif m.get("tools_link") is False:   # a reel Sajjad wanted with no link (Just thoughts, 21 Dec 2026)
+        pass
     else:
         assert "Free wellness tools: https://humiwell.co.uk/tools/" in cap
     last = cap.splitlines()[-1]

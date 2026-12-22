@@ -9,7 +9,7 @@
   "notion": false,
   "youtube": {
     "title": "You’re safe. It’s just thoughts. #shorts",
-    "description": "I sat under this tree to clear my head. About a minute in, my brain reminded me about the rent and an email I still haven't replied to 🌳\n\nThoughts will keep turning up, and you don't have to deal with each one the moment it arrives. Notice it and let it burn out on its own. Most of them were never emergencies anyway.\n\nFollow Humiwell if wellness is your thing.\n\n#meditation #overthinking #mindfulness #UKWellness",
+    "description": "I sat under this tree to clear my head. About a minute in, my brain reminded me about the rent and an email I still haven't replied to 🌳\n\nThoughts will keep turning up, and you don't have to deal with each one the moment it arrives. Notice it and let it burn out on its own. Most of them were never emergencies anyway.\n\nFollow Humiwell if wellness is your thing.\n\n#meditation #overthinking #mindfulness",
     "music_override": {
       "music": "add",
       "track": "02-the-swan-the-soundlings.mp3"
@@ -53,5 +53,6 @@
       "file": "2026-12-21_just-thoughts.mp4",
       "length_s": 10.5
     }
-  ]
+  ],
+  "tools_link": false
 }
