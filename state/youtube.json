@@ -1802,11 +1802,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Breathe with Bramble the hedgehog #shorts",
-      "variant": "A"
+      "uploaded_at": "2026-12-22T11:30:55.337568+00:00",
+      "url": "https://youtube.com/shorts/qprFrr18zIU",
+      "variant": "A",
+      "video_id": "qprFrr18zIU"
     }
   },
   "channel": {
