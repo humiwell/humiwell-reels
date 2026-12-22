@@ -383,34 +383,21 @@
       "video_id": "6b29121908028daec3fc96df"
     },
     "pod-2026-12-21-2": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-22T00:04:14.621706+00:00",
       "marker": "hw-x-pod-2026-12-21-2-A",
       "music": {
         "mode": "add",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b29be9082fc3a931dad8d00",
+      "posted_at": "2026-12-22T00:04:40.742Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "I sat under this tree to clear my head, and within a minute my brain brought up the rent. Most thoughts were never emergencies anyway. #meditation #mindfulness\n\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-21-2-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1797897869810_9321c299310b7b13_pod-2026-12-21-2_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-22T00:04:14.621706+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2135164582217806299",
+      "variant": "A",
+      "video_id": "6b29be9082fc3a931dad8d00"
     },
     "song-2026-12-14": {
       "attempts": 1,
