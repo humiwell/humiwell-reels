@@ -363,48 +363,18 @@
       "video_id": "6b29be7627a938fa172d731a"
     },
     "pod-2026-12-22": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-22T11:48:34.702342+00:00",
       "marker": "hw-tt-pod-2026-12-22-A",
       "music": {
         "sound": "7315740140126685185"
       },
+      "post_id": "6b2a6398165c092ab43e49ac",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "\"I always mess things up.\" Would that verdict hold up in court? ⚖️\n\nOne missed deadline can turn into a sentence that follows you home. Instead of accepting it, try a simple evidence check: write the thought down, make the case for it with what actually happened, then give the defence a turn with the examples that don't fit.\n\nThe idea comes from cognitive restructuring, a well-known CBT technique. Psychiatrist Dr Irismar Reis de Oliveira published a formal courtroom version, the Trial-Based Thought Record, in 2008 (Revista Brasileira de Psiquiatria).\n\nGet your free thought check, a short guided page that helps you put a harsh thought on trial and find a fairer one: humiwell.co.uk/tools/thoughts\n\n#Overthinking #SelfTalk #MentalHealthTips #Mindset #UKWellness",
-        "externalId": "hw-tt-pod-2026-12-22-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-22/2026-12-22_sajjad-put-that-thought-on-trial-style-2.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "publishNow": true,
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "7315740140126685185",
-            "musicSoundVolume": 12
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false,
-          "videoOriginalSoundVolume": 100
-        }
-      },
       "scheduled_for": "2026-12-22T11:48:34.702342+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "publishing",
+      "variant": "A",
+      "video_id": "6b2a6398165c092ab43e49ac"
     },
     "pod-2026-12-22-2": {
       "attempts": 1,
