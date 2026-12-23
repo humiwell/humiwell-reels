@@ -194,34 +194,21 @@
       "video_id": "6b295bea17de158ddc3eb1b5"
     },
     "2026-12-19": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-23T17:06:23.942086+00:00",
       "marker": "hw-x-2026-12-19-B",
       "music": {
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_id": "6b2bff9d0b7367b07ca78edb",
+      "posted_at": "2026-12-23T17:06:45.451Z",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "Every December someone tells you you'll put on half a stone by New Year. The research says it's usually much less.\n\n#GutHealthUK #ChristmasDinner\nFree tools: link in bio",
-        "externalId": "hw-x-2026-12-19-B",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798045595346_17ff210ba74bc2aa_2026-12-19_B_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-23T17:06:23.942086+00:00",
-      "status": "posting",
-      "variant": "B"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2135784184614363549",
+      "variant": "B",
+      "video_id": "6b2bff9d0b7367b07ca78edb"
     },
     "pod-2026-12-11": {
       "attempts": 1,
