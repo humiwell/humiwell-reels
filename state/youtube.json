@@ -958,11 +958,15 @@
         "mode": "add",
         "track": "10-sleep-music-no-1-chris-haugen.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Running on fumes before Christmas? 7 habits for the last 48 hours",
-      "variant": "A"
+      "uploaded_at": "2026-12-23T18:30:20.729026+00:00",
+      "url": "https://youtube.com/shorts/IB4O9MzxeJI",
+      "variant": "A",
+      "video_id": "IB4O9MzxeJI"
     },
     "pod-2026-11-22": {
       "adopted": true,
