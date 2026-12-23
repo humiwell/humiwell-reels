@@ -768,10 +768,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7541568263168638976",
+      "posted_at": "2026-12-23T18:19:22.718318+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Running on fumes before Christmas? 7 habits for the last 48 hours",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541568263168638976/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7541568263168638976",
       "video_urn": "urn:li:video:D4E10AQHheonfYAFvxw"
     },
     "pod-2026-11-22": {
@@ -1399,7 +1403,7 @@
     }
   },
   "calls": {
-    "count": 35,
+    "count": 36,
     "day": "2026-12-23"
   },
   "issues": {},
