@@ -1852,11 +1852,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Your goal? Get stronger. #shorts",
-      "variant": "A"
+      "uploaded_at": "2026-12-23T00:02:00.329485+00:00",
+      "url": "https://youtube.com/shorts/rB_xk5rE9Lg",
+      "variant": "A",
+      "video_id": "rB_xk5rE9Lg"
     },
     "song-2026-12-22-bramble": {
       "attempts": 1,
