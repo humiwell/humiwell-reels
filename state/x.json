@@ -214,6 +214,36 @@
       "variant": "B",
       "video_id": "6b2bff9d0b7367b07ca78edb"
     },
+    "2026-12-20": {
+      "attempts": 0,
+      "claimed_at": "2026-12-23T17:07:56.591236+00:00",
+      "marker": "hw-x-2026-12-20-A",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "request": {
+        "content": "Most of us arrive at Christmas Day already exhausted, then wonder why we can't enjoy it.\n\nThe cost doesn't help.\n\n#ChristmasStress #EnergyBoost\nFree tools: link in bio",
+        "externalId": "hw-x-2026-12-20-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1798045690644_c018dd09db80e2d1_2026-12-20_A_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "scheduledFor": "2026-12-23T18:00:00Z"
+      },
+      "scheduled_for": "2026-12-23T18:00:00Z",
+      "status": "posting",
+      "variant": "A"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
