@@ -1278,6 +1278,19 @@
       "video_id": "urn:li:ugcPost:7541106986273198080",
       "video_urn": "urn:li:video:D4E10AQFhemN37OV8iA"
     },
+    "pod-2026-12-23": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-23T11:47:40.994302+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Humaira: is white rice at night bad for you? (style 2)",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQEzjGm3SxB4qA"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -1344,7 +1357,7 @@
     }
   },
   "calls": {
-    "count": 11,
+    "count": 21,
     "day": "2026-12-23"
   },
   "issues": {},
