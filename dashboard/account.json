@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T14:38:52+00:00",
+  "generated_at": "2026-12-23T06:45:57+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 897,
+    "followers_count": 904,
     "follows_count": 14,
-    "media_count": 180,
+    "media_count": 182,
     "username": "humiwell"
   },
   "account_day": {
-    "since": "2026-12-21T00:00:00+00:00",
-    "until": "2026-12-22T00:00:00+00:00",
-    "reach": 8164,
-    "views": 14670,
-    "profile_views": 38,
-    "accounts_engaged": 94,
-    "total_interactions": 333,
+    "since": "2026-12-22T00:00:00+00:00",
+    "until": "2026-12-23T00:00:00+00:00",
+    "reach": 8542,
+    "views": 15161,
+    "profile_views": 36,
+    "accounts_engaged": 76,
+    "total_interactions": 148,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -24,21 +24,113 @@
   },
   "follows_1d": null,
   "account_28d": {
-    "since": "2026-11-24T00:00:00+00:00",
-    "until": "2026-12-22T00:00:00+00:00",
-    "reach": 151608,
-    "views": 312384,
-    "profile_views": 552,
-    "accounts_engaged": 1547,
-    "total_interactions": 3050,
+    "since": "2026-11-25T00:00:00+00:00",
+    "until": "2026-12-23T00:00:00+00:00",
+    "reach": 152190,
+    "views": 322206,
+    "profile_views": 558,
+    "accounts_engaged": 1541,
+    "total_interactions": 3056,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 182,
-      "unfollows": 31,
-      "net": 151
+      "follows": 191,
+      "unfollows": 30,
+      "net": 161
     }
   },
   "media": [
+    {
+      "id": "18130741735931324",
+      "caption": "Comment CALM for your free 10-minute switch-off 🕯️\n\nChristmas Day is lovely, and it's also a lot. Noise, food all day, late nights and very ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhQ6ojxBqyC/",
+      "timestamp": "2026-12-22T20:31:26+0000",
+      "like_count": 11,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 5543,
+        "reach": 2579,
+        "saved": 5,
+        "shares": 0,
+        "likes": 11,
+        "comments": 0,
+        "total_interactions": 16,
+        "ig_reels_avg_watch_time": 16970,
+        "follows": null
+      },
+      "insights_at": "2026-12-23T06:45:57+00:00"
+    },
+    {
+      "id": "18144182239715366",
+      "caption": "Comment APP and we'll send you the link 📲\n\nYour goal? Get stronger. Humiwell sets your daily protein to match.\n\nIn the gym, log every set in",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhQs6nBAQxs/",
+      "timestamp": "2026-12-22T18:32:02+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 75,
+        "reach": 71,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1656,
+        "follows": null
+      },
+      "insights_at": "2026-12-23T06:45:57+00:00"
+    },
+    {
+      "id": "18660158671041167",
+      "caption": "Comment CALM for your free 10-minute switch-off 🕯️\n\nChristmas Day is lovely, and it's also a lot. Noise, food all day, late nights and very ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhQinRiRt5H/",
+      "timestamp": "2026-12-22T17:02:04+0000",
+      "like_count": 5,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 3849,
+        "reach": 2078,
+        "saved": 1,
+        "shares": 0,
+        "likes": 5,
+        "comments": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 13651,
+        "follows": null
+      },
+      "insights_at": "2026-12-23T06:45:57+00:00"
+    },
+    {
+      "id": "18150524380590467",
+      "caption": "He searched outside because the light was better, even though he lost the key at home. Most of us look for peace on our phones and in what o",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhQYdWRg8dE/",
+      "timestamp": "2026-12-22T15:35:45+0000",
+      "like_count": 1,
+      "comments_count": 1,
+      "is_trial": false,
+      "insights": {
+        "views": 112,
+        "reach": 102,
+        "saved": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 1,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 4491,
+        "follows": null
+      },
+      "insights_at": "2026-12-23T06:45:57+00:00"
+    },
     {
       "id": "18130427018301522",
       "caption": "Christmas is eating-out season: work lunches, family meals and catch-ups with friends, sometimes three in one week.\n\nYou don't need to skip ",
@@ -46,21 +138,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhQDvG8IuY8/",
       "timestamp": "2026-12-22T12:31:58+0000",
-      "like_count": 1,
+      "like_count": 3,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 855,
-        "reach": 426,
+        "views": 1869,
+        "reach": 1126,
         "saved": 1,
         "shares": 0,
-        "likes": 1,
+        "likes": 3,
         "comments": 0,
-        "total_interactions": 2,
-        "ig_reels_avg_watch_time": 8876,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 9718,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18444868576199308",
@@ -69,21 +161,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhP-q8cKUr3/",
       "timestamp": "2026-12-22T11:48:08+0000",
-      "like_count": 14,
+      "like_count": 20,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 221,
-        "reach": 150,
+        "views": 285,
+        "reach": 193,
         "saved": 1,
         "shares": 1,
-        "likes": 14,
+        "likes": 20,
         "comments": 0,
-        "total_interactions": 16,
-        "ig_reels_avg_watch_time": 7706,
+        "total_interactions": 22,
+        "ig_reels_avg_watch_time": 9123,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17919093546477499",
@@ -92,21 +184,21 @@
       "media_product_type": "FEED",
       "permalink": "https://www.instagram.com/p/DhP4NlUAjrB/",
       "timestamp": "2026-12-22T10:52:02+0000",
-      "like_count": 15,
+      "like_count": 22,
       "comments_count": 1,
       "is_trial": false,
       "insights": {
-        "views": 340,
-        "reach": 162,
+        "views": 563,
+        "reach": 279,
         "saved": 0,
         "shares": 2,
-        "likes": 15,
+        "likes": 22,
         "comments": 1,
-        "total_interactions": 18,
+        "total_interactions": 25,
         "ig_reels_avg_watch_time": null,
         "follows": 0
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17973372600207563",
@@ -115,21 +207,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhPr9WlsSD1/",
       "timestamp": "2026-12-22T09:04:12+0000",
-      "like_count": 11,
+      "like_count": 14,
       "comments_count": 3,
       "is_trial": false,
       "insights": {
-        "views": 246,
-        "reach": 169,
+        "views": 388,
+        "reach": 283,
         "saved": 0,
         "shares": 1,
-        "likes": 11,
+        "likes": 14,
         "comments": 3,
-        "total_interactions": 15,
-        "ig_reels_avg_watch_time": 5853,
+        "total_interactions": 18,
+        "ig_reels_avg_watch_time": 6441,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18475366894185849",
@@ -142,17 +234,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2659,
-        "reach": 1380,
+        "views": 3197,
+        "reach": 1643,
         "saved": 0,
         "shares": 1,
         "likes": 2,
         "comments": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 13229,
+        "ig_reels_avg_watch_time": 13641,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18140028658886878",
@@ -161,21 +253,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhOtCZYMCKG/",
       "timestamp": "2026-12-21T23:56:28+0000",
-      "like_count": 23,
+      "like_count": 26,
       "comments_count": 0,
       "is_trial": false,
       "insights": {
-        "views": 411,
-        "reach": 299,
+        "views": 470,
+        "reach": 337,
         "saved": 1,
         "shares": 0,
-        "likes": 23,
+        "likes": 26,
         "comments": 0,
-        "total_interactions": 24,
-        "ig_reels_avg_watch_time": 4685,
+        "total_interactions": 27,
+        "ig_reels_avg_watch_time": 4691,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18004726818013340",
@@ -188,17 +280,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2461,
-        "reach": 1366,
+        "views": 2468,
+        "reach": 1374,
         "saved": 1,
         "shares": 0,
         "likes": 4,
         "comments": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 12624,
+        "ig_reels_avg_watch_time": 12599,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17918478984595252",
@@ -207,21 +299,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhOIMgWRY3_/",
       "timestamp": "2026-12-21T18:32:33+0000",
-      "like_count": 0,
-      "comments_count": 0,
+      "like_count": 11,
+      "comments_count": 2,
       "is_trial": true,
       "insights": {
-        "views": 98,
-        "reach": 97,
+        "views": 171,
+        "reach": 143,
         "saved": 0,
         "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 964,
+        "likes": 11,
+        "comments": 2,
+        "total_interactions": 13,
+        "ig_reels_avg_watch_time": 2700,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18119038631210605",
@@ -244,7 +336,7 @@
         "ig_reels_avg_watch_time": 3359,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18118650899154849",
@@ -257,17 +349,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 1687,
-        "reach": 1115,
+        "views": 1688,
+        "reach": 1116,
         "saved": 0,
         "shares": 0,
         "likes": 1,
         "comments": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 9234,
+        "ig_reels_avg_watch_time": 9230,
         "follows": null
       },
-      "insights_at": "2026-12-22T06:46:01+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18220169776362427",
@@ -276,21 +368,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhNZyHduIy5/",
       "timestamp": "2026-12-21T11:47:08+0000",
-      "like_count": 20,
+      "like_count": 22,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
-        "views": 239,
-        "reach": 171,
+        "views": 266,
+        "reach": 184,
         "saved": 0,
         "shares": 0,
-        "likes": 20,
+        "likes": 22,
         "comments": 2,
-        "total_interactions": 22,
-        "ig_reels_avg_watch_time": 7026,
+        "total_interactions": 24,
+        "ig_reels_avg_watch_time": 7301,
         "follows": null
       },
-      "insights_at": "2026-12-22T06:46:01+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17973309771236430",
@@ -303,17 +395,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 9099,
-        "reach": 4463,
+        "views": 9408,
+        "reach": 4640,
         "saved": 12,
         "shares": 2,
         "likes": 34,
         "comments": 0,
         "total_interactions": 48,
-        "ig_reels_avg_watch_time": 17096,
+        "ig_reels_avg_watch_time": 18298,
         "follows": null
       },
-      "insights_at": "2026-12-22T06:46:01+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17927889132223162",
@@ -322,21 +414,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhLzzm-MhIr/",
       "timestamp": "2026-12-20T20:55:59+0000",
-      "like_count": 40,
+      "like_count": 41,
       "comments_count": 2,
       "is_trial": false,
       "insights": {
-        "views": 925,
-        "reach": 592,
+        "views": 942,
+        "reach": 601,
         "saved": 2,
         "shares": 2,
-        "likes": 40,
+        "likes": 41,
         "comments": 2,
-        "total_interactions": 47,
-        "ig_reels_avg_watch_time": 10900,
+        "total_interactions": 48,
+        "ig_reels_avg_watch_time": 10924,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18124131968163438",
@@ -349,17 +441,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2505,
-        "reach": 1469,
+        "views": 2511,
+        "reach": 1473,
         "saved": 0,
         "shares": 0,
         "likes": 4,
         "comments": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 11695,
+        "ig_reels_avg_watch_time": 11685,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18397539517224424",
@@ -382,7 +474,7 @@
         "ig_reels_avg_watch_time": 6009,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17931233046446276",
@@ -395,17 +487,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 4477,
-        "reach": 2263,
+        "views": 4493,
+        "reach": 2270,
         "saved": 6,
         "shares": 1,
         "likes": 12,
         "comments": 0,
         "total_interactions": 20,
-        "ig_reels_avg_watch_time": 17848,
+        "ig_reels_avg_watch_time": 17849,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18136618357856541",
@@ -428,7 +520,7 @@
         "ig_reels_avg_watch_time": 10906,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18140762236654812",
@@ -441,17 +533,17 @@
       "comments_count": 11,
       "is_trial": false,
       "insights": {
-        "views": 2046,
-        "reach": 1452,
+        "views": 2059,
+        "reach": 1464,
         "saved": 3,
         "shares": 0,
         "likes": 53,
         "comments": 11,
         "total_interactions": 67,
-        "ig_reels_avg_watch_time": 13005,
+        "ig_reels_avg_watch_time": 12957,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18090630476321843",
@@ -464,17 +556,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2275,
+        "views": 2278,
         "reach": 1364,
         "saved": 1,
         "shares": 1,
         "likes": 2,
         "comments": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 9522,
+        "ig_reels_avg_watch_time": 9530,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18217402348368004",
@@ -483,21 +575,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhI0UuSBHU4/",
       "timestamp": "2026-12-19T17:02:33+0000",
-      "like_count": 24,
+      "like_count": 25,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 14346,
-        "reach": 6545,
+        "views": 14386,
+        "reach": 6563,
         "saved": 11,
         "shares": 0,
-        "likes": 24,
+        "likes": 25,
         "comments": 0,
-        "total_interactions": 37,
-        "ig_reels_avg_watch_time": 17989,
+        "total_interactions": 38,
+        "ig_reels_avg_watch_time": 18179,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17893182126689885",
@@ -506,21 +598,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhIVVZ9B6FK/",
       "timestamp": "2026-12-19T12:31:35+0000",
-      "like_count": 5,
+      "like_count": 12,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2976,
-        "reach": 1677,
+        "views": 3041,
+        "reach": 1723,
         "saved": 2,
         "shares": 0,
-        "likes": 5,
+        "likes": 12,
         "comments": 0,
-        "total_interactions": 8,
-        "ig_reels_avg_watch_time": 11079,
+        "total_interactions": 15,
+        "ig_reels_avg_watch_time": 10901,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17877810393602235",
@@ -543,7 +635,7 @@
         "ig_reels_avg_watch_time": 9909,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18141532189709509",
@@ -566,7 +658,7 @@
         "ig_reels_avg_watch_time": 9953,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18111625040458186",
@@ -589,7 +681,7 @@
         "ig_reels_avg_watch_time": 10452,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18264564469307853",
@@ -612,7 +704,7 @@
         "ig_reels_avg_watch_time": 5959,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18134361352853300",
@@ -621,21 +713,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhFrYr4hpPx/",
       "timestamp": "2026-12-18T11:47:02+0000",
-      "like_count": 14,
+      "like_count": 17,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 201,
-        "reach": 168,
+        "views": 206,
+        "reach": 172,
         "saved": 0,
         "shares": 0,
-        "likes": 14,
+        "likes": 17,
         "comments": 0,
-        "total_interactions": 14,
-        "ig_reels_avg_watch_time": 8206,
+        "total_interactions": 17,
+        "ig_reels_avg_watch_time": 8075,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17922838095536549",
@@ -658,7 +750,7 @@
         "ig_reels_avg_watch_time": 7717,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18132308351513590",
@@ -671,17 +763,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 2569,
-        "reach": 1436,
+        "views": 2581,
+        "reach": 1442,
         "saved": 1,
         "shares": 0,
         "likes": 12,
         "comments": 0,
         "total_interactions": 14,
-        "ig_reels_avg_watch_time": 13562,
+        "ig_reels_avg_watch_time": 13476,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18402985954164468",
@@ -704,7 +796,7 @@
         "ig_reels_avg_watch_time": 4160,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18122762032800511",
@@ -727,7 +819,7 @@
         "ig_reels_avg_watch_time": 5239,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18100037432678166",
@@ -740,17 +832,17 @@
       "comments_count": 8,
       "is_trial": true,
       "insights": {
-        "views": 1566,
-        "reach": 1286,
+        "views": 1571,
+        "reach": 1290,
         "saved": 12,
         "shares": 5,
         "likes": 48,
         "comments": 8,
         "total_interactions": 75,
-        "ig_reels_avg_watch_time": 13665,
+        "ig_reels_avg_watch_time": 13678,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18139805582509502",
@@ -773,7 +865,7 @@
         "ig_reels_avg_watch_time": 6745,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18003097245049141",
@@ -796,7 +888,7 @@
         "ig_reels_avg_watch_time": 7199,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18120732068521867",
@@ -819,7 +911,7 @@
         "ig_reels_avg_watch_time": 6323,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "18099959183148715",
@@ -832,17 +924,17 @@
       "comments_count": 0,
       "is_trial": true,
       "insights": {
-        "views": 32817,
+        "views": 32825,
         "reach": 15489,
         "saved": 30,
         "shares": 35,
         "likes": 86,
         "comments": 0,
         "total_interactions": 158,
-        "ig_reels_avg_watch_time": 17832,
+        "ig_reels_avg_watch_time": 17830,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     },
     {
       "id": "17982743214174147",
@@ -851,113 +943,21 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhAh5n9BQfb/",
       "timestamp": "2026-12-16T11:47:45+0000",
-      "like_count": 18,
+      "like_count": 19,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
-        "views": 237,
-        "reach": 163,
+        "views": 245,
+        "reach": 167,
         "saved": 1,
         "shares": 1,
-        "likes": 18,
+        "likes": 19,
         "comments": 2,
-        "total_interactions": 22,
-        "ig_reels_avg_watch_time": 6383,
+        "total_interactions": 23,
+        "ig_reels_avg_watch_time": 6325,
         "follows": null
       },
-      "insights_at": "2026-12-22T14:38:52+00:00"
-    },
-    {
-      "id": "17887887213629018",
-      "caption": "Nobody admits it, but plenty of parents find the Christmas holidays more tiring than term time.\n\nNo school run, but also no routine, more su",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhAICqLJb0X/",
-      "timestamp": "2026-12-16T08:01:31+0000",
-      "like_count": 6,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2229,
-        "reach": 1102,
-        "saved": 8,
-        "shares": 4,
-        "likes": 6,
-        "comments": 0,
-        "total_interactions": 18,
-        "ig_reels_avg_watch_time": 14604,
-        "follows": null
-      },
-      "insights_at": "2026-12-22T14:38:52+00:00"
-    },
-    {
-      "id": "17931146937442765",
-      "caption": "Nobody admits it, but plenty of parents find the Christmas holidays more tiring than term time.\n\nNo school run, but also no routine, more su",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dg-5F_QNxdA/",
-      "timestamp": "2026-12-15T20:31:38+0000",
-      "like_count": 3,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2289,
-        "reach": 1168,
-        "saved": 1,
-        "shares": 1,
-        "likes": 3,
-        "comments": 0,
-        "total_interactions": 5,
-        "ig_reels_avg_watch_time": 13241,
-        "follows": null
-      },
-      "insights_at": "2026-12-22T14:38:52+00:00"
-    },
-    {
-      "id": "18131248792912794",
-      "caption": "Nobody admits it, but plenty of parents find the Christmas holidays more tiring than term time.\n\nNo school run, but also no routine, more su",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dg-hEXGh42b/",
-      "timestamp": "2026-12-15T17:02:09+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 204,
-        "reach": 119,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 11520,
-        "follows": null
-      },
-      "insights_at": "2026-12-22T14:38:52+00:00"
-    },
-    {
-      "id": "18017965427764366",
-      "caption": "The best thing for your Christmas photos happens eight days before them.\n\nI used to try to fix my face on the morning of a big day. It never",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/Dg-CKVUOY2G/",
-      "timestamp": "2026-12-15T12:31:38+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 133,
-        "reach": 104,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4654,
-        "follows": null
-      },
-      "insights_at": "2026-12-22T14:38:52+00:00"
+      "insights_at": "2026-12-23T06:45:57+00:00"
     }
   ],
   "trending_audio": [
@@ -1106,7 +1106,7 @@
       "ads_eligible": false
     },
     {
-      "id": "405620029277428",
+      "id": "4251212081689400",
       "title": "Merry Xmas Everybody",
       "artist": "Slade",
       "type": "music",
@@ -1165,6 +1165,6 @@
   "errors": [
     "media (reel) metrics refused: follows"
   ],
-  "daily_days": 120,
+  "daily_days": 121,
   "media_cached": 300
 }
