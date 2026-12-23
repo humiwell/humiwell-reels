@@ -3293,9 +3293,22 @@
       }
     },
     "pod-2026-12-23": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment FIBRE for your free 30g fibre counter \ud83c\udf5a\n\nSomewhere between our grandparents' kitchens and Instagram, rice became the enemy. It isn't.\n\nCarbohydrates are one of your body's main sources of energy. The UK's Scientific Advisory Committee on Nutrition (SACN, Carbohydrates and Health, 2015) recommends that about half of our daily energy comes from carbohydrates, with fibre-rich choices first and 30g of fibre a day.\n\nWhite rice in the evening is fine too. It's relatively easy to digest, and carbohydrate raises the amount of tryptophan in your blood, which your body uses to make serotonin and melatonin. In a small study in the American Journal of Clinical Nutrition (Afaghi et al., 2007), a jasmine rice meal 4 hours before bed helped healthy men fall asleep faster.\n\nA sensible plate: rice, vegetables and protein, cooked with a little oil. No extremes.\n\nSave this for your next \"no carbs after 6pm\" moment, and send it to the friend who gave up rice.\n\n#whiterice #carbs #sleep #nutritionscience #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/fibre/",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "43df663523bd81e89022ca2b40b73c56"
+      },
       "order": [
         "A"
       ],
@@ -3303,7 +3316,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17901771942683021",
+          "status": "container"
         }
       }
     },
