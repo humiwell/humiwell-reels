@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-21",
+  "key": "pod-2026-12-21",
+  "kind": "podcast",
+  "reel": "humaira-snapping-at-your-family-b-vitamins-and-irr",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Humaira: snapping at your family? B vitamins and irritability",
+      "length_s": 62.02,
+      "slot": 1,
+      "posted_at": "2026-12-21T11:45:59.334832+00:00",
+      "media_id": "18220169776362427",
+      "permalink": "https://www.instagram.com/reel/DhNZyHduIy5/",
+      "raw": {
+        "reach": 187,
+        "views": 270,
+        "ig_reels_avg_watch_time": 7295,
+        "shares": 0,
+        "saved": 0,
+        "likes": 22,
+        "comments": 2,
+        "reels_skip_rate": 65.3,
+        "total_interactions": 24,
+        "follows": null
+      },
+      "reach": 187,
+      "views": 270,
+      "avg_watch_s": 7.29,
+      "watch_pct": 11.8,
+      "shares": 0,
+      "saved": 0,
+      "likes": 22,
+      "comments": 2,
+      "follows": null,
+      "skip_rate": 65.3,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}

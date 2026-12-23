@@ -2787,8 +2787,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhNAA65RJwc/",
         "page": "421f663523bd812586b5e0b78d45ec7a",
-        "posted": true
+        "posted": true,
+        "winner": "A"
       },
       "order": [
         "F",
@@ -2797,7 +2799,7 @@
         "B"
       ],
       "reel": "running-on-fumes",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901507615683021",
@@ -2963,7 +2965,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd815b9a7ac39bb776e9ff",
+        "posted": true
+      },
       "order": [
         "B",
         "F",
@@ -3264,7 +3269,7 @@
         "A"
       ],
       "reel": "humaira-snapping-at-your-family-b-vitamins-and-irr",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901522210683021",
@@ -3356,7 +3361,7 @@
         "A"
       ],
       "reel": "launch-notes-app",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901564849683021",

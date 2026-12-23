@@ -1,0 +1,52 @@
+{
+  "post_date": "2026-12-21",
+  "key": "song-2026-12-21",
+  "kind": "song",
+  "reel": "launch-notes-app",
+  "audio": {
+    "id": null,
+    "note": "own sound (song reel), no track added"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "app launch",
+      "hook": "Still logging your workouts in your notes app?",
+      "length_s": 32.81,
+      "slot": 1,
+      "posted_at": "2026-12-21T18:30:53.519948+00:00",
+      "media_id": "17918478984595252",
+      "permalink": "https://www.instagram.com/reel/DhOIMgWRY3_/",
+      "raw": {
+        "reach": 162,
+        "views": 204,
+        "ig_reels_avg_watch_time": 2849,
+        "shares": 0,
+        "saved": 0,
+        "likes": 11,
+        "comments": 2,
+        "reels_skip_rate": 87.4,
+        "total_interactions": 13,
+        "follows": null
+      },
+      "reach": 162,
+      "views": 204,
+      "avg_watch_s": 2.85,
+      "watch_pct": 8.7,
+      "shares": 0,
+      "saved": 0,
+      "likes": 11,
+      "comments": 2,
+      "follows": null,
+      "skip_rate": 87.4,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
