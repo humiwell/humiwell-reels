@@ -442,9 +442,11 @@
         "sound": null
       },
       "post_id": "6b2b0f42437537fcfde382d9",
+      "posted_at": "2026-12-23T00:01:30.531Z",
       "reason": "version A (set in config)",
       "scheduled_for": "2026-12-23T00:01:01.068515+00:00",
-      "status": "publishing",
+      "status": "posted",
+      "url": "https://www.tiktok.com/@humiwell/video/7722282815395532065",
       "variant": "A",
       "video_id": "6b2b0f42437537fcfde382d9"
     },
