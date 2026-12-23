@@ -740,6 +740,19 @@
       "video_id": "urn:li:ugcPost:7540838925758545922",
       "video_urn": "urn:li:video:D4E10AQEXIzT3sMBhOg"
     },
+    "2026-12-19": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-23T18:01:24.949691+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "6 Christmas dinner mistakes that cause the bloat",
+      "variant": "B",
+      "video_urn": "urn:li:video:D4E10AQH0YivLtIQX6A"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -1365,7 +1378,7 @@
     }
   },
   "calls": {
-    "count": 22,
+    "count": 28,
     "day": "2026-12-23"
   },
   "issues": {},
