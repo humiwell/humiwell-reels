@@ -933,11 +933,15 @@
         "mode": "add",
         "track": "09-aomori-wings-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "6 Christmas dinner mistakes that cause the bloat",
-      "variant": "B"
+      "uploaded_at": "2026-12-23T18:01:08.391431+00:00",
+      "url": "https://youtube.com/shorts/76KW9Tt3JDs",
+      "variant": "B",
+      "video_id": "76KW9Tt3JDs"
     },
     "pod-2026-11-22": {
       "adopted": true,
