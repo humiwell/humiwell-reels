@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T06:45:57+00:00",
+  "generated_at": "2026-12-23T14:23:28+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 904,
-    "follows_count": 14,
-    "media_count": 182,
+    "followers_count": 902,
+    "follows_count": 15,
+    "media_count": 183,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-22T00:00:00+00:00",
     "until": "2026-12-23T00:00:00+00:00",
-    "reach": 8542,
-    "views": 15161,
-    "profile_views": 36,
-    "accounts_engaged": 76,
-    "total_interactions": 148,
+    "reach": 8645,
+    "views": 15388,
+    "profile_views": 37,
+    "accounts_engaged": 77,
+    "total_interactions": 153,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -26,11 +26,11 @@
   "account_28d": {
     "since": "2026-11-25T00:00:00+00:00",
     "until": "2026-12-23T00:00:00+00:00",
-    "reach": 152190,
-    "views": 322206,
-    "profile_views": 558,
+    "reach": 152430,
+    "views": 322433,
+    "profile_views": 559,
     "accounts_engaged": 1541,
-    "total_interactions": 3056,
+    "total_interactions": 3061,
     "follows_and_unfollows": {
       "total": null,
       "follows": 191,
@@ -40,13 +40,82 @@
   },
   "media": [
     {
+      "id": "18385204414210499",
+      "caption": "Comment CALM for your free 10-minute switch-off 🕯️\n\nChristmas Day is lovely, and it's also a lot. Noise, food all day, late nights and very ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhSon-KTUg3/",
+      "timestamp": "2026-12-23T12:32:37+0000",
+      "like_count": 5,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1922,
+        "reach": 1139,
+        "saved": 1,
+        "shares": 0,
+        "likes": 5,
+        "comments": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 10826,
+        "follows": null
+      },
+      "insights_at": "2026-12-23T14:23:28+00:00"
+    },
+    {
+      "id": "18134776663842565",
+      "caption": "Comment FIBRE for your free 30g fibre counter 🍚\n\nSomewhere between our grandparents' kitchens and Instagram, rice became the enemy. It isn't",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhSjWlSTE-J/",
+      "timestamp": "2026-12-23T11:47:00+0000",
+      "like_count": 14,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 232,
+        "reach": 156,
+        "saved": 0,
+        "shares": 1,
+        "likes": 14,
+        "comments": 0,
+        "total_interactions": 15,
+        "ig_reels_avg_watch_time": 6740,
+        "follows": null
+      },
+      "insights_at": "2026-12-23T14:23:28+00:00"
+    },
+    {
+      "id": "18000147117098531",
+      "caption": "Comment CALM for your free 10-minute switch-off 🕯️\n\nChristmas Day is lovely, and it's also a lot. Noise, food all day, late nights and very ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhSJntlqJwr/",
+      "timestamp": "2026-12-23T08:02:00+0000",
+      "like_count": 4,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1863,
+        "reach": 1089,
+        "saved": 1,
+        "shares": 0,
+        "likes": 4,
+        "comments": 0,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 11018,
+        "follows": null
+      },
+      "insights_at": "2026-12-23T14:23:28+00:00"
+    },
+    {
       "id": "18130741735931324",
       "caption": "Comment CALM for your free 10-minute switch-off 🕯️\n\nChristmas Day is lovely, and it's also a lot. Noise, food all day, late nights and very ",
       "media_type": "VIDEO",
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhQ6ojxBqyC/",
       "timestamp": "2026-12-22T20:31:26+0000",
-      "like_count": 11,
+      "like_count": 12,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -161,7 +230,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhP-q8cKUr3/",
       "timestamp": "2026-12-22T11:48:08+0000",
-      "like_count": 20,
+      "like_count": 21,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -889,75 +958,6 @@
         "follows": null
       },
       "insights_at": "2026-12-23T06:45:57+00:00"
-    },
-    {
-      "id": "18120732068521867",
-      "caption": "Comment WORRY for your free worry time planner 📝\n\nBrain stacking is all over TikTok: back-to-back puzzles, reading and journalling to build ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhBF324h0Ii/",
-      "timestamp": "2026-12-16T17:01:44+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 143,
-        "reach": 105,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6323,
-        "follows": null
-      },
-      "insights_at": "2026-12-23T06:45:57+00:00"
-    },
-    {
-      "id": "18099959183148715",
-      "caption": "Nobody admits it, but plenty of parents find the Christmas holidays more tiring than term time.\n\nNo school run, but also no routine, more su",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhAm9cUNU0d/",
-      "timestamp": "2026-12-16T12:32:10+0000",
-      "like_count": 86,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 32825,
-        "reach": 15489,
-        "saved": 30,
-        "shares": 35,
-        "likes": 86,
-        "comments": 0,
-        "total_interactions": 158,
-        "ig_reels_avg_watch_time": 17830,
-        "follows": null
-      },
-      "insights_at": "2026-12-23T06:45:57+00:00"
-    },
-    {
-      "id": "17982743214174147",
-      "caption": "What if the anxiety you're trying so hard to get rid of could work in your favour?\n\nFaster heart. Different breathing. Butterflies. Your bod",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhAh5n9BQfb/",
-      "timestamp": "2026-12-16T11:47:45+0000",
-      "like_count": 19,
-      "comments_count": 2,
-      "is_trial": true,
-      "insights": {
-        "views": 245,
-        "reach": 167,
-        "saved": 1,
-        "shares": 1,
-        "likes": 19,
-        "comments": 2,
-        "total_interactions": 23,
-        "ig_reels_avg_watch_time": 6325,
-        "follows": null
-      },
-      "insights_at": "2026-12-23T06:45:57+00:00"
     }
   ],
   "trending_audio": [
@@ -970,14 +970,6 @@
       "ads_eligible": false
     },
     {
-      "id": "1157167213366996",
-      "title": "December Lights",
-      "artist": "Peaceful Reveries",
-      "type": "music",
-      "duration_ms": 136940,
-      "ads_eligible": false
-    },
-    {
       "id": "675991622951253",
       "title": "Back In Black",
       "artist": "AC/DC",
@@ -986,27 +978,35 @@
       "ads_eligible": false
     },
     {
-      "id": "629092835708696",
-      "title": "Margaret (feat. Bleachers)",
+      "id": "1157167213366996",
+      "title": "December Lights",
+      "artist": "Peaceful Reveries",
+      "type": "music",
+      "duration_ms": 136940,
+      "ads_eligible": false
+    },
+    {
+      "id": "1665860378613327",
+      "title": "Calico Christmas",
       "artist": "Lana Del Rey",
       "type": "music",
-      "duration_ms": 339891,
+      "duration_ms": 257896,
       "ads_eligible": false
     },
     {
-      "id": "1724757909231222",
-      "title": "Avengers: Doomsday Theme",
-      "artist": "Vagda Music",
+      "id": "2103329370496195",
+      "title": "XMAS",
+      "artist": "Kylie Minogue",
       "type": "music",
-      "duration_ms": 88739,
+      "duration_ms": 195956,
       "ads_eligible": false
     },
     {
-      "id": "1938805010831316",
-      "title": "December Girl",
-      "artist": "Phkay",
+      "id": "1398377865561423",
+      "title": "Santa Mouse",
+      "artist": "T. Kyle",
       "type": "music",
-      "duration_ms": 239960,
+      "duration_ms": 167630,
       "ads_eligible": false
     },
     {
@@ -1026,6 +1026,38 @@
       "ads_eligible": false
     },
     {
+      "id": "1938805010831316",
+      "title": "December Girl",
+      "artist": "Phkay",
+      "type": "music",
+      "duration_ms": 239960,
+      "ads_eligible": false
+    },
+    {
+      "id": "1185413090653646",
+      "title": "Yenabi (Radio Edit)",
+      "artist": "Masud Khan",
+      "type": "music",
+      "duration_ms": 533360,
+      "ads_eligible": false
+    },
+    {
+      "id": "2260124787862624",
+      "title": "Funny Screaming Santa Is Coming shorts",
+      "artist": "Con Ech Xanh",
+      "type": "music",
+      "duration_ms": 60000,
+      "ads_eligible": false
+    },
+    {
+      "id": "2134199177972212",
+      "title": "It’s the Most Wonderful Time of the Year",
+      "artist": "Coco Jones",
+      "type": "music",
+      "duration_ms": 160410,
+      "ads_eligible": false
+    },
+    {
       "id": "2058998797514397",
       "title": "Last Christmas",
       "artist": "Wham!",
@@ -1034,51 +1066,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1665860378613327",
-      "title": "Calico Christmas",
-      "artist": "Lana Del Rey",
+      "id": "1583297841767233",
+      "title": "Overboard (feat. Jessica Jarrell)",
+      "artist": "Justin Bieber",
       "type": "music",
-      "duration_ms": 257896,
-      "ads_eligible": false
-    },
-    {
-      "id": "1398377865561423",
-      "title": "Santa Mouse",
-      "artist": "T. Kyle",
-      "type": "music",
-      "duration_ms": 167630,
-      "ads_eligible": false
-    },
-    {
-      "id": "1646008616992122",
-      "title": "Best Mistake X tell me what you want",
-      "artist": "NovaX, Sevven",
-      "type": "music",
-      "duration_ms": 155067,
-      "ads_eligible": false
-    },
-    {
-      "id": "963038759730365",
-      "title": "Eyes Without a Face (Instrumental)",
-      "artist": "Comme Un Coeur",
-      "type": "music",
-      "duration_ms": 231685,
-      "ads_eligible": false
-    },
-    {
-      "id": "1504185981592554",
-      "title": "The End Of The World (From “Avengers: Doomsday”)",
-      "artist": "SIENNA SPIRO",
-      "type": "music",
-      "duration_ms": 171493,
-      "ads_eligible": false
-    },
-    {
-      "id": "2383926925733368",
-      "title": "My Only Vice (feat. The Weeknd)",
-      "artist": "Justice, The Weeknd",
-      "type": "music",
-      "duration_ms": 299887,
+      "duration_ms": 251186,
       "ads_eligible": false
     },
     {
@@ -1090,35 +1082,27 @@
       "ads_eligible": false
     },
     {
+      "id": "963038759730365",
+      "title": "Eyes Without a Face (Instrumental)",
+      "artist": "Comme Un Coeur",
+      "type": "music",
+      "duration_ms": 231685,
+      "ads_eligible": false
+    },
+    {
+      "id": "1646008616992122",
+      "title": "Best Mistake X tell me what you want",
+      "artist": "NovaX, Sevven",
+      "type": "music",
+      "duration_ms": 155067,
+      "ads_eligible": false
+    },
+    {
       "id": "1095986655798333",
       "title": "Merry Christmas Everyone (Extended)",
       "artist": "Shakin' Stevens",
       "type": "music",
       "duration_ms": 258813,
-      "ads_eligible": false
-    },
-    {
-      "id": "289316868425025",
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "type": "music",
-      "duration_ms": 272626,
-      "ads_eligible": false
-    },
-    {
-      "id": "4251212081689400",
-      "title": "Merry Xmas Everybody",
-      "artist": "Slade",
-      "type": "music",
-      "duration_ms": 223720,
-      "ads_eligible": false
-    },
-    {
-      "id": "2103329370496195",
-      "title": "XMAS",
-      "artist": "Kylie Minogue",
-      "type": "music",
-      "duration_ms": 195956,
       "ads_eligible": false
     },
     {
@@ -1130,35 +1114,51 @@
       "ads_eligible": false
     },
     {
-      "id": "236247110451646",
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
+      "id": "2383926925733368",
+      "title": "My Only Vice (feat. The Weeknd)",
+      "artist": "Justice, The Weeknd",
       "type": "music",
-      "duration_ms": 184360,
+      "duration_ms": 299887,
       "ads_eligible": false
     },
     {
-      "id": "411529579281920",
-      "title": "Have Yourself A Merry Little Christmas",
-      "artist": "Frank Sinatra",
+      "id": "4251212081689400",
+      "title": "Merry Xmas Everybody",
+      "artist": "Slade",
       "type": "music",
-      "duration_ms": 236733,
+      "duration_ms": 223720,
       "ads_eligible": false
     },
     {
-      "id": "1063362048042399",
-      "title": "Ready For Christmas",
-      "artist": "Tabitha Meeks, Ryan Corn",
+      "id": "4147080385551793",
+      "title": "Merry Christmas Everyone",
+      "artist": "Olivia Dean",
       "type": "music",
-      "duration_ms": 111711,
+      "duration_ms": 154133,
       "ads_eligible": false
     },
     {
-      "id": "1984441422514692",
-      "title": "GIVE IT ALL",
-      "artist": "BigXthaPlug",
+      "id": "1724757909231222",
+      "title": "Avengers: Doomsday Theme",
+      "artist": "Vagda Music",
       "type": "music",
-      "duration_ms": 120000,
+      "duration_ms": 88739,
+      "ads_eligible": false
+    },
+    {
+      "id": "2032648740786857",
+      "title": "SOMETHING LOVELY",
+      "artist": "Zuze",
+      "type": "music",
+      "duration_ms": 236571,
+      "ads_eligible": false
+    },
+    {
+      "id": "2933307176942890",
+      "title": "Fairytale of New York (Instrumental)",
+      "artist": "The Pogues, Kirsty MacColl",
+      "type": "music",
+      "duration_ms": 272706,
       "ads_eligible": false
     }
   ],
