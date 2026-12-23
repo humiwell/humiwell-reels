@@ -1483,6 +1483,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Humaira: snapping at your family? B vitamins and irritability",
       "upload_status": "processed",
