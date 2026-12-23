@@ -2941,6 +2941,33 @@
         }
       }
     },
+    "2026-12-23": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "B",
+        "F",
+        "E",
+        "A"
+      ],
+      "reel": "sleep-reset",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "E": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -3260,6 +3287,21 @@
         }
       }
     },
+    "pod-2026-12-23": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "humaira-is-white-rice-at-night-bad-for-you-style-2",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        }
+      }
+    },
     "song-2026-12-21": {
       "audio": {
         "id": null,
@@ -3301,6 +3343,20 @@
           "posted_at": "2026-12-22T18:30:53.728724+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "song-2026-12-23": {
+      "audio": null,
+      "kind": "song",
+      "order": [
+        "A"
+      ],
+      "reel": "launch-without-the-guesswork",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
