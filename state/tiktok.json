@@ -205,6 +205,49 @@
       "variant": "H",
       "video_id": "6b295bc100196e118dba18fc"
     },
+    "2026-12-19": {
+      "attempts": 0,
+      "claimed_at": "2026-12-23T16:01:06.370665+00:00",
+      "marker": "hw-tt-2026-12-19-B",
+      "music": {
+        "sound": "7437199130570967057"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "request": {
+        "content": "Every December someone tells you you'll put on half a stone by New Year. The research says it's usually much less.\n\nA review cited in the BMJ's Winter Weight Watch study put average holiday weight gain at about 0.4 to 0.9kg. In that trial, people who weighed themselves regularly and had a few simple tips didn't gain weight over Christmas.\n\nSo enjoy the dinner. What I notice after Christmas is less the weight and more the bloating from eating fast and barely moving for three days.\n\nSprouts: love them or hate them?\n\nMore free tools: humiwell.co.uk/tools\n\n#GutHealthUK #ChristmasDinner #HealthyChristmas #HealthyHabitsUK #UKWellness",
+        "externalId": "hw-tt-2026-12-19-B",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-19/2026-12-19_B.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7437199130570967057",
+            "musicSoundVolume": 50
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false
+        }
+      },
+      "scheduled_for": "2026-12-23T16:01:06.370665+00:00",
+      "status": "posting",
+      "variant": "B"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T00:16:28.861164+00:00",
