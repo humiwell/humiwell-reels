@@ -1316,10 +1316,14 @@
       "music": {
         "mode": "none"
       },
+      "post_urn": "urn:li:ugcPost:7541291950654808064",
+      "posted_at": "2026-12-23T00:01:11.398594+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Your goal? Get stronger",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541291950654808064/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7541291950654808064",
       "video_urn": "urn:li:video:D4E10AQHSprBxhL2deA"
     },
     "song-2026-12-22-bramble": {
@@ -1340,7 +1344,7 @@
     }
   },
   "calls": {
-    "count": 10,
+    "count": 11,
     "day": "2026-12-23"
   },
   "issues": {},
