@@ -761,6 +761,19 @@
       "video_id": "urn:li:ugcPost:7541563748939898880",
       "video_urn": "urn:li:video:D4E10AQH0YivLtIQX6A"
     },
+    "2026-12-20": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-23T18:19:22.718318+00:00",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "status": "posting",
+      "title": "Running on fumes before Christmas? 7 habits for the last 48 hours",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQHheonfYAFvxw"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -1386,7 +1399,7 @@
     }
   },
   "calls": {
-    "count": 29,
+    "count": 35,
     "day": "2026-12-23"
   },
   "issues": {},
