@@ -1310,6 +1310,18 @@
       "video_id": "urn:li:ugcPost:7540857811912560640",
       "video_urn": "urn:li:video:D4E10AQHXP_92wUzA9g"
     },
+    "song-2026-12-22-ad": {
+      "caption_source": "manifest linkedin.caption",
+      "claimed_at": "2026-12-23T00:01:11.398594+00:00",
+      "music": {
+        "mode": "none"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Your goal? Get stronger",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQHSprBxhL2deA"
+    },
     "song-2026-12-22-bramble": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-22T11:31:14.502886+00:00",
@@ -1328,8 +1340,8 @@
     }
   },
   "calls": {
-    "count": 49,
-    "day": "2026-12-22"
+    "count": 10,
+    "day": "2026-12-23"
   },
   "issues": {},
   "live_since": "2026-12-13",
