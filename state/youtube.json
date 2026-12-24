@@ -1975,11 +1975,17 @@
       "music": {
         "mode": "none"
       },
+      "notion": {
+        "link_error": "0 rows dated 2026-12-23, so the robot can't tell which one is song-2026-12-23-ad",
+        "link_for": "https://youtube.com/shorts/b0-o2mhZtB8",
+        "link_tries": 1
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Build muscle without the guesswork #shorts",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-24T00:01:09.660779+00:00",
       "url": "https://youtube.com/shorts/b0-o2mhZtB8",
       "variant": "A",
