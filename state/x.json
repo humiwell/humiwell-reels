@@ -236,34 +236,19 @@
       "video_id": "6b2bfffd25ea4bb78d9af98e"
     },
     "2026-12-21": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-24T17:02:48.132723+00:00",
       "marker": "hw-x-2026-12-21-B",
       "music": {
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_id": "6b2d50474fa2a051e6ac3aa4",
       "reason": "winner from Instagram results",
-      "request": {
-        "content": "Christmas is eating-out season: work lunches, family meals and catch-ups with friends, sometimes three in one week.\n\nYou don't need to skip anything or count anything.\n\n#EatingOutUK #HealthyChristmas\nFree tools: link in bio",
-        "externalId": "hw-x-2026-12-21-B",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798131780381_c0b77f9d99e37ba8_2026-12-21_B_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-24T18:00:00Z"
-      },
       "scheduled_for": "2026-12-24T18:00:00Z",
-      "status": "posting",
-      "variant": "B"
+      "status": "scheduled",
+      "variant": "B",
+      "video_id": "6b2d50474fa2a051e6ac3aa4"
     },
     "pod-2026-12-11": {
       "attempts": 1,
