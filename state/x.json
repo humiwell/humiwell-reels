@@ -573,33 +573,20 @@
       "video_id": "6b2a5f9383efdc50f82be8f5"
     },
     "song-2026-12-23-ad": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-24T00:01:14.664644+00:00",
       "marker": "hw-x-song-2026-12-23-ad-A",
       "music": {
         "mode": "none"
       },
+      "post_id": "6b2c60e181dc0da5aa138e53",
+      "posted_at": "2026-12-24T00:01:43.103Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Build muscle without the guesswork: nearly 300 exercises with how-to steps and a chart for every lift. Free in Humiwell. #gym #buildmuscle\n\nFree tools: link in bio",
-        "externalId": "hw-x-song-2026-12-23-ad-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798070494233_fd676a0edbefe055_song-2026-12-23-ad_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-24T00:01:14.664644+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2135888612956766563",
+      "variant": "A",
+      "video_id": "6b2c60e181dc0da5aa138e53"
     }
   },
   "blocked": null,
