@@ -3002,6 +3002,33 @@
         }
       }
     },
+    "2026-12-24": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "reel": "skip-the-january-detox",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        },
+        "G": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -3356,6 +3383,21 @@
         }
       }
     },
+    "pod-2026-12-24": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "sajjad-box-breathing-before-a-hard-conversation-st",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        }
+      }
+    },
     "song-2026-12-21": {
       "audio": {
         "id": null,
@@ -3419,6 +3461,20 @@
           "posted_at": "2026-12-23T18:30:50.745899+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "song-2026-12-24": {
+      "audio": null,
+      "kind": "song",
+      "order": [
+        "A"
+      ],
+      "reel": "launch-the-plate",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
