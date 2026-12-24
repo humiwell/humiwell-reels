@@ -1967,6 +1967,19 @@
       "url": "https://youtube.com/shorts/qprFrr18zIU",
       "variant": "A",
       "video_id": "qprFrr18zIU"
+    },
+    "song-2026-12-23-ad": {
+      "attempts": 1,
+      "claimed_at": "2026-12-24T00:01:09.660779+00:00",
+      "marker": "hw-song-2026-12-23-ad-A",
+      "music": {
+        "mode": "none"
+      },
+      "privacy_requested": "public",
+      "reason": "version A (set in config)",
+      "status": "uploading",
+      "title": "Build muscle without the guesswork #shorts",
+      "variant": "A"
     }
   },
   "channel": {
