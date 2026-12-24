@@ -1975,11 +1975,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Build muscle without the guesswork #shorts",
-      "variant": "A"
+      "uploaded_at": "2026-12-24T00:01:09.660779+00:00",
+      "url": "https://youtube.com/shorts/b0-o2mhZtB8",
+      "variant": "A",
+      "video_id": "b0-o2mhZtB8"
     }
   },
   "channel": {
