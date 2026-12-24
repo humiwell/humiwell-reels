@@ -1469,15 +1469,19 @@
       "music": {
         "mode": "none"
       },
+      "post_urn": "urn:li:ugcPost:7541945008149590016",
+      "posted_at": "2026-12-24T19:16:32.205655+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "How many calories were under it?",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541945008149590016/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7541945008149590016",
       "video_urn": "urn:li:video:D4E10AQF32xBpuzNANQ"
     }
   },
   "calls": {
-    "count": 37,
+    "count": 38,
     "day": "2026-12-24"
   },
   "issues": {},
