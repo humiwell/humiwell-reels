@@ -3389,9 +3389,22 @@
       }
     },
     "pod-2026-12-24": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment BREATHE for your free slow breathing guide \ud83c\udf2c\ufe0f\n\nLying in bed before a hard conversation, heart already racing?\n\nThat's your sympathetic nervous system getting you ready for a threat that hasn't even happened. But the connection works both ways: slowing your breath can switch on the parasympathetic side, which helps settle your heart.\n\nTry one round of box breathing with me: in for 4, hold for 4, out for 4, hold for 4. If the holds feel uncomfortable, just breathe gently without them. In a Stanford trial (Balban et al., Cell Reports Medicine, 2023), people who did 5 minutes of breathwork a day, box breathing included, felt less anxious after each session.\n\nSave this for the night before your next difficult talk, and send it to someone who overthinks at bedtime.\n\n#boxbreathing #breathwork #anxietyrelief #nervoussystem #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/breathe/",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "43cf663523bd815d9486cd561d3f52b5"
+      },
       "order": [
         "A"
       ],
@@ -3399,7 +3412,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17901888741683021",
+          "status": "container"
         }
       }
     },
