@@ -528,43 +528,18 @@
       "video_id": "6b2a5f619e6494b583ee6850"
     },
     "song-2026-12-23-ad": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-24T00:00:53.522935+00:00",
       "marker": "hw-tt-song-2026-12-23-ad-A",
       "music": {
         "sound": null
       },
+      "post_id": "6b2c60bab968a9745be556fd",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Build muscle without the guesswork. Nearly 300 exercises with how-to steps and a chart for every lift. Free app, search Humiwell 📲 #gymtok #buildmuscle #workoutlog #proteintracking #fyp",
-        "externalId": "hw-tt-song-2026-12-23-ad-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-song-2026-12-23-ad/2026-12-23_launch-without-the-guesswork-ad.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "publishNow": true,
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-24T00:00:53.522935+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "publishing",
+      "variant": "A",
+      "video_id": "6b2c60bab968a9745be556fd"
     }
   },
   "issues": {}
