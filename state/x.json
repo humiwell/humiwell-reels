@@ -509,34 +509,21 @@
       "video_id": "6b2bb5130b49f6c528d45f78"
     },
     "pod-2026-12-24": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-24T11:47:54.017293+00:00",
       "marker": "hw-x-pod-2026-12-24-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b2d069fdde26b8a1e3c4138",
+      "posted_at": "2026-12-24T11:49:04.072Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Lying in bed before a hard conversation, heart already racing?\n\nThat's your sympathetic nervous system getting you ready for a threat that hasn't even happened.\n\n#boxbreathing #breathwork\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-24-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798112923709_e42dc502a16a552b_pod-2026-12-24_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-24T11:47:54.017293+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2136066623123415381",
+      "variant": "A",
+      "video_id": "6b2d069fdde26b8a1e3c4138"
     },
     "song-2026-12-14": {
       "attempts": 1,
