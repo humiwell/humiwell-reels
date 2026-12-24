@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T06:45:57+00:00",
+  "generated_at": "2026-12-24T14:24:19+00:00",
   "profile": {
     "id": "17841480490600627",
     "followers_count": 907,
-    "follows_count": 16,
-    "media_count": 185,
+    "follows_count": 17,
+    "media_count": 187,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-23T00:00:00+00:00",
     "until": "2026-12-24T00:00:00+00:00",
-    "reach": 8199,
-    "views": 15198,
+    "reach": 8339,
+    "views": 15547,
     "profile_views": 21,
-    "accounts_engaged": 87,
-    "total_interactions": 117,
+    "accounts_engaged": 90,
+    "total_interactions": 120,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -26,11 +26,11 @@
   "account_28d": {
     "since": "2026-11-26T00:00:00+00:00",
     "until": "2026-12-24T00:00:00+00:00",
-    "reach": 154477,
-    "views": 330211,
+    "reach": 154597,
+    "views": 330560,
     "profile_views": 556,
-    "accounts_engaged": 1537,
-    "total_interactions": 3044,
+    "accounts_engaged": 1539,
+    "total_interactions": 3047,
     "follows_and_unfollows": {
       "total": null,
       "follows": 193,
@@ -39,6 +39,75 @@
     }
   },
   "media": [
+    {
+      "id": "18299551276289192",
+      "caption": "Four days off, late films and a fridge full of food at midnight. No wonder Boxing Day sleep feels broken.\n\nThis year the bank holiday moves ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhVNS9kSlJs/",
+      "timestamp": "2026-12-24T12:31:27+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 164,
+        "reach": 130,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5755,
+        "follows": null
+      },
+      "insights_at": "2026-12-24T14:24:19+00:00"
+    },
+    {
+      "id": "18134335267959098",
+      "caption": "Comment BREATHE for your free slow breathing guide 🌬️\n\nLying in bed before a hard conversation, heart already racing?\n\nThat's your sympathet",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhVILudp1C8/",
+      "timestamp": "2026-12-24T11:47:03+0000",
+      "like_count": 12,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 194,
+        "reach": 138,
+        "saved": 0,
+        "shares": 0,
+        "likes": 12,
+        "comments": 0,
+        "total_interactions": 12,
+        "ig_reels_avg_watch_time": 4382,
+        "follows": null
+      },
+      "insights_at": "2026-12-24T14:24:19+00:00"
+    },
+    {
+      "id": "18360402403264718",
+      "caption": "Four days off, late films and a fridge full of food at midnight. No wonder Boxing Day sleep feels broken.\n\nThis year the bank holiday moves ",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhUuaXuvR05/",
+      "timestamp": "2026-12-24T08:01:34+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 799,
+        "reach": 560,
+        "saved": 1,
+        "shares": 1,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7650,
+        "follows": null
+      },
+      "insights_at": "2026-12-24T14:24:19+00:00"
+    },
     {
       "id": "18057812414813492",
       "caption": "Four days off, late films and a fridge full of food at midnight. No wonder Boxing Day sleep feels broken.\n\nThis year the bank holiday moves ",
@@ -138,7 +207,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhSjWlSTE-J/",
       "timestamp": "2026-12-23T11:47:00+0000",
-      "like_count": 22,
+      "like_count": 23,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -322,8 +391,8 @@
       "media_product_type": "FEED",
       "permalink": "https://www.instagram.com/p/DhP4NlUAjrB/",
       "timestamp": "2026-12-22T10:52:02+0000",
-      "like_count": 24,
-      "comments_count": 1,
+      "like_count": 27,
+      "comments_count": 3,
       "is_trial": false,
       "insights": {
         "views": 636,
@@ -391,7 +460,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhOtCZYMCKG/",
       "timestamp": "2026-12-21T23:56:28+0000",
-      "like_count": 26,
+      "like_count": 27,
       "comments_count": 0,
       "is_trial": false,
       "insights": {
@@ -529,7 +598,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhNAA65RJwc/",
       "timestamp": "2026-12-21T08:01:31+0000",
-      "like_count": 34,
+      "like_count": 37,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -713,7 +782,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhI0UuSBHU4/",
       "timestamp": "2026-12-19T17:02:33+0000",
-      "like_count": 32,
+      "like_count": 33,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -889,75 +958,6 @@
         "follows": null
       },
       "insights_at": "2026-12-24T06:45:57+00:00"
-    },
-    {
-      "id": "18132308351513590",
-      "caption": "The colder and drier the air gets, the more products we pile on. Winter skin usually wants the opposite.\n\nThe NHS advice for dry skin is sim",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhECq0nBEUT/",
-      "timestamp": "2026-12-17T20:31:32+0000",
-      "like_count": 12,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2588,
-        "reach": 1444,
-        "saved": 1,
-        "shares": 0,
-        "likes": 12,
-        "comments": 0,
-        "total_interactions": 14,
-        "ig_reels_avg_watch_time": 13428,
-        "follows": null
-      },
-      "insights_at": "2026-12-24T06:45:57+00:00"
-    },
-    {
-      "id": "18402985954164468",
-      "caption": "The colder and drier the air gets, the more products we pile on. Winter skin usually wants the opposite.\n\nThe NHS advice for dry skin is sim",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhDqr_KM7rS/",
-      "timestamp": "2026-12-17T17:02:02+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 128,
-        "reach": 98,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4160,
-        "follows": null
-      },
-      "insights_at": "2026-12-24T06:45:57+00:00"
-    },
-    {
-      "id": "18122762032800511",
-      "caption": "Comment WORRY for your free worry time planner 📝\n\nBrain stacking is all over TikTok: back-to-back puzzles, reading and journalling to build ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhDLwSAza9y/",
-      "timestamp": "2026-12-17T12:32:01+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 148,
-        "reach": 114,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5239,
-        "follows": null
-      },
-      "insights_at": "2026-12-24T06:45:57+00:00"
     }
   ],
   "trending_audio": [
@@ -978,27 +978,19 @@
       "ads_eligible": false
     },
     {
+      "id": "1185413090653646",
+      "title": "Yenabi (Radio Edit)",
+      "artist": "Masud Khan",
+      "type": "music",
+      "duration_ms": 533360,
+      "ads_eligible": false
+    },
+    {
       "id": "1157167213366996",
       "title": "December Lights",
       "artist": "Peaceful Reveries",
       "type": "music",
       "duration_ms": 136940,
-      "ads_eligible": false
-    },
-    {
-      "id": "1665860378613327",
-      "title": "Calico Christmas",
-      "artist": "Lana Del Rey",
-      "type": "music",
-      "duration_ms": 257896,
-      "ads_eligible": false
-    },
-    {
-      "id": "2103329370496195",
-      "title": "XMAS",
-      "artist": "Kylie Minogue",
-      "type": "music",
-      "duration_ms": 195956,
       "ads_eligible": false
     },
     {
@@ -1010,35 +1002,11 @@
       "ads_eligible": false
     },
     {
-      "id": "9232213250155726",
-      "title": "Turn The Lights Off (Album Version)",
-      "artist": "KATO, Jon",
+      "id": "1665860378613327",
+      "title": "Calico Christmas",
+      "artist": "Lana Del Rey",
       "type": "music",
-      "duration_ms": 177386,
-      "ads_eligible": false
-    },
-    {
-      "id": "779220141805623",
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "type": "music",
-      "duration_ms": 241562,
-      "ads_eligible": false
-    },
-    {
-      "id": "1938805010831316",
-      "title": "December Girl",
-      "artist": "Phkay",
-      "type": "music",
-      "duration_ms": 239960,
-      "ads_eligible": false
-    },
-    {
-      "id": "1185413090653646",
-      "title": "Yenabi (Radio Edit)",
-      "artist": "Masud Khan",
-      "type": "music",
-      "duration_ms": 533360,
+      "duration_ms": 257896,
       "ads_eligible": false
     },
     {
@@ -1050,35 +1018,11 @@
       "ads_eligible": false
     },
     {
-      "id": "2134199177972212",
-      "title": "It’s the Most Wonderful Time of the Year",
-      "artist": "Coco Jones",
+      "id": "1166855126277057",
+      "title": "Christmassy",
+      "artist": "Staying Relevant, Florrie Bark",
       "type": "music",
-      "duration_ms": 160410,
-      "ads_eligible": false
-    },
-    {
-      "id": "2058998797514397",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "type": "music",
-      "duration_ms": 262960,
-      "ads_eligible": false
-    },
-    {
-      "id": "1583297841767233",
-      "title": "Overboard (feat. Jessica Jarrell)",
-      "artist": "Justin Bieber",
-      "type": "music",
-      "duration_ms": 251186,
-      "ads_eligible": false
-    },
-    {
-      "id": "1117783991074524",
-      "title": "All Dressed Up for Christmas",
-      "artist": "Wendy Vale",
-      "type": "music",
-      "duration_ms": 212440,
+      "duration_ms": 196133,
       "ads_eligible": false
     },
     {
@@ -1090,59 +1034,75 @@
       "ads_eligible": false
     },
     {
-      "id": "1646008616992122",
-      "title": "Best Mistake X tell me what you want",
-      "artist": "NovaX, Sevven",
+      "id": "1178245651403917",
+      "title": "Awe Yeah Yeah Yeah",
+      "artist": "Lexx Nova",
       "type": "music",
-      "duration_ms": 155067,
+      "duration_ms": 174259,
       "ads_eligible": false
     },
     {
-      "id": "1095986655798333",
-      "title": "Merry Christmas Everyone (Extended)",
-      "artist": "Shakin' Stevens",
+      "id": "2134199177972212",
+      "title": "It’s the Most Wonderful Time of the Year",
+      "artist": "Coco Jones",
       "type": "music",
-      "duration_ms": 258813,
+      "duration_ms": 160410,
       "ads_eligible": false
     },
     {
-      "id": "203008650538399",
-      "title": "The Polar Express",
-      "artist": "Tom Hanks",
+      "id": "1748565125568306",
+      "title": "Winter Solstice",
+      "artist": "Molly-Anne Chinner",
       "type": "music",
-      "duration_ms": 203226,
+      "duration_ms": 194000,
       "ads_eligible": false
     },
     {
-      "id": "2383926925733368",
-      "title": "My Only Vice (feat. The Weeknd)",
-      "artist": "Justice, The Weeknd",
+      "id": "2058998797514397",
+      "title": "Last Christmas",
+      "artist": "Wham!",
       "type": "music",
-      "duration_ms": 299887,
+      "duration_ms": 262960,
       "ads_eligible": false
     },
     {
-      "id": "4251212081689400",
-      "title": "Merry Xmas Everybody",
-      "artist": "Slade",
+      "id": "2103329370496195",
+      "title": "XMAS",
+      "artist": "Kylie Minogue",
       "type": "music",
-      "duration_ms": 223720,
+      "duration_ms": 195956,
       "ads_eligible": false
     },
     {
-      "id": "4147080385551793",
-      "title": "Merry Christmas Everyone",
-      "artist": "Olivia Dean",
+      "id": "1117783991074524",
+      "title": "All Dressed Up for Christmas",
+      "artist": "Wendy Vale",
       "type": "music",
-      "duration_ms": 154133,
+      "duration_ms": 212440,
       "ads_eligible": false
     },
     {
-      "id": "1724757909231222",
-      "title": "Avengers: Doomsday Theme",
-      "artist": "Vagda Music",
+      "id": "1583297841767233",
+      "title": "Overboard (feat. Jessica Jarrell)",
+      "artist": "Justin Bieber",
       "type": "music",
-      "duration_ms": 88739,
+      "duration_ms": 251186,
+      "ads_eligible": false
+    },
+    {
+      "id": "1604318581477357",
+      "title": "Sand Drawing (Ambient Version)",
+      "artist": "Judah Earl",
+      "type": "music",
+      "duration_ms": 218003,
+      "ads_eligible": false
+    },
+    {
+      "id": "9232213250155726",
+      "title": "Turn The Lights Off (Album Version)",
+      "artist": "KATO, Jon",
+      "type": "music",
+      "duration_ms": 177386,
       "ads_eligible": false
     },
     {
@@ -1154,11 +1114,51 @@
       "ads_eligible": false
     },
     {
-      "id": "2933307176942890",
-      "title": "Fairytale of New York (Instrumental)",
-      "artist": "The Pogues, Kirsty MacColl",
+      "id": "236247110451646",
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
       "type": "music",
-      "duration_ms": 272706,
+      "duration_ms": 184360,
+      "ads_eligible": false
+    },
+    {
+      "id": "1787397785802548",
+      "title": "Countdown to Christmas",
+      "artist": "Peanuts, Jeff Morrow",
+      "type": "music",
+      "duration_ms": 63502,
+      "ads_eligible": false
+    },
+    {
+      "id": "413303869244014",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Michael Bublé",
+      "type": "music",
+      "duration_ms": 189794,
+      "ads_eligible": false
+    },
+    {
+      "id": "669432275558255",
+      "title": "Winter Solstice (feat. Long Tall Jefferson, Fai Baba, Paul Märki)",
+      "artist": "Löwenzahnhonig",
+      "type": "music",
+      "duration_ms": 241192,
+      "ads_eligible": false
+    },
+    {
+      "id": "851457331709201",
+      "title": "Driving Home for Christmas",
+      "artist": "Chris Rea",
+      "type": "music",
+      "duration_ms": 239946,
+      "ads_eligible": false
+    },
+    {
+      "id": "203008650538399",
+      "title": "The Polar Express",
+      "artist": "Tom Hanks",
+      "type": "music",
+      "duration_ms": 203226,
       "ads_eligible": false
     }
   ],
