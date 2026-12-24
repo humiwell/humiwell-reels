@@ -1647,11 +1647,16 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "notion": {
+        "link": "https://youtube.com/shorts/SFcr8cSGmqc",
+        "page": "43cf663523bd815d9486cd561d3f52b5"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Box breathing before a hard conversation",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-24T11:47:37.015543+00:00",
       "url": "https://youtube.com/shorts/SFcr8cSGmqc",
       "variant": "A",
