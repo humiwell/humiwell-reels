@@ -1462,10 +1462,22 @@
       "variant": "A",
       "video_id": "urn:li:ugcPost:7541659372725383168",
       "video_urn": "urn:li:video:D5610AQHAxgvgx5VEjA"
+    },
+    "song-2026-12-24-ad": {
+      "caption_source": "manifest linkedin.caption",
+      "claimed_at": "2026-12-24T19:16:32.205655+00:00",
+      "music": {
+        "mode": "none"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "How many calories were under it?",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQF32xBpuzNANQ"
     }
   },
   "calls": {
-    "count": 28,
+    "count": 37,
     "day": "2026-12-24"
   },
   "issues": {},
