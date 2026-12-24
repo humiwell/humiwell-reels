@@ -1404,11 +1404,23 @@
       "variant": "A",
       "video_id": "urn:li:ugcPost:7541103189241131009",
       "video_urn": "urn:li:video:D4E10AQGnb2eoBqh89g"
+    },
+    "song-2026-12-23-ad": {
+      "caption_source": "manifest linkedin.caption",
+      "claimed_at": "2026-12-24T00:21:30.906689+00:00",
+      "music": {
+        "mode": "none"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Build muscle without the guesswork",
+      "variant": "A",
+      "video_urn": "urn:li:video:D5610AQHAxgvgx5VEjA"
     }
   },
   "calls": {
-    "count": 36,
-    "day": "2026-12-23"
+    "count": 7,
+    "day": "2026-12-24"
   },
   "issues": {},
   "live_since": "2026-12-13",
