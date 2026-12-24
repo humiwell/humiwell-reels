@@ -462,6 +462,50 @@
       "variant": "A",
       "video_id": "6b2bb4ce9d217f42290322dd"
     },
+    "pod-2026-12-24": {
+      "attempts": 0,
+      "claimed_at": "2026-12-24T11:48:21.839172+00:00",
+      "marker": "hw-tt-pod-2026-12-24-A",
+      "music": {
+        "sound": "7315740140126685185"
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "Lying in bed before a hard conversation, heart already racing?\n\nThat's your sympathetic nervous system getting you ready for a threat that hasn't even happened. But the connection works both ways: slowing your breath can switch on the parasympathetic side, which helps settle your heart.\n\nTry one round of box breathing with me: in for 4, hold for 4, out for 4, hold for 4. If the holds feel uncomfortable, just breathe gently without them. In a Stanford trial (Balban et al., Cell Reports Medicine, 2023), people who did 5 minutes of breathwork a day, box breathing included, felt less anxious after each session.\n\nGet your free slow breathing guide: humiwell.co.uk/tools/breathe\n\n#boxbreathing #breathwork #anxietyrelief #nervoussystem #UKWellness",
+        "externalId": "hw-tt-pod-2026-12-24-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-24/2026-12-24_sajjad-box-breathing-before-a-hard-conversation-st.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7315740140126685185",
+            "musicSoundVolume": 12
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false,
+          "videoOriginalSoundVolume": 100
+        }
+      },
+      "scheduled_for": "2026-12-24T11:48:21.839172+00:00",
+      "status": "posting",
+      "variant": "A"
+    },
     "song-2026-12-14": {
       "attempts": 1,
       "claimed_at": "2026-12-14T20:11:25.621274+00:00",
