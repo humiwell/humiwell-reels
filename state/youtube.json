@@ -1606,6 +1606,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Today's progress felt like this. This year's looks like this. #shorts",
       "upload_status": "processed",
