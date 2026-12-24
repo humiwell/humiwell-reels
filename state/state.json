@@ -2980,7 +2980,11 @@
       "variants": {
         "A": {
           "container_id": "17901892659683021",
-          "status": "container"
+          "media_id": "18299551276289192",
+          "permalink": "https://www.instagram.com/reel/DhVNS9kSlJs/",
+          "posted_at": "2026-12-24T12:30:50.944325+00:00",
+          "slot": 4,
+          "status": "posted"
         },
         "B": {
           "container_id": "17901806628683021",
