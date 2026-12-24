@@ -638,9 +638,11 @@
         "mode": "none"
       },
       "post_id": "6b2d6190836d600b40536c2c",
+      "posted_at": "2026-12-24T19:15:49.226Z",
       "reason": "version A (set in config)",
       "scheduled_for": "2026-12-24T19:15:00Z",
-      "status": "scheduled",
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2136179051995759018",
       "variant": "A",
       "video_id": "6b2d6190836d600b40536c2c"
     }
