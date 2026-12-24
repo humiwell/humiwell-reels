@@ -2051,11 +2051,15 @@
       "music": {
         "mode": "none"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "How many calories are on your plate? #shorts",
-      "variant": "A"
+      "uploaded_at": "2026-12-24T19:16:14.076310+00:00",
+      "url": "https://youtube.com/shorts/FkJXvR5JKys",
+      "variant": "A",
+      "video_id": "FkJXvR5JKys"
     }
   },
   "channel": {
