@@ -982,11 +982,15 @@
         "mode": "add",
         "track": "01-la-fille-aux-cheveux-de-lin-the-soundlings.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 eating out mistakes that leave you stuffed",
-      "variant": "B"
+      "uploaded_at": "2026-12-24T18:01:11.078955+00:00",
+      "url": "https://youtube.com/shorts/r0QjduXTuJo",
+      "variant": "B",
+      "video_id": "r0QjduXTuJo"
     },
     "pod-2026-11-22": {
       "adopted": true,
