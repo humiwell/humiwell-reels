@@ -2848,8 +2848,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhPkziIuuq-/",
         "page": "421f663523bd8157bd68fb6545e8db0d",
-        "posted": true
+        "posted": true,
+        "winner": "B"
       },
       "order": [
         "G",
@@ -2858,7 +2860,7 @@
         "F"
       ],
       "reel": "eating-out-christmas",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901574080683021",
@@ -3024,7 +3026,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd81b0af3edbc731e87cae",
+        "posted": true
+      },
       "order": [
         "F",
         "G",
@@ -3360,7 +3365,7 @@
         "A"
       ],
       "reel": "sajjad-put-that-thought-on-trial-style-2",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901645246683021",
@@ -3474,7 +3479,7 @@
         "A"
       ],
       "reel": "launch-get-stronger",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901684204683021",

@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-22",
+  "key": "pod-2026-12-22",
+  "kind": "podcast",
+  "reel": "sajjad-put-that-thought-on-trial-style-2",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Sajjad: put that thought on trial (style 2)",
+      "length_s": 70.03,
+      "slot": 1,
+      "posted_at": "2026-12-22T11:45:54.527841+00:00",
+      "media_id": "18444868576199308",
+      "permalink": "https://www.instagram.com/reel/DhP-q8cKUr3/",
+      "raw": {
+        "reach": 212,
+        "views": 314,
+        "ig_reels_avg_watch_time": 9163,
+        "shares": 1,
+        "saved": 1,
+        "likes": 21,
+        "comments": 0,
+        "reels_skip_rate": 64.2,
+        "total_interactions": 23,
+        "follows": null
+      },
+      "reach": 212,
+      "views": 314,
+      "avg_watch_s": 9.16,
+      "watch_pct": 13.1,
+      "shares": 1,
+      "saved": 1,
+      "likes": 21,
+      "comments": 0,
+      "follows": null,
+      "skip_rate": 64.2,
+      "sends_per_1k": 4.7,
+      "saves_per_1k": 4.7,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}

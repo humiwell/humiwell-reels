@@ -1,0 +1,52 @@
+{
+  "post_date": "2026-12-22",
+  "key": "song-2026-12-22",
+  "kind": "song",
+  "reel": "launch-get-stronger",
+  "audio": {
+    "id": null,
+    "note": "own sound (song reel), no track added"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "app launch",
+      "hook": "Your goal? Get stronger.",
+      "length_s": 27.5,
+      "slot": 1,
+      "posted_at": "2026-12-22T18:30:53.728724+00:00",
+      "media_id": "18144182239715366",
+      "permalink": "https://www.instagram.com/reel/DhQs6nBAQxs/",
+      "raw": {
+        "reach": 100,
+        "views": 106,
+        "ig_reels_avg_watch_time": 1485,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "reels_skip_rate": 95,
+        "total_interactions": 0,
+        "follows": null
+      },
+      "reach": 100,
+      "views": 106,
+      "avg_watch_s": 1.49,
+      "watch_pct": 5.4,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "follows": null,
+      "skip_rate": 95,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
