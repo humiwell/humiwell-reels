@@ -789,10 +789,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7541926166534750208",
+      "posted_at": "2026-12-24T18:01:33.381859+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 eating out mistakes that leave you stuffed",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541926166534750208/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7541926166534750208",
       "video_urn": "urn:li:video:D4E10AQHLQtds84B_2A"
     },
     "pod-2026-11-22": {
@@ -1457,7 +1461,7 @@
     }
   },
   "calls": {
-    "count": 27,
+    "count": 28,
     "day": "2026-12-24"
   },
   "issues": {},
