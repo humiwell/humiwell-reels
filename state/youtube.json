@@ -1961,6 +1961,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Breathe with Bramble the hedgehog #shorts",
       "upload_status": "processed",
