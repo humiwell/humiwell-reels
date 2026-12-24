@@ -1411,15 +1411,19 @@
       "music": {
         "mode": "none"
       },
+      "post_urn": "urn:li:ugcPost:7541659372725383168",
+      "posted_at": "2026-12-24T00:21:30.906689+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Build muscle without the guesswork",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541659372725383168/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7541659372725383168",
       "video_urn": "urn:li:video:D5610AQHAxgvgx5VEjA"
     }
   },
   "calls": {
-    "count": 7,
+    "count": 8,
     "day": "2026-12-24"
   },
   "issues": {},
