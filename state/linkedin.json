@@ -1341,6 +1341,19 @@
       "video_id": "urn:li:ugcPost:7541469743535386624",
       "video_urn": "urn:li:video:D4E10AQEzjGm3SxB4qA"
     },
+    "pod-2026-12-24": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-24T11:47:46.143651+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Sajjad: box breathing before a hard conversation (style 2)",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQHlHPinHja3DQ"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -1423,7 +1436,7 @@
     }
   },
   "calls": {
-    "count": 8,
+    "count": 18,
     "day": "2026-12-24"
   },
   "issues": {},
