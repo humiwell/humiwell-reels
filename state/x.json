@@ -244,9 +244,11 @@
         "track": "03-humiwell-bright-morning.mp3"
       },
       "post_id": "6b2d50474fa2a051e6ac3aa4",
+      "posted_at": "2026-12-24T18:02:50.488Z",
       "reason": "winner from Instagram results",
       "scheduled_for": "2026-12-24T18:00:00Z",
-      "status": "publishing",
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2136160686480773468",
       "variant": "B",
       "video_id": "6b2d50474fa2a051e6ac3aa4"
     },
