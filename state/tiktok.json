@@ -591,9 +591,11 @@
         "sound": null
       },
       "post_id": "6b2d534fbb62ec0d2bdec229",
+      "posted_at": "2026-12-24T19:16:06.134Z",
       "reason": "version A (set in config)",
       "scheduled_for": "2026-12-24T19:15:00Z",
-      "status": "publishing",
+      "status": "posted",
+      "url": "https://www.tiktok.com/@humiwell/video/7722951447544958241",
       "variant": "A",
       "video_id": "6b2d534fbb62ec0d2bdec229"
     }
