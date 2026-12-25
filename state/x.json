@@ -551,34 +551,21 @@
       "video_id": "6b2d069fdde26b8a1e3c4138"
     },
     "pod-2026-12-25": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-25T11:48:04.884635+00:00",
       "marker": "hw-x-pod-2026-12-25-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b2e581c4eb0cd7bad919363",
+      "posted_at": "2026-12-25T11:48:59.929Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Your bones start losing ground in your 30s, and most of us never notice.\n\nThe Royal Osteoporosis Society says that up until about the age of 35, building and losing bone usually stays in balance.\n\n#BoneHealth #Osteoporosis\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-25-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798199322059_81454fdb4bf9ae2e_pod-2026-12-25_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-25T11:48:04.884635+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2136428992630542589",
+      "variant": "A",
+      "video_id": "6b2e581c4eb0cd7bad919363"
     },
     "song-2026-12-14": {
       "attempts": 1,
