@@ -1390,10 +1390,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7542194546114215936",
+      "posted_at": "2026-12-25T11:47:53.132652+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Humaira: osteoporosis starts in your 30s (podcast style 2)",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542194546114215936/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7542194546114215936",
       "video_urn": "urn:li:video:D4E10AQGRodAi8Slx8Q"
     },
     "song-2026-12-14": {
@@ -1494,7 +1498,7 @@
     }
   },
   "calls": {
-    "count": 10,
+    "count": 11,
     "day": "2026-12-25"
   },
   "issues": {},
