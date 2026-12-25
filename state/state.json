@@ -3040,7 +3040,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17902011606683021",
+          "status": "container"
         },
         "B": {
           "status": "pending"
