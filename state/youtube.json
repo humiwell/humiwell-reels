@@ -942,6 +942,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
+      "results_done": true,
       "status": "uploaded",
       "title": "6 Christmas dinner mistakes that cause the bloat",
       "upload_status": "processed",
