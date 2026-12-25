@@ -266,47 +266,18 @@
       "video_id": "6b2d502449e90d3a4a92b846"
     },
     "2026-12-22": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-25T17:02:16.389915+00:00",
       "marker": "hw-tt-2026-12-22-F",
       "music": {
         "sound": "6773562969839110145"
       },
+      "post_id": "6b2ea19ce7fd429079e77147",
       "reason": "winner from Instagram results",
-      "request": {
-        "content": "Christmas Day is lovely, and it's also a lot. Noise, food all day, late nights and very little time to yourself.\n\nLooking after yourself doesn't mean missing out. It's the small things: water, a quiet 10 minutes, a smaller bowl of sweets and a normal bedtime.\n\nNumber 3 is the one I need most. Ten minutes on my own and I'm back to enjoying everyone.\n\nWhat's your Christmas Day survival trick?\n\nMerry Christmas from us both.\n\nMore free tools: humiwell.co.uk/tools\n\n#ChristmasDay #SelfCareUK #HealthyChristmas #MentalWellbeingUK #UKWellness",
-        "externalId": "hw-tt-2026-12-22-F",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-22/2026-12-22_F.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "scheduledFor": "2026-12-25T18:00:00Z",
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "6773562969839110145",
-            "musicSoundVolume": 50
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false
-        }
-      },
       "scheduled_for": "2026-12-25T18:00:00Z",
-      "status": "posting",
-      "variant": "F"
+      "status": "scheduled",
+      "variant": "F",
+      "video_id": "6b2ea19ce7fd429079e77147"
     },
     "pod-2026-12-11": {
       "attempts": 1,
