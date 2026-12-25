@@ -3102,7 +3102,11 @@
       "variants": {
         "A": {
           "container_id": "17902101582683021",
-          "status": "container"
+          "media_id": "18002888532024534",
+          "permalink": "https://www.instagram.com/reel/DhYpIHchc_u/",
+          "posted_at": "2026-12-25T20:30:50.360316+00:00",
+          "slot": 2,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
