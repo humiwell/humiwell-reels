@@ -3485,9 +3485,22 @@
       }
     },
     "pod-2026-12-25": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment CALCIUM for your free calcium tapper\n\nYour bones start losing ground in your 30s, and most of us never notice.\n\nThe Royal Osteoporosis Society says that up until about the age of 35, building and losing bone usually stays in balance. After that, loss slowly takes over, and for women it speeds up after menopause as oestrogen falls.\n\nThey also report that half of women over 50, and a fifth of men, will break a bone because of osteoporosis. The good news: calcium, vitamin D, enough protein, weight-bearing exercise and strength training all help your bones respond, at any age.\n\nSave this for your next food shop, and send it to someone in their 30s.\n\n#BoneHealth #Osteoporosis #WomensHealth #StrengthTraining #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/calcium/",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "43df663523bd818baa5eec78e6360305"
+      },
       "order": [
         "A"
       ],
@@ -3495,7 +3508,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17902036191683021",
+          "status": "container"
         }
       }
     },
