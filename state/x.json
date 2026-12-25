@@ -256,6 +256,36 @@
       "variant": "B",
       "video_id": "6b2d50474fa2a051e6ac3aa4"
     },
+    "2026-12-22": {
+      "attempts": 0,
+      "claimed_at": "2026-12-25T17:02:47.623904+00:00",
+      "marker": "hw-x-2026-12-22-F",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "request": {
+        "content": "Christmas Day is lovely, and it's also a lot. Noise, food all day, late nights and very little time to yourself.\n\nLooking after yourself doesn't mean missing out.\n\n#ChristmasDay #SelfCareUK\nFree tools: link in bio",
+        "externalId": "hw-x-2026-12-22-F",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1798218176636_2ddf8280068a7ff2_2026-12-22_F_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "scheduledFor": "2026-12-25T18:00:00Z"
+      },
+      "scheduled_for": "2026-12-25T18:00:00Z",
+      "status": "posting",
+      "variant": "F"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
