@@ -1656,6 +1656,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Humaira: is white rice at night bad for you? (style 2)",
       "upload_status": "processed",
