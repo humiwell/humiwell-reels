@@ -3041,7 +3041,11 @@
       "variants": {
         "A": {
           "container_id": "17902011606683021",
-          "status": "container"
+          "media_id": "18425164186081377",
+          "permalink": "https://www.instagram.com/reel/DhXTNCLCVWU/",
+          "posted_at": "2026-12-25T08:00:54.703214+00:00",
+          "slot": 3,
+          "status": "posted"
         },
         "B": {
           "status": "pending"
