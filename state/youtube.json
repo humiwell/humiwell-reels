@@ -1987,6 +1987,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Your goal? Get stronger. #shorts",
       "upload_status": "processed",
