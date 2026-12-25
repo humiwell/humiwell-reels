@@ -1383,6 +1383,19 @@
       "video_id": "urn:li:ugcPost:7541832136262311936",
       "video_urn": "urn:li:video:D4E10AQHlHPinHja3DQ"
     },
+    "pod-2026-12-25": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-25T11:47:53.132652+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Humaira: osteoporosis starts in your 30s (podcast style 2)",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGRodAi8Slx8Q"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -1481,7 +1494,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 10,
     "day": "2026-12-25"
   },
   "issues": {},
