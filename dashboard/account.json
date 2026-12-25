@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T06:45:55+00:00",
+  "generated_at": "2026-12-25T14:19:36+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 909,
-    "follows_count": 19,
-    "media_count": 189,
+    "followers_count": 914,
+    "follows_count": 16,
+    "media_count": 190,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-24T00:00:00+00:00",
     "until": "2026-12-25T00:00:00+00:00",
-    "reach": 4097,
-    "views": 6411,
-    "profile_views": 12,
+    "reach": 4150,
+    "views": 6493,
+    "profile_views": 13,
     "accounts_engaged": 52,
     "total_interactions": 83,
     "follows_and_unfollows": {
@@ -27,8 +27,8 @@
     "since": "2026-11-27T00:00:00+00:00",
     "until": "2026-12-25T00:00:00+00:00",
     "reach": 139132,
-    "views": 300730,
-    "profile_views": 525,
+    "views": 300812,
+    "profile_views": 526,
     "accounts_engaged": 1440,
     "total_interactions": 2930,
     "follows_and_unfollows": {
@@ -39,6 +39,75 @@
     }
   },
   "media": [
+    {
+      "id": "18134997220699667",
+      "caption": "Comment FIVEADAY for your free 5 A Day counter 🥦\n\nYour liver and kidneys already detox you, every day, for free. A juice cleanse mostly deto",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhXyIMShhFF/",
+      "timestamp": "2026-12-25T12:32:07+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 230,
+        "reach": 142,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 10442,
+        "follows": null
+      },
+      "insights_at": "2026-12-25T14:19:36+00:00"
+    },
+    {
+      "id": "18423454156094228",
+      "caption": "Comment CALCIUM for your free calcium tapper\n\nYour bones start losing ground in your 30s, and most of us never notice.\n\nThe Royal Osteoporos",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhXs9bnNE_g/",
+      "timestamp": "2026-12-25T11:47:07+0000",
+      "like_count": 6,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 184,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "likes": 6,
+        "comments": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 3610,
+        "follows": null
+      },
+      "insights_at": "2026-12-25T14:19:36+00:00"
+    },
+    {
+      "id": "18425164186081377",
+      "caption": "Comment FIVEADAY for your free 5 A Day counter 🥦\n\nYour liver and kidneys already detox you, every day, for free. A juice cleanse mostly deto",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhXTNCLCVWU/",
+      "timestamp": "2026-12-25T08:01:32+0000",
+      "like_count": 14,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1896,
+        "reach": 1085,
+        "saved": 8,
+        "shares": 2,
+        "likes": 14,
+        "comments": 0,
+        "total_interactions": 25,
+        "ig_reels_avg_watch_time": 12340,
+        "follows": null
+      },
+      "insights_at": "2026-12-25T14:19:36+00:00"
+    },
     {
       "id": "18101180453448157",
       "caption": "Comment FIVEADAY for your free 5 A Day counter 🥦\n\nYour liver and kidneys already detox you, every day, for free. A juice cleanse mostly deto",
@@ -138,7 +207,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhVILudp1C8/",
       "timestamp": "2026-12-24T11:47:03+0000",
-      "like_count": 17,
+      "like_count": 18,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -299,7 +368,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhSJntlqJwr/",
       "timestamp": "2026-12-23T08:02:00+0000",
-      "like_count": 40,
+      "like_count": 41,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -345,7 +414,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhQs6nBAQxs/",
       "timestamp": "2026-12-22T18:32:02+0000",
-      "like_count": 7,
+      "like_count": 9,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -667,7 +736,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhNAA65RJwc/",
       "timestamp": "2026-12-21T08:01:31+0000",
-      "like_count": 41,
+      "like_count": 43,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -889,75 +958,6 @@
         "follows": null
       },
       "insights_at": "2026-12-25T06:45:55+00:00"
-    },
-    {
-      "id": "17877810393602235",
-      "caption": "Comment WINTER for your free daylight planner ☀️\n\n21 December is the shortest day of the year. London gets about 7 hours 49 minutes of dayli",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhH2a_QBBIn/",
-      "timestamp": "2026-12-19T08:01:29+0000",
-      "like_count": 5,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 1712,
-        "reach": 1034,
-        "saved": 2,
-        "shares": 1,
-        "likes": 5,
-        "comments": 0,
-        "total_interactions": 9,
-        "ig_reels_avg_watch_time": 9909,
-        "follows": null
-      },
-      "insights_at": "2026-12-25T06:45:55+00:00"
-    },
-    {
-      "id": "18141532189709509",
-      "caption": "Comment WINTER for your free daylight planner ☀️\n\n21 December is the shortest day of the year. London gets about 7 hours 49 minutes of dayli",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhGnj6nBW28/",
-      "timestamp": "2026-12-18T20:32:43+0000",
-      "like_count": 7,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2028,
-        "reach": 1274,
-        "saved": 1,
-        "shares": 0,
-        "likes": 7,
-        "comments": 0,
-        "total_interactions": 8,
-        "ig_reels_avg_watch_time": 9953,
-        "follows": null
-      },
-      "insights_at": "2026-12-25T06:45:55+00:00"
-    },
-    {
-      "id": "18111625040458186",
-      "caption": "Comment WINTER for your free daylight planner ☀️\n\n21 December is the shortest day of the year. London gets about 7 hours 49 minutes of dayli",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhGPbQ2gL4N/",
-      "timestamp": "2026-12-18T17:01:29+0000",
-      "like_count": 1,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 1978,
-        "reach": 1202,
-        "saved": 0,
-        "shares": 0,
-        "likes": 1,
-        "comments": 0,
-        "total_interactions": 2,
-        "ig_reels_avg_watch_time": 10452,
-        "follows": null
-      },
-      "insights_at": "2026-12-25T06:45:55+00:00"
     }
   ],
   "trending_audio": [
@@ -970,14 +970,6 @@
       "ads_eligible": false
     },
     {
-      "id": "675991622951253",
-      "title": "Back In Black",
-      "artist": "AC/DC",
-      "type": "music",
-      "duration_ms": 256000,
-      "ads_eligible": false
-    },
-    {
       "id": "1185413090653646",
       "title": "Yenabi (Radio Edit)",
       "artist": "Masud Khan",
@@ -986,11 +978,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1157167213366996",
-      "title": "December Lights",
-      "artist": "Peaceful Reveries",
+      "id": "675991622951253",
+      "title": "Back In Black",
+      "artist": "AC/DC",
       "type": "music",
-      "duration_ms": 136940,
+      "duration_ms": 256000,
       "ads_eligible": false
     },
     {
@@ -999,38 +991,6 @@
       "artist": "T. Kyle",
       "type": "music",
       "duration_ms": 167630,
-      "ads_eligible": false
-    },
-    {
-      "id": "1665860378613327",
-      "title": "Calico Christmas",
-      "artist": "Lana Del Rey",
-      "type": "music",
-      "duration_ms": 257896,
-      "ads_eligible": false
-    },
-    {
-      "id": "2260124787862624",
-      "title": "Funny Screaming Santa Is Coming shorts",
-      "artist": "Con Ech Xanh",
-      "type": "music",
-      "duration_ms": 60000,
-      "ads_eligible": false
-    },
-    {
-      "id": "1166855126277057",
-      "title": "Christmassy",
-      "artist": "Staying Relevant, Florrie Bark",
-      "type": "music",
-      "duration_ms": 196133,
-      "ads_eligible": false
-    },
-    {
-      "id": "963038759730365",
-      "title": "Eyes Without a Face (Instrumental)",
-      "artist": "Comme Un Coeur",
-      "type": "music",
-      "duration_ms": 231685,
       "ads_eligible": false
     },
     {
@@ -1050,59 +1010,19 @@
       "ads_eligible": false
     },
     {
+      "id": "1166855126277057",
+      "title": "Christmassy",
+      "artist": "Staying Relevant, Florrie Bark",
+      "type": "music",
+      "duration_ms": 196133,
+      "ads_eligible": false
+    },
+    {
       "id": "1748565125568306",
       "title": "Winter Solstice",
       "artist": "Molly-Anne Chinner",
       "type": "music",
       "duration_ms": 194000,
-      "ads_eligible": false
-    },
-    {
-      "id": "2058998797514397",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "type": "music",
-      "duration_ms": 262960,
-      "ads_eligible": false
-    },
-    {
-      "id": "2103329370496195",
-      "title": "XMAS",
-      "artist": "Kylie Minogue",
-      "type": "music",
-      "duration_ms": 195956,
-      "ads_eligible": false
-    },
-    {
-      "id": "1117783991074524",
-      "title": "All Dressed Up for Christmas",
-      "artist": "Wendy Vale",
-      "type": "music",
-      "duration_ms": 212440,
-      "ads_eligible": false
-    },
-    {
-      "id": "1583297841767233",
-      "title": "Overboard (feat. Jessica Jarrell)",
-      "artist": "Justin Bieber",
-      "type": "music",
-      "duration_ms": 251186,
-      "ads_eligible": false
-    },
-    {
-      "id": "1604318581477357",
-      "title": "Sand Drawing (Ambient Version)",
-      "artist": "Judah Earl",
-      "type": "music",
-      "duration_ms": 218003,
-      "ads_eligible": false
-    },
-    {
-      "id": "9232213250155726",
-      "title": "Turn The Lights Off (Album Version)",
-      "artist": "KATO, Jon",
-      "type": "music",
-      "duration_ms": 177386,
       "ads_eligible": false
     },
     {
@@ -1114,11 +1034,27 @@
       "ads_eligible": false
     },
     {
-      "id": "236247110451646",
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
+      "id": "218186538911105",
+      "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
+      "artist": "Ennio Morricone",
       "type": "music",
-      "duration_ms": 184360,
+      "duration_ms": 203066,
+      "ads_eligible": false
+    },
+    {
+      "id": "1604318581477357",
+      "title": "Sand Drawing (Ambient Version)",
+      "artist": "Judah Earl",
+      "type": "music",
+      "duration_ms": 218003,
+      "ads_eligible": false
+    },
+    {
+      "id": "963038759730365",
+      "title": "Eyes Without a Face (Instrumental)",
+      "artist": "Comme Un Coeur",
+      "type": "music",
+      "duration_ms": 231685,
       "ads_eligible": false
     },
     {
@@ -1130,11 +1066,19 @@
       "ads_eligible": false
     },
     {
-      "id": "413303869244014",
-      "title": "Christmas (Baby Please Come Home)",
-      "artist": "Michael Bublé",
+      "id": "1754789477931252",
+      "title": "Driving Home for Christmas",
+      "artist": "Chris Rea",
       "type": "music",
-      "duration_ms": 189794,
+      "duration_ms": 239266,
+      "ads_eligible": false
+    },
+    {
+      "id": "2260124787862624",
+      "title": "Funny Screaming Santa Is Coming shorts",
+      "artist": "Con Ech Xanh",
+      "type": "music",
+      "duration_ms": 60000,
       "ads_eligible": false
     },
     {
@@ -1146,19 +1090,75 @@
       "ads_eligible": false
     },
     {
-      "id": "851457331709201",
-      "title": "Driving Home for Christmas",
-      "artist": "Chris Rea",
+      "id": "1665860378613327",
+      "title": "Calico Christmas",
+      "artist": "Lana Del Rey",
       "type": "music",
-      "duration_ms": 239946,
+      "duration_ms": 257896,
       "ads_eligible": false
     },
     {
-      "id": "203008650538399",
-      "title": "The Polar Express",
-      "artist": "Tom Hanks",
+      "id": "617837080675976",
+      "title": "Santa Claus Is Coming To Town",
+      "artist": "Jackson 5",
       "type": "music",
-      "duration_ms": 203226,
+      "duration_ms": 145400,
+      "ads_eligible": false
+    },
+    {
+      "id": "411529579281920",
+      "title": "Have Yourself A Merry Little Christmas",
+      "artist": "Frank Sinatra",
+      "type": "music",
+      "duration_ms": 236733,
+      "ads_eligible": false
+    },
+    {
+      "id": "1063362048042399",
+      "title": "Ready For Christmas",
+      "artist": "Tabitha Meeks, Ryan Corn",
+      "type": "music",
+      "duration_ms": 111711,
+      "ads_eligible": false
+    },
+    {
+      "id": "1157167213366996",
+      "title": "December Lights",
+      "artist": "Peaceful Reveries",
+      "type": "music",
+      "duration_ms": 136940,
+      "ads_eligible": false
+    },
+    {
+      "id": "2058998797514397",
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "type": "music",
+      "duration_ms": 262960,
+      "ads_eligible": false
+    },
+    {
+      "id": "1095986655798333",
+      "title": "Merry Christmas Everyone (Extended)",
+      "artist": "Shakin' Stevens",
+      "type": "music",
+      "duration_ms": 258813,
+      "ads_eligible": false
+    },
+    {
+      "id": "597499699877602",
+      "title": "Holiday Flight (From \"Home Alone\" Soundtrack)",
+      "artist": "John Williams",
+      "type": "music",
+      "duration_ms": 58706,
+      "ads_eligible": false
+    },
+    {
+      "id": "1425589546287095",
+      "title": "Futile Devices (Slowed Instrumental)",
+      "artist": "Valenca, Tonyrz",
+      "type": "music",
+      "duration_ms": 143422,
       "ads_eligible": false
     }
   ],
