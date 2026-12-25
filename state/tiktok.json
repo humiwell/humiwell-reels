@@ -502,6 +502,50 @@
       "variant": "A",
       "video_id": "6b2d0694dde26b8a1e3c411e"
     },
+    "pod-2026-12-25": {
+      "attempts": 0,
+      "claimed_at": "2026-12-25T11:47:32.452660+00:00",
+      "marker": "hw-tt-pod-2026-12-25-A",
+      "music": {
+        "sound": "7315740140126685185"
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "Your bones start losing ground in your 30s, and most of us never notice.\n\nThe Royal Osteoporosis Society says that up until about the age of 35, building and losing bone usually stays in balance. After that, loss slowly takes over, and for women it speeds up after menopause as oestrogen falls.\n\nThey also report that half of women over 50, and a fifth of men, will break a bone because of osteoporosis. The good news: calcium, vitamin D, enough protein, weight-bearing exercise and strength training all help your bones respond, at any age.\n\nGet your free calcium tapper: humiwell.co.uk/tools/calcium\n\n#BoneHealth #Osteoporosis #WomensHealth #StrengthTraining #UKWellness",
+        "externalId": "hw-tt-pod-2026-12-25-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-25/2026-12-25_humaira-osteoporosis-starts-in-your-30s-podcast-st.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7315740140126685185",
+            "musicSoundVolume": 12
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false,
+          "videoOriginalSoundVolume": 100
+        }
+      },
+      "scheduled_for": "2026-12-25T11:47:32.452660+00:00",
+      "status": "posting",
+      "variant": "A"
+    },
     "song-2026-12-14": {
       "attempts": 1,
       "claimed_at": "2026-12-14T20:11:25.621274+00:00",
