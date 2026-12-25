@@ -685,33 +685,18 @@
       "video_id": "6b2d6190836d600b40536c2c"
     },
     "song-2026-12-25-ad": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-25T18:16:17.318276+00:00",
       "marker": "hw-x-song-2026-12-25-ad-A",
       "music": {
         "mode": "none"
       },
+      "post_id": "6b2eb305886519d64e81f1c8",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Last week 95. Today 97.5. Would you have known? Humiwell keeps last week's numbers beside every set. Free, search Humiwell. #gym #fitness\n\nFree tools: link in bio",
-        "externalId": "hw-x-song-2026-12-25-ad-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798222594555_fea8b9eef65c9750_song-2026-12-25-ad_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-25T19:15:00Z"
-      },
       "scheduled_for": "2026-12-25T19:15:00Z",
-      "status": "posting",
-      "variant": "A"
+      "status": "scheduled",
+      "variant": "A",
+      "video_id": "6b2eb305886519d64e81f1c8"
     }
   },
   "blocked": null,
