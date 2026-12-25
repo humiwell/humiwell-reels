@@ -1527,15 +1527,19 @@
       "music": {
         "mode": "none"
       },
+      "post_urn": "urn:li:ugcPost:7542307369767202816",
+      "posted_at": "2026-12-25T19:16:12.904406+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Last week 95. Today 97.5",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542307369767202816/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7542307369767202816",
       "video_urn": "urn:li:video:D4E10AQGksJpdPbcXiQ"
     }
   },
   "calls": {
-    "count": 26,
+    "count": 27,
     "day": "2026-12-25"
   },
   "issues": {},
