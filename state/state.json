@@ -3063,6 +3063,33 @@
         }
       }
     },
+    "2026-12-25": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "C",
+        "A",
+        "B",
+        "F"
+      ],
+      "reel": "twixmas-focus",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "C": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -3452,6 +3479,21 @@
         }
       }
     },
+    "pod-2026-12-25": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "humaira-osteoporosis-starts-in-your-30s-podcast-st",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        }
+      }
+    },
     "song-2026-12-21": {
       "audio": {
         "id": null,
@@ -3537,6 +3579,20 @@
           "posted_at": "2026-12-24T18:30:51.573772+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "song-2026-12-25": {
+      "audio": null,
+      "kind": "song",
+      "order": [
+        "A"
+      ],
+      "reel": "launch-ninety-seven-and-a-half",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
