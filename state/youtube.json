@@ -999,6 +999,20 @@
       "variant": "B",
       "video_id": "r0QjduXTuJo"
     },
+    "2026-12-22": {
+      "attempts": 1,
+      "claimed_at": "2026-12-25T18:01:12.115035+00:00",
+      "marker": "hw-2026-12-22-F",
+      "music": {
+        "mode": "add",
+        "track": "02-the-swan-the-soundlings.mp3"
+      },
+      "privacy_requested": "public",
+      "reason": "winner from Instagram results",
+      "status": "uploading",
+      "title": "7 lazy ways to look after yourself at Christmas",
+      "variant": "F"
+    },
     "pod-2026-11-22": {
       "adopted": true,
       "attempts": 1,
