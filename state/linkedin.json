@@ -810,10 +810,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7542288537480519680",
+      "posted_at": "2026-12-25T18:01:29.483162+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 lazy ways to look after yourself at Christmas",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542288537480519680/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7542288537480519680",
       "video_urn": "urn:li:video:D4E10AQESzZXv9Cn4NA"
     },
     "pod-2026-11-22": {
@@ -1515,7 +1519,7 @@
     }
   },
   "calls": {
-    "count": 17,
+    "count": 18,
     "day": "2026-12-25"
   },
   "issues": {},
