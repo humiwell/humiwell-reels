@@ -1,0 +1,52 @@
+{
+  "post_date": "2026-12-23",
+  "key": "song-2026-12-23",
+  "kind": "song",
+  "reel": "launch-without-the-guesswork",
+  "audio": {
+    "id": null,
+    "note": "own sound (song reel), no track added"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "app launch",
+      "hook": "Build muscle without the guesswork.",
+      "length_s": 32.25,
+      "slot": 1,
+      "posted_at": "2026-12-23T18:30:50.745899+00:00",
+      "media_id": "17920107180278945",
+      "permalink": "https://www.instagram.com/reel/DhTRstaBXGt/",
+      "raw": {
+        "reach": 80,
+        "views": 80,
+        "ig_reels_avg_watch_time": 1206,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "reels_skip_rate": 96.2,
+        "total_interactions": 0,
+        "follows": null
+      },
+      "reach": 80,
+      "views": 80,
+      "avg_watch_s": 1.21,
+      "watch_pct": 3.7,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "follows": null,
+      "skip_rate": 96.2,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}

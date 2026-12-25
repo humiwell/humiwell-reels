@@ -2909,8 +2909,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhSJntlqJwr/",
         "page": "421f663523bd810d990cfbcfe266b087",
-        "posted": true
+        "posted": true,
+        "winner": "F"
       },
       "order": [
         "A",
@@ -2919,7 +2921,7 @@
         "D"
       ],
       "reel": "christmas-full-house",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901674958683021",
@@ -3085,7 +3087,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd81b596a7e67d66c7c837",
+        "posted": true
+      },
       "order": [
         "C",
         "A",
@@ -3456,7 +3461,7 @@
         "A"
       ],
       "reel": "humaira-is-white-rice-at-night-bad-for-you-style-2",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901771942683021",
@@ -3592,7 +3597,7 @@
         "A"
       ],
       "reel": "launch-without-the-guesswork",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901814860683021",
