@@ -1520,10 +1520,22 @@
       "variant": "A",
       "video_id": "urn:li:ugcPost:7541945008149590016",
       "video_urn": "urn:li:video:D4E10AQF32xBpuzNANQ"
+    },
+    "song-2026-12-25-ad": {
+      "caption_source": "manifest linkedin.caption",
+      "claimed_at": "2026-12-25T19:16:12.904406+00:00",
+      "music": {
+        "mode": "none"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Last week 95. Today 97.5",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGksJpdPbcXiQ"
     }
   },
   "calls": {
-    "count": 18,
+    "count": 26,
     "day": "2026-12-25"
   },
   "issues": {},
