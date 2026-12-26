@@ -1,0 +1,52 @@
+{
+  "post_date": "2026-12-24",
+  "key": "song-2026-12-24",
+  "kind": "song",
+  "reel": "launch-the-plate",
+  "audio": {
+    "id": null,
+    "note": "own sound (song reel), no track added"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "app launch",
+      "hook": "How many calories were under it?",
+      "length_s": 35.2,
+      "slot": 1,
+      "posted_at": "2026-12-24T18:30:51.573772+00:00",
+      "media_id": "17985477947981274",
+      "permalink": "https://www.instagram.com/reel/DhV2fwcB8Nq/",
+      "raw": {
+        "reach": 258,
+        "views": 358,
+        "ig_reels_avg_watch_time": 6832,
+        "shares": 0,
+        "saved": 0,
+        "likes": 20,
+        "comments": 0,
+        "reels_skip_rate": 58.4,
+        "total_interactions": 20,
+        "follows": null
+      },
+      "reach": 258,
+      "views": 358,
+      "avg_watch_s": 6.83,
+      "watch_pct": 19.4,
+      "shares": 0,
+      "saved": 0,
+      "likes": 20,
+      "comments": 0,
+      "follows": null,
+      "skip_rate": 58.4,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}

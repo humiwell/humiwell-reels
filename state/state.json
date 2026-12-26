@@ -2970,8 +2970,10 @@
       },
       "kind": "broll",
       "notion": {
+        "link": "https://www.instagram.com/reel/DhTfhXxSz8r/",
         "page": "421f663523bd815b9a7ac39bb776e9ff",
-        "posted": true
+        "posted": true,
+        "winner": "F"
       },
       "order": [
         "B",
@@ -2980,7 +2982,7 @@
         "A"
       ],
       "reel": "sleep-reset",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901892659683021",
@@ -3146,7 +3148,10 @@
         "type": "music"
       },
       "kind": "broll",
-      "notion": {},
+      "notion": {
+        "page": "421f663523bd81fa8eb2c45ab3eb9258",
+        "posted": true
+      },
       "order": [
         "A",
         "B",
@@ -3552,7 +3557,7 @@
         "A"
       ],
       "reel": "sajjad-box-breathing-before-a-hard-conversation-st",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901888741683021",
@@ -3710,7 +3715,7 @@
         "A"
       ],
       "reel": "launch-the-plate",
-      "results_done": false,
+      "results_done": true,
       "variants": {
         "A": {
           "container_id": "17901935697683021",

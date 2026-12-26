@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-24",
+  "key": "pod-2026-12-24",
+  "kind": "podcast",
+  "reel": "sajjad-box-breathing-before-a-hard-conversation-st",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Sajjad: box breathing before a hard conversation (style 2)",
+      "length_s": 77.77,
+      "slot": 1,
+      "posted_at": "2026-12-24T11:45:53.534194+00:00",
+      "media_id": "18134335267959098",
+      "permalink": "https://www.instagram.com/reel/DhVILudp1C8/",
+      "raw": {
+        "reach": 208,
+        "views": 304,
+        "ig_reels_avg_watch_time": 5295,
+        "shares": 0,
+        "saved": 0,
+        "likes": 18,
+        "comments": 0,
+        "reels_skip_rate": 68,
+        "total_interactions": 18,
+        "follows": null
+      },
+      "reach": 208,
+      "views": 304,
+      "avg_watch_s": 5.29,
+      "watch_pct": 6.8,
+      "shares": 0,
+      "saved": 0,
+      "likes": 18,
+      "comments": 0,
+      "follows": null,
+      "skip_rate": 68,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
