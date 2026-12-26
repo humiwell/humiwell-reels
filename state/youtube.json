@@ -2163,6 +2163,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "How many calories are on your plate? #shorts",
       "upload_status": "processed",
