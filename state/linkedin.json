@@ -1425,6 +1425,19 @@
       "video_id": "urn:li:ugcPost:7542194546114215936",
       "video_urn": "urn:li:video:D4E10AQGRodAi8Slx8Q"
     },
+    "pod-2026-12-26": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-26T11:48:03.077399+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Humaira: Calorie Camera at my favourite restaurant (vlog style)",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQH0fQ2qpJJvAA"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -1539,7 +1552,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 10,
     "day": "2026-12-26"
   },
   "issues": {},
