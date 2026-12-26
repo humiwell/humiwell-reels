@@ -130,3 +130,25 @@ def test_every_real_manifest(capsys):
                 or m.get("tools_link") is False)   # a reel Sajjad wanted with no link (Just thoughts, 21 Dec 2026)
         assert d.splitlines()[-1].count("#") <= 3
         print("  " + d.replace("\n", "\n  "))
+
+
+@pytest.mark.parametrize("raw, want", [
+    ("Sajjad: put that thought on trial (style 2)", "Sajjad: put that thought on trial"),
+    ("Humaira: osteoporosis starts in your 30s (podcast style 2)", "Humaira: osteoporosis starts in your 30s"),
+    ("Humaira: Calorie Camera at my favourite restaurant (vlog style)",
+     "Humaira: Calorie Camera at my favourite restaurant"),
+    ("Still bloated? [Podcast Welly style]", "Still bloated?"),
+    ("Still bloated? - podcast style 2", "Still bloated?"),
+    ("Our cinema snack swap (Dune 3)", "Our cinema snack swap (Dune 3)"),
+    ("We are shutting down (60+ free tools)", "We are shutting down (60+ free tools)"),
+    ("Eat Mediterranean style", "Eat Mediterranean style"),
+    ("My favourite podcast", "My favourite podcast"),
+])
+def test_internal_format_labels_never_reach_a_public_title(raw, want):
+    from linkedin import text as LX
+    from pinterest import text as PX
+    m = {"youtube": {"title": raw}}
+    assert text.make_title(raw, {}) == want
+    assert text.make_title("x", {}, m) == want
+    assert LX.video_title(raw) == want
+    assert PX.title(raw) == want

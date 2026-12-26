@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from reels.common import check_manifest, load_state  # noqa: E402
+from shorts.text import strip_labels  # noqa: E402
 
 REPO = "humiwell/humiwell-reels"
 FFPROBE_GUESSES = [
@@ -76,6 +77,8 @@ def main(argv=None):
     ap.add_argument("--kind", default="podcast", choices=["podcast", "song"], help="song needs --posted-by-hand")
     ap.add_argument("--key-suffix", default="", help="e.g. -2 for a second one on the same date")
     a = ap.parse_args(argv)
+    a.topic = strip_labels(a.topic)      # "(podcast style 2)" is our own label, never public
+    a.youtube_title = strip_labels(a.youtube_title)
 
     day = date.fromisoformat(a.date).isoformat()
     if a.kind == "song" and not a.posted_by_hand:

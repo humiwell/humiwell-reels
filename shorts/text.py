@@ -84,9 +84,24 @@ def sentence_case(text, keep_caps=(), proper_nouns=()):
     return out
 
 
+# Our own names for how a reel was edited. They sit in the Notion Topic, e.g. "(podcast style 2)", "(vlog style)",
+# and must never be public (26 Dec 2026). Other brackets, like "(Dune 3)" or "(60+ free tools)", stay.
+_FORMAT = r"(?:podcasts?|vlogs?|welly|talking[ -]?heads?|cutaway|b-?roll)"
+_LABEL = rf"(?:{_FORMAT}(?:[ -]+{_FORMAT})*(?:[ -]+style)?(?:[ -]*v?\d+)?|style[ -]*\d+)"
+_LABEL_IN_BRACKETS = re.compile(rf"\s*[(\[]\s*{_LABEL}\s*[)\]]", re.I)
+_LABEL_AT_END = re.compile(rf"\s*(?:\s[-\u2013\u2014|]|[,:])\s*(?:(?:{_FORMAT}[ -]+)+style(?:[ -]*\d+)?|style[ -]*\d+)\s*$", re.I)
+
+
+def strip_labels(title):
+    """The title without our internal format labels."""
+    t = _LABEL_AT_END.sub("", _LABEL_IN_BRACKETS.sub("", str(title or "")))
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def shorten_title(title):
-    """At most 100 characters (YouTube's limit), aiming for 70, cut only at a sentence end or a word end."""
-    title = re.sub(r"\s+", " ", clean(title)).strip()
+    """At most 100 characters (YouTube's limit), aiming for 70, cut only at a sentence end or a word end.
+    YouTube, LinkedIn and Pinterest titles all pass through here, so internal labels are removed here."""
+    title = strip_labels(clean(title))
     if len(title) <= TITLE_AIM:
         return _tidy_end(title)
     ends = [m.end() for m in re.finditer(r"[.!?](?=\s|$)", title)]
