@@ -3124,6 +3124,33 @@
         }
       }
     },
+    "2026-12-26": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "A",
+        "B",
+        "F",
+        "D"
+      ],
+      "reel": "men-forget-resolutions",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "D": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
@@ -3545,6 +3572,21 @@
           "posted_at": "2026-12-25T11:45:59.808983+00:00",
           "slot": 1,
           "status": "posted"
+        }
+      }
+    },
+    "pod-2026-12-26": {
+      "audio": null,
+      "kind": "podcast",
+      "notion": {},
+      "order": [
+        "A"
+      ],
+      "reel": "humaira-calorie-camera-at-my-favourite-restaurant-",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
         }
       }
     },
