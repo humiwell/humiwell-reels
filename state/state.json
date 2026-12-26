@@ -3581,9 +3581,22 @@
       }
     },
     "pod-2026-12-26": {
-      "audio": null,
+      "audio": {
+        "ads_eligible": null,
+        "artist": "Lyle Workman",
+        "duration_ms": 148081,
+        "id": "373762533071591",
+        "note": "approved list",
+        "pinned": true,
+        "title": "Pearl of Wisdom",
+        "type": "music"
+      },
+      "caption": "Comment CALORIES for your free calorie camera: snap your plate, get an estimate of the calories and add it to your tracker in seconds.\n\nHow many calories are on your restaurant plate? \ud83c\udf7d\ufe0f\n\nEating out is the hardest time to keep track. There's no label on the plate, so Humaira took a photo of her mixed kebab plate at her favourite restaurant. The Calorie Camera estimated about 929 calories, and once she added it to her tracker it showed she'd gone 104 over her goal for the day.\n\nSo she didn't skip dinner or feel guilty. She had some and packed the rest for tomorrow. Same meal, enjoyed twice.\n\nIt also keeps a food diary, so you can look back at your week and spot your trends.\n\nNow your turn: what's the one restaurant meal you never want to give up? Tell us below.\n\nSave this for your next meal out, and send it to the friend who always says \"I'll start Monday\".\n\n#CalorieCounting #EatingOut #HealthyHabits #FoodDiary #UKWellness",
+      "freebie_link": "https://humiwell.co.uk/tools/calories/",
       "kind": "podcast",
-      "notion": {},
+      "notion": {
+        "page": "43cf663523bd816d9fdfccd5fb39550c"
+      },
       "order": [
         "A"
       ],
@@ -3591,7 +3604,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "container_id": "17902167030683021",
+          "status": "container"
         }
       }
     },
