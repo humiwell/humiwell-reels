@@ -600,6 +600,10 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "notion": {
+        "link": "https://twitter.com/i/web/status/2136791345658208601",
+        "page": "43cf663523bd816d9fdfccd5fb39550c"
+      },
       "post_id": "6b2fa9971a1001eb1fb2b27c",
       "posted_at": "2026-12-26T11:48:51.392Z",
       "reason": "version A (set in config)",
