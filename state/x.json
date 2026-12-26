@@ -277,6 +277,36 @@
       "variant": "F",
       "video_id": "6b2ea1c2450feaaa94140888"
     },
+    "2026-12-23": {
+      "attempts": 0,
+      "claimed_at": "2026-12-26T17:02:48.086666+00:00",
+      "marker": "hw-x-2026-12-23-F",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "request": {
+        "content": "Four days off, late films and a fridge full of food at midnight. No wonder Boxing Day sleep feels broken.\n\nThis year the bank holiday moves to Monday 28 December, so you've got a long weekend to get back on track.\n\n#SleepTipsUK #BoxingDay\nFree tools: link in bio",
+        "externalId": "hw-x-2026-12-23-F",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1798304581113_e8114b7e53e2b8c1_2026-12-23_F_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "scheduledFor": "2026-12-26T18:00:00Z"
+      },
+      "scheduled_for": "2026-12-26T18:00:00Z",
+      "status": "posting",
+      "variant": "F"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
