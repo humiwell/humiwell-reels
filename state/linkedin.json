@@ -831,10 +831,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7542650869893226496",
+      "posted_at": "2026-12-26T18:01:18.669826+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 lazy ways to reset your sleep",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542650869893226496/",
       "variant": "F",
+      "video_id": "urn:li:ugcPost:7542650869893226496",
       "video_urn": "urn:li:video:D4E10AQFWA6uJbiSxgw"
     },
     "pod-2026-11-22": {
@@ -1573,7 +1577,7 @@
     }
   },
   "calls": {
-    "count": 18,
+    "count": 19,
     "day": "2026-12-26"
   },
   "issues": {},
