@@ -3185,6 +3185,33 @@
         }
       }
     },
+    "2026-12-27": {
+      "audio": null,
+      "kind": "broll",
+      "notion": {},
+      "order": [
+        "B",
+        "F",
+        "C",
+        "A"
+      ],
+      "reel": "snoring",
+      "results_done": false,
+      "variants": {
+        "A": {
+          "status": "pending"
+        },
+        "B": {
+          "status": "pending"
+        },
+        "C": {
+          "status": "pending"
+        },
+        "F": {
+          "status": "pending"
+        }
+      }
+    },
     "pod-2026-12-10": {
       "audio": {
         "ads_eligible": null,
