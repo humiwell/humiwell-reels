@@ -852,10 +852,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7543013242730627072",
+      "posted_at": "2026-12-27T18:01:13.602998+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 January mistakes a detox won't fix",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543013242730627072/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7543013242730627072",
       "video_urn": "urn:li:video:D4E10AQEAXtAPRx3upA"
     },
     "pod-2026-11-22": {
@@ -1594,7 +1598,7 @@
     }
   },
   "calls": {
-    "count": 7,
+    "count": 8,
     "day": "2026-12-27"
   },
   "issues": {},
