@@ -1,7 +1,53 @@
 {
- "updated_at": "2026-12-27T06:46:04+00:00",
+ "updated_at": "2026-12-27T14:00:05+00:00",
  "pending_insights": 0,
  "media": [
+  {
+   "id": "17930983176203601",
+   "caption": "Most resolutions are too big. Gym every day, no sugar, run a marathon. Most of us know how that goes by February.\n\nSmall habits last longer.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dhc7vSChPEy/",
+   "timestamp": "2026-12-27T12:32:05+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "is_trial": true,
+   "insights": {
+    "views": 1621,
+    "reach": 1036,
+    "saved": 1,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7633,
+    "follows": null
+   },
+   "insights_at": "2026-12-27T14:00:05+00:00"
+  },
+  {
+   "id": "17916786165310656",
+   "caption": "Most resolutions are too big. Gym every day, no sugar, run a marathon. Most of us know how that goes by February.\n\nSmall habits last longer.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dhccx4pTz3u/",
+   "timestamp": "2026-12-27T08:01:27+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "is_trial": true,
+   "insights": {
+    "views": 1901,
+    "reach": 1143,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 9235,
+    "follows": null
+   },
+   "insights_at": "2026-12-27T14:00:05+00:00"
+  },
   {
    "id": "18355298968250328",
    "caption": "Most resolutions are too big. Gym every day, no sugar, run a marathon. Most of us know how that goes by February.\n\nSmall habits last longer.",
@@ -78,8 +124,8 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhaRvuaqMdI/",
    "timestamp": "2026-12-26T11:47:02+0000",
-   "like_count": 16,
-   "comments_count": 2,
+   "like_count": 17,
+   "comments_count": 4,
    "is_trial": true,
    "insights": {
     "views": 559,
@@ -216,8 +262,8 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhXs9bnNE_g/",
    "timestamp": "2026-12-25T11:47:07+0000",
-   "like_count": 11,
-   "comments_count": 0,
+   "like_count": 12,
+   "comments_count": 2,
    "is_trial": true,
    "insights": {
     "views": 280,
@@ -285,7 +331,7 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhV2fwcB8Nq/",
    "timestamp": "2026-12-24T18:31:30+0000",
-   "like_count": 22,
+   "like_count": 23,
    "comments_count": 0,
    "is_trial": true,
    "insights": {
@@ -3528,7 +3574,7 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DgN5396pTrV/",
    "timestamp": "2026-11-26T19:55:40+0000",
-   "like_count": 108,
+   "like_count": 109,
    "comments_count": 1,
    "is_trial": true,
    "insights": {
@@ -6852,52 +6898,6 @@
     "comments": 0,
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 2108,
-    "follows": null
-   },
-   "insights_at": "2026-11-26T08:09:18+00:00"
-  },
-  {
-   "id": "17998724667046448",
-   "caption": "Movember is about men’s health, and most of us don’t think about nutrition beyond protein.\n\nThe numbers say we should. An analysis of the UK",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "permalink": "https://www.instagram.com/p/DfpHGihDC0L/",
-   "timestamp": "2026-11-12T12:58:50+0000",
-   "like_count": 13,
-   "comments_count": 0,
-   "is_trial": false,
-   "insights": {
-    "views": 247,
-    "reach": 98,
-    "saved": 0,
-    "shares": 0,
-    "likes": 12,
-    "comments": 0,
-    "total_interactions": 12,
-    "ig_reels_avg_watch_time": null,
-    "follows": 0
-   },
-   "insights_at": "2026-11-26T08:09:18+00:00"
-  },
-  {
-   "id": "17894147475617967",
-   "caption": "Seven small swaps for your mornings this week.\n\nGrey November mornings make it very easy to stay in bed until the last second, grab a coffee",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DfpGaYtgZ_f/",
-   "timestamp": "2026-11-12T12:53:49+0000",
-   "like_count": 4,
-   "comments_count": 0,
-   "is_trial": true,
-   "insights": {
-    "views": 1916,
-    "reach": 1181,
-    "saved": 4,
-    "shares": 0,
-    "likes": 4,
-    "comments": 0,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 11080,
     "follows": null
    },
    "insights_at": "2026-11-26T08:09:18+00:00"
