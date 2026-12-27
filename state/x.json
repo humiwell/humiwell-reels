@@ -299,34 +299,19 @@
       "video_id": "6b2ff3481b0de5c1f9a222e5"
     },
     "2026-12-24": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-27T17:03:12.984434+00:00",
       "marker": "hw-x-2026-12-24-B",
       "music": {
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_id": "6b3144de7bab242b47aeb810",
       "reason": "winner from Instagram results",
-      "request": {
-        "content": "Your liver and kidneys already detox you, every day, for free. A juice cleanse mostly detoxes your bank account.\n\n#WomensWellnessUK #NewYearNewHabits\nFree tools: link in bio",
-        "externalId": "hw-x-2026-12-24-B",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798391003553_00fafb9e194ef0a5_2026-12-24_B_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-27T18:00:00Z"
-      },
       "scheduled_for": "2026-12-27T18:00:00Z",
-      "status": "posting",
-      "variant": "B"
+      "status": "scheduled",
+      "variant": "B",
+      "video_id": "6b3144de7bab242b47aeb810"
     },
     "pod-2026-12-11": {
       "attempts": 1,
