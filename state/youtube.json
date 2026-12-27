@@ -1058,11 +1058,15 @@
         "mode": "add",
         "track": "04-fascination-gregory-allison.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 January mistakes a detox won't fix",
-      "variant": "B"
+      "uploaded_at": "2026-12-27T18:01:13.229079+00:00",
+      "url": "https://youtube.com/shorts/5KV5j7-QEWk",
+      "variant": "B",
+      "video_id": "5KV5j7-QEWk"
     },
     "pod-2026-11-22": {
       "adopted": true,
