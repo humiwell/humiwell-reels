@@ -1,0 +1,52 @@
+{
+  "post_date": "2026-12-25",
+  "key": "song-2026-12-25",
+  "kind": "song",
+  "reel": "launch-ninety-seven-and-a-half",
+  "audio": {
+    "id": null,
+    "note": "own sound (song reel), no track added"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "app launch",
+      "hook": "Last week 95. Today 97.5.",
+      "length_s": 39.4,
+      "slot": 1,
+      "posted_at": "2026-12-25T18:30:51.007731+00:00",
+      "media_id": "17916002406305302",
+      "permalink": "https://www.instagram.com/reel/DhYbSeEh7FK/",
+      "raw": {
+        "reach": 94,
+        "views": 106,
+        "ig_reels_avg_watch_time": 2091,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "reels_skip_rate": 83.5,
+        "total_interactions": 0,
+        "follows": null
+      },
+      "reach": 94,
+      "views": 106,
+      "avg_watch_s": 2.09,
+      "watch_pct": 5.3,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "follows": null,
+      "skip_rate": 83.5,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}

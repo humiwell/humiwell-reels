@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-25",
+  "key": "pod-2026-12-25",
+  "kind": "podcast",
+  "reel": "humaira-osteoporosis-starts-in-your-30s-podcast-st",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Humaira: osteoporosis starts in your 30s (podcast style 2)",
+      "length_s": 64.06,
+      "slot": 1,
+      "posted_at": "2026-12-25T11:45:59.808983+00:00",
+      "media_id": "18423454156094228",
+      "permalink": "https://www.instagram.com/reel/DhXs9bnNE_g/",
+      "raw": {
+        "reach": 200,
+        "views": 291,
+        "ig_reels_avg_watch_time": 5801,
+        "shares": 0,
+        "saved": 0,
+        "likes": 12,
+        "comments": 2,
+        "reels_skip_rate": 74.3,
+        "total_interactions": 14,
+        "follows": null
+      },
+      "reach": 200,
+      "views": 291,
+      "avg_watch_s": 5.8,
+      "watch_pct": 9.1,
+      "shares": 0,
+      "saved": 0,
+      "likes": 12,
+      "comments": 2,
+      "follows": null,
+      "skip_rate": 74.3,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
