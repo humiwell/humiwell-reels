@@ -307,9 +307,11 @@
         "track": "02-humiwell-easy-day.mp3"
       },
       "post_id": "6b3144de7bab242b47aeb810",
+      "posted_at": "2026-12-27T18:01:17.384Z",
       "reason": "winner from Instagram results",
       "scheduled_for": "2026-12-27T18:00:00Z",
-      "status": "publishing",
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2137247459604676875",
       "variant": "B",
       "video_id": "6b3144de7bab242b47aeb810"
     },
