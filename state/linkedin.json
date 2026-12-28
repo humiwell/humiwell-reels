@@ -1495,10 +1495,14 @@
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7543281865152012288",
+      "posted_at": "2026-12-28T11:48:33.049863+00:00",
       "reason": "version A (set in config)",
-      "status": "posting",
+      "status": "posted",
       "title": "Sajjad: breath, the doorway to the subconscious",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543281865152012288/",
       "variant": "A",
+      "video_id": "urn:li:ugcPost:7543281865152012288",
       "video_urn": "urn:li:video:D4E10AQHHNpDvd-N7DA"
     },
     "song-2026-12-14": {
@@ -1615,7 +1619,7 @@
     }
   },
   "calls": {
-    "count": 10,
+    "count": 11,
     "day": "2026-12-28"
   },
   "issues": {},
