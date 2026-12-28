@@ -656,34 +656,21 @@
       "video_id": "6b2fa9971a1001eb1fb2b27c"
     },
     "pod-2026-12-28": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-28T11:48:10.657396+00:00",
       "marker": "hw-x-pod-2026-12-28-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b324ca9e744f5d367591a6e",
+      "posted_at": "2026-12-28T11:49:13.231Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Why does almost every meditation start with your breath?\n\nMost of what your body does runs without you: your heart beats, your food gets digested, and none of it waits for your permission. Your breath is different.\n\n#meditation #breathwork\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-28-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798458533391_58791bbb92cd60c4_pod-2026-12-28_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-28T11:48:10.657396+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2137516213123125544",
+      "variant": "A",
+      "video_id": "6b324ca9e744f5d367591a6e"
     },
     "song-2026-12-14": {
       "attempts": 1,
