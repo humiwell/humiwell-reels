@@ -328,9 +328,11 @@
         "track": "03-humiwell-bright-morning.mp3"
       },
       "post_id": "6b3295f11fc4425b609421e6",
+      "posted_at": "2026-12-28T18:05:18.766Z",
       "reason": "early leader (not trusted yet) from Instagram results",
       "scheduled_for": "2026-12-28T18:00:00Z",
-      "status": "publishing",
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2137610859677466941",
       "variant": "B",
       "video_id": "6b3295f11fc4425b609421e6"
     },
