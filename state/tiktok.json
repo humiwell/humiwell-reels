@@ -603,48 +603,18 @@
       "video_id": "6b2fa94dcde8a2681c0f4225"
     },
     "pod-2026-12-28": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-28T11:47:55.328037+00:00",
       "marker": "hw-tt-pod-2026-12-28-A",
       "music": {
         "sound": "7315740140126685185"
       },
+      "post_id": "6b324c70b1d6ee23c2401d11",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Why does almost every meditation start with your breath?\n\nMost of what your body does runs without you: your heart beats, your food gets digested, and none of it waits for your permission. Your breath is different. It carries on by itself all day and all night, yet you can also step in and choose how you breathe.\n\nThat makes it a meeting point between what you control and what you don't. A systematic review found that slow breathing promotes autonomic changes, increasing heart rate variability (Zaccaro et al., 2018, Frontiers in Human Neuroscience). So when you slow your breath, you take part in something your body normally does without you.\n\nThat's why I think of breath as a doorway to the subconscious mind.\n\nGet your free guided meditations: humiwell.co.uk/tools/?topic=Meditation\n\n#meditation #breathwork #mindfulness #consciousness #UKWellness",
-        "externalId": "hw-tt-pod-2026-12-28-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-28/2026-12-28_sajjad-breath-the-doorway-to-the-subconscious-styl.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
-            "platform": "tiktok"
-          }
-        ],
-        "publishNow": true,
-        "tiktokSettings": {
-          "allowComment": true,
-          "allowDuet": true,
-          "allowStitch": true,
-          "commercialContentType": "none",
-          "contentPreviewConfirmed": true,
-          "expressConsentGiven": true,
-          "musicSoundInfo": {
-            "musicSoundId": "7315740140126685185",
-            "musicSoundVolume": 12
-          },
-          "privacyLevel": "PUBLIC_TO_EVERYONE",
-          "videoMadeWithAi": false,
-          "videoOriginalSoundVolume": 100
-        }
-      },
       "scheduled_for": "2026-12-28T11:47:55.328037+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "publishing",
+      "variant": "A",
+      "video_id": "6b324c70b1d6ee23c2401d11"
     },
     "song-2026-12-14": {
       "attempts": 1,
