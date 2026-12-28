@@ -873,10 +873,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7543375697164279808",
+      "posted_at": "2026-12-28T18:01:16.802086+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 Twixmas mistakes that fog your brain",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543375697164279808/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7543375697164279808",
       "video_urn": "urn:li:video:D4E10AQFCcmfOOAzahw"
     },
     "pod-2026-11-22": {
@@ -1636,7 +1640,7 @@
     }
   },
   "calls": {
-    "count": 17,
+    "count": 18,
     "day": "2026-12-28"
   },
   "issues": {},
