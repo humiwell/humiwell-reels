@@ -1,44 +1,136 @@
 {
-  "generated_at": "2026-12-28T06:45:59+00:00",
+  "generated_at": "2026-12-28T17:17:05+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 932,
+    "followers_count": 931,
     "follows_count": 16,
-    "media_count": 193,
+    "media_count": 196,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-27T00:00:00+00:00",
     "until": "2026-12-28T00:00:00+00:00",
-    "reach": 4469,
-    "views": 7002,
-    "profile_views": 12,
-    "accounts_engaged": 25,
-    "total_interactions": 36,
+    "reach": 4714,
+    "views": 7490,
+    "profile_views": 13,
+    "accounts_engaged": 28,
+    "total_interactions": 39,
     "follows_and_unfollows": {
       "total": null,
-      "follows": null,
-      "unfollows": null,
-      "net": null
+      "follows": 3,
+      "unfollows": 1,
+      "net": 2
     }
   },
-  "follows_1d": null,
+  "follows_1d": 2,
   "account_28d": {
     "since": "2026-11-30T00:00:00+00:00",
     "until": "2026-12-28T00:00:00+00:00",
-    "reach": 153738,
-    "views": 327939,
-    "profile_views": 501,
-    "accounts_engaged": 1520,
-    "total_interactions": 3024,
+    "reach": 154320,
+    "views": 328427,
+    "profile_views": 502,
+    "accounts_engaged": 1524,
+    "total_interactions": 3027,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 192,
-      "unfollows": 26,
-      "net": 166
+      "follows": 195,
+      "unfollows": 27,
+      "net": 168
     }
   },
   "media": [
+    {
+      "id": "18461695084125054",
+      "caption": "Comment MEDITATION for your free guided meditations 🌬️\n\nWhy does almost every meditation start with your breath?\n\nMost of what your body doe",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhfbXgGBc23/",
+      "timestamp": "2026-12-28T11:47:29+0000",
+      "like_count": 9,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 214,
+        "reach": 161,
+        "saved": 0,
+        "shares": 0,
+        "likes": 9,
+        "comments": 0,
+        "total_interactions": 9,
+        "ig_reels_avg_watch_time": 4101,
+        "follows": null
+      },
+      "insights_at": "2026-12-28T17:17:05+00:00"
+    },
+    {
+      "id": "17927675232467012",
+      "caption": "A little chaos, a lot of learning, some great outfits and becoming a slightly healthier version of ourselves along the way. Grateful for all",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhfRsBqg9wx/",
+      "timestamp": "2026-12-28T10:23:09+0000",
+      "like_count": 27,
+      "comments_count": 2,
+      "is_trial": false,
+      "insights": {
+        "views": 830,
+        "reach": 542,
+        "saved": 0,
+        "shares": 2,
+        "likes": 27,
+        "comments": 2,
+        "total_interactions": 32,
+        "ig_reels_avg_watch_time": 4928,
+        "follows": null
+      },
+      "insights_at": "2026-12-28T17:17:05+00:00"
+    },
+    {
+      "id": "18355650115282244",
+      "caption": "Comment SNORE for your free snoring check 💤\n\nSnoring is the joke in every relationship, until you're the one lying awake at 2am.\n\nThe NHS sa",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhfFAWyNSbh/",
+      "timestamp": "2026-12-28T08:31:26+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 149,
+        "reach": 120,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5694,
+        "follows": null
+      },
+      "insights_at": "2026-12-28T17:17:05+00:00"
+    },
+    {
+      "id": "18121933718163004",
+      "caption": "Comment SNORE for your free snoring check 💤\n\nSnoring is the joke in every relationship, until you're the one lying awake at 2am.\n\nThe NHS sa",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/Dhe60juBmba/",
+      "timestamp": "2026-12-28T07:02:35+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 1654,
+        "reach": 1093,
+        "saved": 4,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 8640,
+        "follows": null
+      },
+      "insights_at": "2026-12-28T17:17:05+00:00"
+    },
     {
       "id": "17984736146915459",
       "caption": "Comment SNORE for your free snoring check 💤\n\nSnoring is the joke in every relationship, until you're the one lying awake at 2am.\n\nThe NHS sa",
@@ -276,7 +368,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhYbSeEh7FK/",
       "timestamp": "2026-12-25T18:31:29+0000",
-      "like_count": 0,
+      "like_count": 11,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -460,7 +552,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhVNS9kSlJs/",
       "timestamp": "2026-12-24T12:31:27+0000",
-      "like_count": 15,
+      "like_count": 16,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -866,109 +958,9 @@
         "follows": null
       },
       "insights_at": "2026-12-28T06:45:59+00:00"
-    },
-    {
-      "id": "18140028658886878",
-      "caption": "I sat under this tree to clear my head. About a minute in, my brain reminded me about the rent and an email I still haven’t replied to 🌳\n\nTh",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhOtCZYMCKG/",
-      "timestamp": "2026-12-21T23:56:28+0000",
-      "like_count": 27,
-      "comments_count": 0,
-      "is_trial": false,
-      "insights": {
-        "views": 504,
-        "reach": 362,
-        "saved": 1,
-        "shares": 0,
-        "likes": 27,
-        "comments": 0,
-        "total_interactions": 28,
-        "ig_reels_avg_watch_time": 4677,
-        "follows": null
-      },
-      "insights_at": "2026-12-28T06:45:59+00:00"
-    },
-    {
-      "id": "18004726818013340",
-      "caption": "Christmas is eating-out season: work lunches, family meals and catch-ups with friends, sometimes three in one week.\n\nYou don't need to skip ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhOV954FZ8T/",
-      "timestamp": "2026-12-21T20:32:37+0000",
-      "like_count": 4,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 2476,
-        "reach": 1380,
-        "saved": 1,
-        "shares": 0,
-        "likes": 4,
-        "comments": 0,
-        "total_interactions": 5,
-        "ig_reels_avg_watch_time": 12607,
-        "follows": null
-      },
-      "insights_at": "2026-12-28T06:45:59+00:00"
-    },
-    {
-      "id": "17918478984595252",
-      "caption": "Comment APP and we'll send you the link 📲\n\nStill logging your workouts in your notes app? Here's what you're missing:\n\n1. Every set saved in",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhOIMgWRY3_/",
-      "timestamp": "2026-12-21T18:32:33+0000",
-      "like_count": 13,
-      "comments_count": 2,
-      "is_trial": true,
-      "insights": {
-        "views": 218,
-        "reach": 169,
-        "saved": 0,
-        "shares": 0,
-        "likes": 13,
-        "comments": 2,
-        "total_interactions": 15,
-        "ig_reels_avg_watch_time": 2858,
-        "follows": null
-      },
-      "insights_at": "2026-12-28T06:45:59+00:00"
-    },
-    {
-      "id": "18119038631210605",
-      "caption": "Christmas is eating-out season: work lunches, family meals and catch-ups with friends, sometimes three in one week.\n\nYou don't need to skip ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhN91h3wRgW/",
-      "timestamp": "2026-12-21T17:02:12+0000",
-      "like_count": 0,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 120,
-        "reach": 97,
-        "saved": 0,
-        "shares": 0,
-        "likes": 0,
-        "comments": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3359,
-        "follows": null
-      },
-      "insights_at": "2026-12-28T06:45:59+00:00"
     }
   ],
   "trending_audio": [
-    {
-      "id": "994267677050442",
-      "title": "We Wish You a Merry Christmas",
-      "artist": "Mercy Worship, WBM Christmas, Astris",
-      "type": "music",
-      "duration_ms": 105117,
-      "ads_eligible": false
-    },
     {
       "id": "411529579281920",
       "title": "Have Yourself A Merry Little Christmas",
@@ -978,11 +970,11 @@
       "ads_eligible": false
     },
     {
-      "id": "3446370445448478",
-      "title": "Holly Jolly Christmas",
-      "artist": "Meghan Trainor",
+      "id": "994267677050442",
+      "title": "We Wish You a Merry Christmas",
+      "artist": "Mercy Worship, WBM Christmas, Astris",
       "type": "music",
-      "duration_ms": 105306,
+      "duration_ms": 105117,
       "ads_eligible": false
     },
     {
@@ -1002,14 +994,6 @@
       "ads_eligible": false
     },
     {
-      "id": "1045280103735229",
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Sabrina Carpenter",
-      "type": "music",
-      "duration_ms": 226713,
-      "ads_eligible": false
-    },
-    {
       "id": "2311855989235805",
       "title": "Merry Christmas (Instrumental)",
       "artist": "Adharsh Arjun",
@@ -1018,11 +1002,19 @@
       "ads_eligible": false
     },
     {
-      "id": "289316868425025",
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
+      "id": "3446370445448478",
+      "title": "Holly Jolly Christmas",
+      "artist": "Meghan Trainor",
       "type": "music",
-      "duration_ms": 272626,
+      "duration_ms": 105306,
+      "ads_eligible": false
+    },
+    {
+      "id": "1045280103735229",
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Sabrina Carpenter",
+      "type": "music",
+      "duration_ms": 226713,
       "ads_eligible": false
     },
     {
@@ -1058,11 +1050,19 @@
       "ads_eligible": false
     },
     {
-      "id": "4251212081689400",
-      "title": "Merry Xmas Everybody",
-      "artist": "Slade",
+      "id": "406872856649851",
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Michael Bublé",
       "type": "music",
-      "duration_ms": 223720,
+      "duration_ms": 232106,
+      "ads_eligible": false
+    },
+    {
+      "id": "289316868425025",
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
+      "type": "music",
+      "duration_ms": 272626,
       "ads_eligible": false
     },
     {
@@ -1074,14 +1074,6 @@
       "ads_eligible": false
     },
     {
-      "id": "327763041657129",
-      "title": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
-      "artist": "The Pogues",
-      "type": "music",
-      "duration_ms": 275896,
-      "ads_eligible": false
-    },
-    {
       "id": "1702545827100087",
       "title": "Twinkling Lights",
       "artist": "Auni",
@@ -1090,11 +1082,19 @@
       "ads_eligible": false
     },
     {
-      "id": "617837080675976",
-      "title": "Santa Claus Is Coming To Town",
-      "artist": "Jackson 5",
+      "id": "800344256434955",
+      "title": "Ain't In LA",
+      "artist": "ADÉLA",
       "type": "music",
-      "duration_ms": 145400,
+      "duration_ms": 184927,
+      "ads_eligible": false
+    },
+    {
+      "id": "200254947461510",
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Kenny G",
+      "type": "music",
+      "duration_ms": 235893,
       "ads_eligible": false
     },
     {
@@ -1114,14 +1114,6 @@
       "ads_eligible": false
     },
     {
-      "id": "218186538911105",
-      "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
-      "artist": "Ennio Morricone",
-      "type": "music",
-      "duration_ms": 203066,
-      "ads_eligible": false
-    },
-    {
       "id": "259920392939670",
       "title": "Christmas Hip Hop",
       "artist": "Tini Mc",
@@ -1130,35 +1122,43 @@
       "ads_eligible": false
     },
     {
+      "id": "4251212081689400",
+      "title": "Merry Xmas Everybody",
+      "artist": "Slade",
+      "type": "music",
+      "duration_ms": 223720,
+      "ads_eligible": false
+    },
+    {
+      "id": "327763041657129",
+      "title": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
+      "artist": "The Pogues",
+      "type": "music",
+      "duration_ms": 275896,
+      "ads_eligible": false
+    },
+    {
+      "id": "791173681432105",
+      "title": "This Year For Christmas",
+      "artist": "Phil Wickham",
+      "type": "music",
+      "duration_ms": 224365,
+      "ads_eligible": false
+    },
+    {
+      "id": "1028373567495484",
+      "title": "Mistletoe",
+      "artist": "Justin Bieber",
+      "type": "music",
+      "duration_ms": 183666,
+      "ads_eligible": false
+    },
+    {
       "id": "775990388248999",
       "title": "Somewhere in My Memory",
       "artist": "The City of Prague Philharmonic Orchestra, Crouch End Festival Chorus",
       "type": "music",
       "duration_ms": 201573,
-      "ads_eligible": false
-    },
-    {
-      "id": "200254947461510",
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Kenny G",
-      "type": "music",
-      "duration_ms": 235893,
-      "ads_eligible": false
-    },
-    {
-      "id": "406872856649851",
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Michael Bublé",
-      "type": "music",
-      "duration_ms": 232106,
-      "ads_eligible": false
-    },
-    {
-      "id": "425362271235571",
-      "title": "I Wish It Could Be Christmas Everyday (2006 Remaster)",
-      "artist": "Wizzard",
-      "type": "music",
-      "duration_ms": 289453,
       "ads_eligible": false
     }
   ],
