@@ -866,6 +866,19 @@
       "video_id": "urn:li:ugcPost:7543013242730627072",
       "video_urn": "urn:li:video:D4E10AQEAXtAPRx3upA"
     },
+    "2026-12-25": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-28T18:01:16.802086+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "7 Twixmas mistakes that fog your brain",
+      "variant": "B",
+      "video_urn": "urn:li:video:D4E10AQFCcmfOOAzahw"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -1623,7 +1636,7 @@
     }
   },
   "calls": {
-    "count": 11,
+    "count": 17,
     "day": "2026-12-28"
   },
   "issues": {},
