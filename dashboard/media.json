@@ -1,7 +1,30 @@
 {
- "updated_at": "2026-12-29T06:45:54+00:00",
+ "updated_at": "2026-12-29T15:28:07+00:00",
  "pending_insights": 0,
  "media": [
+  {
+   "id": "18053741582822126",
+   "caption": "Comment HAIR for your free hair health check: your 3 gentle hair swaps, a shedding check and a note for your GP if your scalp is sore.\n\nTher",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhiAH0xAyhK/",
+   "timestamp": "2026-12-29T11:46:59+0000",
+   "like_count": 13,
+   "comments_count": 0,
+   "is_trial": true,
+   "insights": {
+    "views": 235,
+    "reach": 166,
+    "saved": 0,
+    "shares": 0,
+    "likes": 13,
+    "comments": 0,
+    "total_interactions": 13,
+    "ig_reels_avg_watch_time": 6652,
+    "follows": null
+   },
+   "insights_at": "2026-12-29T15:28:07+00:00"
+  },
   {
    "id": "18461695084125054",
    "caption": "Comment MEDITATION for your free guided meditations 🌬️\n\nWhy does almost every meditation start with your breath?\n\nMost of what your body doe",
@@ -9,7 +32,7 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhfbXgGBc23/",
    "timestamp": "2026-12-28T11:47:29+0000",
-   "like_count": 13,
+   "like_count": 15,
    "comments_count": 0,
    "is_trial": true,
    "insights": {
@@ -32,7 +55,7 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhfRsBqg9wx/",
    "timestamp": "2026-12-28T10:23:09+0000",
-   "like_count": 35,
+   "like_count": 39,
    "comments_count": 2,
    "is_trial": false,
    "insights": {
@@ -2539,7 +2562,7 @@
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DgqXySVlbO-/",
    "timestamp": "2026-12-07T21:15:47+0000",
-   "like_count": 14,
+   "like_count": 15,
    "comments_count": 0,
    "is_trial": true,
    "insights": {
@@ -6878,29 +6901,6 @@
     "follows": null
    },
    "insights_at": "2026-11-27T08:08:01+00:00"
-  },
-  {
-   "id": "18157995895522183",
-   "caption": "Seven small swaps for your evenings this week.\n\nMost of it is boring on purpose. Number 2 is the big one. Alcohol might knock you out, but i",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DfrC3_hAmfP/",
-   "timestamp": "2026-11-13T07:00:53+0000",
-   "like_count": 2,
-   "comments_count": 0,
-   "is_trial": true,
-   "insights": {
-    "views": 2015,
-    "reach": 1200,
-    "saved": 4,
-    "shares": 0,
-    "likes": 2,
-    "comments": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 10638,
-    "follows": null
-   },
-   "insights_at": "2026-11-26T08:09:18+00:00"
   }
  ]
 }

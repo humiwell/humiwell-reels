@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T06:45:54+00:00",
+  "generated_at": "2026-12-29T15:28:07+00:00",
   "profile": {
     "id": "17841480490600627",
     "followers_count": 931,
     "follows_count": 16,
-    "media_count": 196,
+    "media_count": 197,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-28T00:00:00+00:00",
     "until": "2026-12-29T00:00:00+00:00",
-    "reach": 1900,
-    "views": 3374,
+    "reach": 1920,
+    "views": 3411,
     "profile_views": 15,
-    "accounts_engaged": 43,
-    "total_interactions": 74,
+    "accounts_engaged": 44,
+    "total_interactions": 77,
     "follows_and_unfollows": {
       "total": null,
       "follows": null,
@@ -27,10 +27,10 @@
     "since": "2026-12-01T00:00:00+00:00",
     "until": "2026-12-29T00:00:00+00:00",
     "reach": 154101,
-    "views": 324250,
+    "views": 324287,
     "profile_views": 500,
     "accounts_engaged": 1512,
-    "total_interactions": 3034,
+    "total_interactions": 3037,
     "follows_and_unfollows": {
       "total": null,
       "follows": 186,
@@ -40,13 +40,36 @@
   },
   "media": [
     {
+      "id": "18053741582822126",
+      "caption": "Comment HAIR for your free hair health check: your 3 gentle hair swaps, a shedding check and a note for your GP if your scalp is sore.\n\nTher",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "permalink": "https://www.instagram.com/reel/DhiAH0xAyhK/",
+      "timestamp": "2026-12-29T11:46:59+0000",
+      "like_count": 13,
+      "comments_count": 0,
+      "is_trial": true,
+      "insights": {
+        "views": 235,
+        "reach": 166,
+        "saved": 0,
+        "shares": 0,
+        "likes": 13,
+        "comments": 0,
+        "total_interactions": 13,
+        "ig_reels_avg_watch_time": 6652,
+        "follows": null
+      },
+      "insights_at": "2026-12-29T15:28:07+00:00"
+    },
+    {
       "id": "18461695084125054",
       "caption": "Comment MEDITATION for your free guided meditations 🌬️\n\nWhy does almost every meditation start with your breath?\n\nMost of what your body doe",
       "media_type": "VIDEO",
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhfbXgGBc23/",
       "timestamp": "2026-12-28T11:47:29+0000",
-      "like_count": 13,
+      "like_count": 15,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -69,7 +92,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhfRsBqg9wx/",
       "timestamp": "2026-12-28T10:23:09+0000",
-      "like_count": 35,
+      "like_count": 39,
       "comments_count": 2,
       "is_trial": false,
       "insights": {
@@ -935,152 +958,9 @@
         "follows": null
       },
       "insights_at": "2026-12-29T06:45:54+00:00"
-    },
-    {
-      "id": "18475366894185849",
-      "caption": "Christmas is eating-out season: work lunches, family meals and catch-ups with friends, sometimes three in one week.\n\nYou don't need to skip ",
-      "media_type": "VIDEO",
-      "media_product_type": "REELS",
-      "permalink": "https://www.instagram.com/reel/DhPkziIuuq-/",
-      "timestamp": "2026-12-22T08:01:26+0000",
-      "like_count": 2,
-      "comments_count": 0,
-      "is_trial": true,
-      "insights": {
-        "views": 3299,
-        "reach": 1688,
-        "saved": 0,
-        "shares": 1,
-        "likes": 2,
-        "comments": 0,
-        "total_interactions": 4,
-        "ig_reels_avg_watch_time": 13720,
-        "follows": null
-      },
-      "insights_at": "2026-12-29T06:45:54+00:00"
     }
   ],
   "trending_audio": [
-    {
-      "id": "411529579281920",
-      "title": "Have Yourself A Merry Little Christmas",
-      "artist": "Frank Sinatra",
-      "type": "music",
-      "duration_ms": 236733,
-      "ads_eligible": false
-    },
-    {
-      "id": "994267677050442",
-      "title": "We Wish You a Merry Christmas",
-      "artist": "Mercy Worship, WBM Christmas, Astris",
-      "type": "music",
-      "duration_ms": 105117,
-      "ads_eligible": false
-    },
-    {
-      "id": "944456601590030",
-      "title": "Merry Christmas",
-      "artist": "Vladimir Takinov",
-      "type": "music",
-      "duration_ms": 105834,
-      "ads_eligible": false
-    },
-    {
-      "id": "796832527780632",
-      "title": "One More Sleep",
-      "artist": "Leona Lewis",
-      "type": "music",
-      "duration_ms": 239586,
-      "ads_eligible": false
-    },
-    {
-      "id": "2311855989235805",
-      "title": "Merry Christmas (Instrumental)",
-      "artist": "Adharsh Arjun",
-      "type": "music",
-      "duration_ms": 113307,
-      "ads_eligible": false
-    },
-    {
-      "id": "3446370445448478",
-      "title": "Holly Jolly Christmas",
-      "artist": "Meghan Trainor",
-      "type": "music",
-      "duration_ms": 105306,
-      "ads_eligible": false
-    },
-    {
-      "id": "1045280103735229",
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Sabrina Carpenter",
-      "type": "music",
-      "duration_ms": 226713,
-      "ads_eligible": false
-    },
-    {
-      "id": "236247110451646",
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
-      "type": "music",
-      "duration_ms": 184360,
-      "ads_eligible": false
-    },
-    {
-      "id": "146343409770944",
-      "title": "Happy Xmas (War Is Over) (Ultimate Mix)",
-      "artist": "John Lennon, Yoko Ono",
-      "type": "music",
-      "duration_ms": 215695,
-      "ads_eligible": false
-    },
-    {
-      "id": "772760678719649",
-      "title": "Have Yourself A Merry Little Christmas",
-      "artist": "Piano Seasons, The Christmas Collective",
-      "type": "music",
-      "duration_ms": 133440,
-      "ads_eligible": false
-    },
-    {
-      "id": "1328113189531165",
-      "title": "Carol of the Bells",
-      "artist": "Cimorelli",
-      "type": "music",
-      "duration_ms": 87549,
-      "ads_eligible": false
-    },
-    {
-      "id": "406872856649851",
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Michael Bublé",
-      "type": "music",
-      "duration_ms": 232106,
-      "ads_eligible": false
-    },
-    {
-      "id": "289316868425025",
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "type": "music",
-      "duration_ms": 272626,
-      "ads_eligible": false
-    },
-    {
-      "id": "496286436478789",
-      "title": "Somewhere in My Memory from Home Alone Christmas Movie (Chorus & Orchestra Version)",
-      "artist": "John Williams",
-      "type": "music",
-      "duration_ms": 63973,
-      "ads_eligible": false
-    },
-    {
-      "id": "1702545827100087",
-      "title": "Twinkling Lights",
-      "artist": "Auni",
-      "type": "music",
-      "duration_ms": 212458,
-      "ads_eligible": false
-    },
     {
       "id": "800344256434955",
       "title": "Ain't In LA",
@@ -1090,75 +970,195 @@
       "ads_eligible": false
     },
     {
-      "id": "200254947461510",
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Kenny G",
+      "id": "3066000936878288",
+      "title": "is it new years yet?",
+      "artist": "Sabrina Carpenter",
       "type": "music",
-      "duration_ms": 235893,
+      "duration_ms": 158580,
       "ads_eligible": false
     },
     {
-      "id": "3362908543881904",
-      "title": "T'was the Night Before Christmas (1953 Version)",
-      "artist": "Perry Como",
+      "id": "2368953103910396",
+      "title": "Close Up (Sollos Relax Mix)",
+      "artist": "Olivia Dean",
       "type": "music",
-      "duration_ms": 224773,
+      "duration_ms": 196945,
       "ads_eligible": false
     },
     {
-      "id": "203193731254034",
-      "title": "All I Want For Christmas Is You (Magical Christmas Mix)",
-      "artist": "Mariah Carey",
+      "id": "1157578668836108",
+      "title": "Angel Of My Dreams",
+      "artist": "JADE",
       "type": "music",
-      "duration_ms": 269869,
+      "duration_ms": 197639,
       "ads_eligible": false
     },
     {
-      "id": "259920392939670",
-      "title": "Christmas Hip Hop",
-      "artist": "Tini Mc",
+      "id": "370698360073920",
+      "title": "Viva La Vida",
+      "artist": "Coldplay",
       "type": "music",
-      "duration_ms": 210006,
+      "duration_ms": 241426,
       "ads_eligible": false
     },
     {
-      "id": "4251212081689400",
-      "title": "Merry Xmas Everybody",
-      "artist": "Slade",
+      "id": "1183886391162658",
+      "title": "Geeked",
+      "artist": "West Coast 4 Life",
       "type": "music",
-      "duration_ms": 223720,
+      "duration_ms": 194144,
       "ads_eligible": false
     },
     {
-      "id": "327763041657129",
-      "title": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
-      "artist": "The Pogues",
+      "id": "1925792488382219",
+      "title": "Get Ready for 2027",
+      "artist": "SVBenz",
       "type": "music",
-      "duration_ms": 275896,
+      "duration_ms": 141207,
       "ads_eligible": false
     },
     {
-      "id": "791173681432105",
-      "title": "This Year For Christmas",
-      "artist": "Phil Wickham",
+      "id": "1213759944403168",
+      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+      "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
       "type": "music",
-      "duration_ms": 224365,
+      "duration_ms": 296673,
       "ads_eligible": false
     },
     {
-      "id": "1028373567495484",
-      "title": "Mistletoe",
-      "artist": "Justin Bieber",
+      "id": "1066217606124716",
+      "title": "Aeroplane",
+      "artist": "Sushin Shyam, Gana Bala, Rajpriyan",
       "type": "music",
-      "duration_ms": 183666,
+      "duration_ms": 147317,
       "ads_eligible": false
     },
     {
-      "id": "775990388248999",
-      "title": "Somewhere in My Memory",
-      "artist": "The City of Prague Philharmonic Orchestra, Crouch End Festival Chorus",
+      "id": "158225598186321",
+      "title": "Best of My Love",
+      "artist": "The Emotions",
       "type": "music",
-      "duration_ms": 201573,
+      "duration_ms": 219933,
+      "ads_eligible": false
+    },
+    {
+      "id": "1970232203021859",
+      "title": "Rang",
+      "artist": "Manni Sandhu, Hustinder",
+      "type": "music",
+      "duration_ms": 386125,
+      "ads_eligible": false
+    },
+    {
+      "id": "832229768738606",
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "type": "music",
+      "duration_ms": 159245,
+      "ads_eligible": false
+    },
+    {
+      "id": "183075332408749",
+      "title": "Hedwig's Theme",
+      "artist": "John Williams",
+      "type": "music",
+      "duration_ms": 311000,
+      "ads_eligible": false
+    },
+    {
+      "id": "1627547662013117",
+      "title": "Gingerbread Cookie",
+      "artist": "Godeye",
+      "type": "music",
+      "duration_ms": 107500,
+      "ads_eligible": false
+    },
+    {
+      "id": "3567101133584505",
+      "title": "Who You Share it With",
+      "artist": "Layup",
+      "type": "music",
+      "duration_ms": 142915,
+      "ads_eligible": false
+    },
+    {
+      "id": "317635372134731",
+      "title": "Chaand Taare (From \"Yes Boss\")",
+      "artist": "Abhijeet",
+      "type": "music",
+      "duration_ms": 289373,
+      "ads_eligible": false
+    },
+    {
+      "id": "590138593391744",
+      "title": "O Children",
+      "artist": "Nick Cave & The Bad Seeds",
+      "type": "music",
+      "duration_ms": 402320,
+      "ads_eligible": false
+    },
+    {
+      "id": "250169470115230",
+      "title": "This Will Be (An Everlasting Love)",
+      "artist": "Natalie Cole",
+      "type": "music",
+      "duration_ms": 171040,
+      "ads_eligible": false
+    },
+    {
+      "id": "567651385708153",
+      "title": "MONACO",
+      "artist": "Bad Bunny",
+      "type": "music",
+      "duration_ms": 267194,
+      "ads_eligible": false
+    },
+    {
+      "id": "2787384618329374",
+      "title": "Tu Mil Jaaye (From \"King\")",
+      "artist": "Sachin-Jigar, Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi",
+      "type": "music",
+      "duration_ms": 315000,
+      "ads_eligible": false
+    },
+    {
+      "id": "2004968393527643",
+      "title": "LOCKED IN (feat. Nono La Grinta)",
+      "artist": "Nemzzz",
+      "type": "music",
+      "duration_ms": 139354,
+      "ads_eligible": false
+    },
+    {
+      "id": "929702656684530",
+      "title": "Free Bird",
+      "artist": "MOONLGHT",
+      "type": "music",
+      "duration_ms": 114464,
+      "ads_eligible": false
+    },
+    {
+      "id": "286468258728327",
+      "title": "Sometimes",
+      "artist": "Fleetwood Mac",
+      "type": "music",
+      "duration_ms": 324569,
+      "ads_eligible": false
+    },
+    {
+      "id": "2163538184479393",
+      "title": "Solace",
+      "artist": "Txmy",
+      "type": "music",
+      "duration_ms": 140586,
+      "ads_eligible": false
+    },
+    {
+      "id": "3019317738447304",
+      "title": "JD HABIBI!",
+      "artist": "NewFloz",
+      "type": "music",
+      "duration_ms": 86879,
       "ads_eligible": false
     }
   ],
