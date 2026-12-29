@@ -1873,11 +1873,16 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "notion": {
+        "link": "https://youtube.com/shorts/OEWz4YOFmvA",
+        "page": "43cf663523bd81bdb975e61a0467a561"
+      },
       "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
       "status": "uploaded",
       "title": "Humaira: the fungus on your scalp, dandruff",
+      "upload_status": "uploaded",
       "uploaded_at": "2026-12-29T11:47:42.050883+00:00",
       "url": "https://youtube.com/shorts/OEWz4YOFmvA",
       "variant": "A",
