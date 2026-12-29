@@ -1530,6 +1530,19 @@
       "video_id": "urn:li:ugcPost:7543281865152012288",
       "video_urn": "urn:li:video:D4E10AQHHNpDvd-N7DA"
     },
+    "pod-2026-12-29": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-29T11:47:52.998096+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Humaira: the fungus on your scalp, dandruff",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQGeWygsVkFlug"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -1644,7 +1657,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 10,
     "day": "2026-12-29"
   },
   "issues": {},
