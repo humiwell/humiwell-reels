@@ -1107,11 +1107,15 @@
         "mode": "add",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "winner from Instagram results",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "7 resolution mistakes men make every January",
-      "variant": "B"
+      "uploaded_at": "2026-12-29T18:01:12.790904+00:00",
+      "url": "https://youtube.com/shorts/8IMgqY9gjAE",
+      "variant": "B",
+      "video_id": "8IMgqY9gjAE"
     },
     "pod-2026-11-22": {
       "adopted": true,
