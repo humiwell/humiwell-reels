@@ -894,10 +894,14 @@
         "mode": "add",
         "track": "02-humiwell-easy-day.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7543738018344509441",
+      "posted_at": "2026-12-29T18:01:14.798606+00:00",
       "reason": "winner from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "7 resolution mistakes men make every January",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543738018344509441/",
       "variant": "B",
+      "video_id": "urn:li:ugcPost:7543738018344509441",
       "video_urn": "urn:li:video:D4E10AQESQejDrry8gA"
     },
     "pod-2026-11-22": {
@@ -1678,7 +1682,7 @@
     }
   },
   "calls": {
-    "count": 18,
+    "count": 19,
     "day": "2026-12-29"
   },
   "issues": {},
