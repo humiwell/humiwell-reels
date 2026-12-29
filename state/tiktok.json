@@ -642,6 +642,50 @@
       "variant": "A",
       "video_id": "6b324c70b1d6ee23c2401d11"
     },
+    "pod-2026-12-29": {
+      "attempts": 0,
+      "claimed_at": "2026-12-29T11:47:25.676082+00:00",
+      "marker": "hw-tt-pod-2026-12-29-A",
+      "music": {
+        "sound": "7315740140126685185"
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "There's a fungus living on your scalp right now, and that's completely normal.\n\nIt's a yeast called Malassezia, and it feeds on your scalp's natural oils. The British Association of Dermatologists says dandruff, a mild form of seborrhoeic dermatitis, affects almost half of all adults. Their leaflet calls Malassezia a harmless yeast that's found in higher amounts when the scalp flares.\n\nFood may play a part too. In the Rotterdam Study of 4,379 adults (Journal of Investigative Dermatology, 2019), people who ate the most fruit had about 25% lower odds of seborrhoeic dermatitis. Then the everyday habits: a clean pillowcase, a clean hairbrush, products rinsed out properly, lukewarm water and a gentle towel. If it's still itchy or sore, get your scalp checked.\n\nGet your free hair health check, your 3 gentle hair swaps, a shedding check and a note for your GP if your scalp is sore: humiwell.co.uk/tools/hair\n\n#Dandruff #ScalpHealth #HairCare #NutritionScience #UKWellness",
+        "externalId": "hw-tt-pod-2026-12-29-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-29/2026-12-29_humaira-the-fungus-on-your-scalp-dandruff-style-2.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7315740140126685185",
+            "musicSoundVolume": 12
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false,
+          "videoOriginalSoundVolume": 100
+        }
+      },
+      "scheduled_for": "2026-12-29T11:47:25.676082+00:00",
+      "status": "posting",
+      "variant": "A"
+    },
     "song-2026-12-14": {
       "attempts": 1,
       "claimed_at": "2026-12-14T20:11:25.621274+00:00",
