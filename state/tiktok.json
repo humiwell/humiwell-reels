@@ -345,6 +345,49 @@
       "variant": "B",
       "video_id": "6b3295e81fc4425b609421bc"
     },
+    "2026-12-26": {
+      "attempts": 0,
+      "claimed_at": "2026-12-29T17:01:34.981684+00:00",
+      "marker": "hw-tt-2026-12-26-B",
+      "music": {
+        "sound": "7133389378496006145"
+      },
+      "reason": "winner from Instagram results",
+      "request": {
+        "content": "Most resolutions are too big. Gym every day, no sugar, run a marathon. Most of us know how that goes by February.\n\nSmall habits last longer. These seven take a few minutes each, and none of them need a membership.\n\nNumber 7 is the one men skip. ONS figures show around 3 in 4 suicides in England and Wales are men. A weekly call with a mate is a small thing that can mean a lot.\n\nLads, what's your one change for 2027?\n\nMore free tools: humiwell.co.uk/tools\n\n#MensHealthUK #NewYearsResolution #MensMentalHealth #HealthyHabitsUK #UKWellness",
+        "externalId": "hw-tt-2026-12-26-B",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-2026-12-26/2026-12-26_B.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "scheduledFor": "2026-12-29T18:00:00Z",
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7133389378496006145",
+            "musicSoundVolume": 50
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false
+        }
+      },
+      "scheduled_for": "2026-12-29T18:00:00Z",
+      "status": "posting",
+      "variant": "B"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T00:16:28.861164+00:00",
