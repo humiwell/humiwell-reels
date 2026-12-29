@@ -340,6 +340,36 @@
       "variant": "B",
       "video_id": "6b3295f11fc4425b609421e6"
     },
+    "2026-12-26": {
+      "attempts": 0,
+      "claimed_at": "2026-12-29T17:01:21.139230+00:00",
+      "marker": "hw-x-2026-12-26-B",
+      "music": {
+        "mode": "add",
+        "track": "02-humiwell-easy-day.mp3"
+      },
+      "reason": "winner from Instagram results",
+      "request": {
+        "content": "Most resolutions are too big. Gym every day, no sugar, run a marathon. Most of us know how that goes by February.\n\nSmall habits last longer. These seven take a few minutes each, and none of them need a membership.\n\n#MensHealthUK #NewYearsResolution\nFree tools: link in bio",
+        "externalId": "hw-x-2026-12-26-B",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://media.zernio.com/temp/1798563696805_7f8ed1f457abb766_2026-12-26_B_x.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1e907661e263d4a2b50b5b",
+            "platform": "twitter"
+          }
+        ],
+        "scheduledFor": "2026-12-29T18:00:00Z"
+      },
+      "scheduled_for": "2026-12-29T18:00:00Z",
+      "status": "posting",
+      "variant": "B"
+    },
     "pod-2026-12-11": {
       "attempts": 1,
       "claimed_at": "2026-12-13T13:03:50.466944+00:00",
