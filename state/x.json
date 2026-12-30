@@ -362,34 +362,19 @@
       "video_id": "6b33e7815fa716ce4b0273a5"
     },
     "2026-12-27": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-30T17:01:24.652240+00:00",
       "marker": "hw-x-2026-12-27-C",
       "music": {
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_id": "6b35390220a8b3f3e6de602e",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "request": {
-        "content": "Snoring is the joke in every relationship, until you're the one lying awake at 2am.\n\nThe NHS says sleeping on your side, cutting out alcohol and keeping to a healthy weight can all help.\n\n#SnoringUK #SleepTipsUK\nFree tools: link in bio",
-        "externalId": "hw-x-2026-12-27-C",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798650099104_a08697f5cd9547bf_2026-12-27_C_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "scheduledFor": "2026-12-30T18:00:00Z"
-      },
       "scheduled_for": "2026-12-30T18:00:00Z",
-      "status": "posting",
-      "variant": "C"
+      "status": "scheduled",
+      "variant": "C",
+      "video_id": "6b35390220a8b3f3e6de602e"
     },
     "pod-2026-12-11": {
       "attempts": 1,
