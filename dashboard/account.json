@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T06:45:58+00:00",
+  "generated_at": "2026-12-30T14:43:31+00:00",
   "profile": {
     "id": "17841480490600627",
     "followers_count": 931,
-    "follows_count": 16,
+    "follows_count": 15,
     "media_count": 197,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2026-12-29T00:00:00+00:00",
     "until": "2026-12-30T00:00:00+00:00",
-    "reach": 518,
-    "views": 877,
+    "reach": 544,
+    "views": 915,
     "profile_views": 13,
     "accounts_engaged": 26,
     "total_interactions": 34,
@@ -27,7 +27,7 @@
     "since": "2026-12-02T00:00:00+00:00",
     "until": "2026-12-30T00:00:00+00:00",
     "reach": 152030,
-    "views": 320322,
+    "views": 320360,
     "profile_views": 484,
     "accounts_engaged": 1497,
     "total_interactions": 2992,
@@ -46,7 +46,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhiAH0xAyhK/",
       "timestamp": "2026-12-29T11:46:59+0000",
-      "like_count": 16,
+      "like_count": 17,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
@@ -92,7 +92,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhfRsBqg9wx/",
       "timestamp": "2026-12-28T10:23:09+0000",
-      "like_count": 40,
+      "like_count": 41,
       "comments_count": 2,
       "is_trial": false,
       "insights": {
@@ -1162,9 +1162,7 @@
       "ads_eligible": false
     }
   ],
-  "errors": [
-    "media (reel) metrics refused: follows"
-  ],
+  "errors": [],
   "daily_days": 128,
   "media_cached": 300
 }
