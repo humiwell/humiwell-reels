@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-28",
+  "key": "pod-2026-12-28",
+  "kind": "podcast",
+  "reel": "sajjad-breath-the-doorway-to-the-subconscious-styl",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Sajjad: breath, the doorway to the subconscious (style 2)",
+      "length_s": 63.1,
+      "slot": 1,
+      "posted_at": "2026-12-28T11:45:48.772243+00:00",
+      "media_id": "18461695084125054",
+      "permalink": "https://www.instagram.com/reel/DhfbXgGBc23/",
+      "raw": {
+        "reach": 216,
+        "views": 285,
+        "ig_reels_avg_watch_time": 4685,
+        "shares": 0,
+        "saved": 0,
+        "likes": 17,
+        "comments": 0,
+        "reels_skip_rate": 69.2,
+        "total_interactions": 17,
+        "follows": null
+      },
+      "reach": 216,
+      "views": 285,
+      "avg_watch_s": 4.68,
+      "watch_pct": 7.4,
+      "shares": 0,
+      "saved": 0,
+      "likes": 17,
+      "comments": 0,
+      "follows": null,
+      "skip_rate": 69.2,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
