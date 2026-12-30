@@ -908,6 +908,19 @@
       "video_id": "urn:li:ugcPost:7543738018344509441",
       "video_urn": "urn:li:video:D4E10AQESQejDrry8gA"
     },
+    "2026-12-27": {
+      "caption_source": "cleaned-up Instagram caption",
+      "claimed_at": "2026-12-30T18:01:15.683180+00:00",
+      "music": {
+        "mode": "add",
+        "track": "03-humiwell-bright-morning.mp3"
+      },
+      "reason": "early leader (not trusted yet) from Instagram results",
+      "status": "posting",
+      "title": "Quieter nights start with how you sleep",
+      "variant": "C",
+      "video_urn": "urn:li:video:D4E10AQFMKui1ogTAfA"
+    },
     "pod-2026-11-22": {
       "caption_source": "cleaned-up Instagram caption",
       "catch_up": true,
@@ -1686,7 +1699,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 7,
     "day": "2026-12-30"
   },
   "issues": {},
