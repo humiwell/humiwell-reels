@@ -915,10 +915,14 @@
         "mode": "add",
         "track": "03-humiwell-bright-morning.mp3"
       },
+      "post_urn": "urn:li:ugcPost:7544100469347098624",
+      "posted_at": "2026-12-30T18:01:15.683180+00:00",
       "reason": "early leader (not trusted yet) from Instagram results",
-      "status": "posting",
+      "status": "posted",
       "title": "Quieter nights start with how you sleep",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544100469347098624/",
       "variant": "C",
+      "video_id": "urn:li:ugcPost:7544100469347098624",
       "video_urn": "urn:li:video:D4E10AQFMKui1ogTAfA"
     },
     "pod-2026-11-22": {
@@ -1699,7 +1703,7 @@
     }
   },
   "calls": {
-    "count": 7,
+    "count": 8,
     "day": "2026-12-30"
   },
   "issues": {},
