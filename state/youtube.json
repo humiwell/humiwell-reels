@@ -1882,6 +1882,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Why every meditation starts with your breath",
       "upload_status": "processed",
