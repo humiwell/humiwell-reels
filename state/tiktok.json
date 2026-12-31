@@ -702,6 +702,50 @@
       "variant": "A",
       "video_id": "6b339dd36f8c6fc3047201c9"
     },
+    "pod-2026-12-31": {
+      "attempts": 0,
+      "claimed_at": "2026-12-31T12:02:32.586307+00:00",
+      "marker": "hw-tt-pod-2026-12-31-A",
+      "music": {
+        "sound": "7315740140126685185"
+      },
+      "reason": "version A (set in config)",
+      "request": {
+        "content": "Could your painkillers be the reason your headaches keep coming back?\n\nIt even has a name: medication overuse headache. An NHS leaflet describes it as frequent or daily headaches caused by taking painkillers or triptans very regularly. And reaching for a tablet is the norm: in a 2023 Lenstore survey of 2,000 UK adults, 68% said painkillers are how they treat a headache, and 38% get a headache at least once a week.\n\nSo before the next paracetamol, check the basics: water, lunch, sleep, screen time and stress. If your headaches keep coming back, the NHS says a headache diary might help you work out your triggers. Then speak to your GP.\n\nGet your free headache diary, track your headaches, painkillers, sleep, meals and stress, then take a clear summary to your GP: humiwell.co.uk/tools/headache\n\n#Headache #Painkillers #WorkLifeBalance #NutritionScientist #UKWellness",
+        "externalId": "hw-tt-pod-2026-12-31-A",
+        "mediaItems": [
+          {
+            "type": "video",
+            "url": "https://github.com/humiwell/humiwell-reels/releases/download/day-pod-2026-12-31/2026-12-31_humaira-painkillers-can-cause-headaches-style-2.mp4"
+          }
+        ],
+        "platforms": [
+          {
+            "accountId": "6b1ddf3b53e04e9e49d1b0c1",
+            "platform": "tiktok"
+          }
+        ],
+        "publishNow": true,
+        "tiktokSettings": {
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "commercialContentType": "none",
+          "contentPreviewConfirmed": true,
+          "expressConsentGiven": true,
+          "musicSoundInfo": {
+            "musicSoundId": "7315740140126685185",
+            "musicSoundVolume": 12
+          },
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "videoMadeWithAi": false,
+          "videoOriginalSoundVolume": 100
+        }
+      },
+      "scheduled_for": "2026-12-31T12:02:32.586307+00:00",
+      "status": "posting",
+      "variant": "A"
+    },
     "song-2026-12-14": {
       "attempts": 1,
       "claimed_at": "2026-12-14T20:11:25.621274+00:00",
