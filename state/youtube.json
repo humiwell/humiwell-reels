@@ -1949,11 +1949,15 @@
         "mode": "bed",
         "track": "06-akatsuki-rising-the-mini-vandals.mp3"
       },
+      "privacy": "public",
       "privacy_requested": "public",
       "reason": "version A (set in config)",
-      "status": "uploading",
+      "status": "uploaded",
       "title": "Humaira: painkillers can cause headaches",
-      "variant": "A"
+      "uploaded_at": "2026-12-31T12:02:55.712851+00:00",
+      "url": "https://youtube.com/shorts/woB2p48bclg",
+      "variant": "A",
+      "video_id": "woB2p48bclg"
     },
     "song-2026-11-16": {
       "adopted": true,
