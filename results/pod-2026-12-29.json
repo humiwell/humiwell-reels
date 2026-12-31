@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-29",
+  "key": "pod-2026-12-29",
+  "kind": "podcast",
+  "reel": "humaira-the-fungus-on-your-scalp-dandruff-style-2",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Humaira: the fungus on your scalp, dandruff (style 2)",
+      "length_s": 54.97,
+      "slot": 1,
+      "posted_at": "2026-12-29T11:45:49.906143+00:00",
+      "media_id": "18053741582822126",
+      "permalink": "https://www.instagram.com/reel/DhiAH0xAyhK/",
+      "raw": {
+        "reach": 379,
+        "views": 496,
+        "ig_reels_avg_watch_time": 8474,
+        "shares": 3,
+        "saved": 0,
+        "likes": 19,
+        "comments": 2,
+        "reels_skip_rate": 64,
+        "total_interactions": 24,
+        "follows": null
+      },
+      "reach": 379,
+      "views": 496,
+      "avg_watch_s": 8.47,
+      "watch_pct": 15.4,
+      "shares": 3,
+      "saved": 0,
+      "likes": 19,
+      "comments": 2,
+      "follows": null,
+      "skip_rate": 64,
+      "sends_per_1k": 7.9,
+      "saves_per_1k": 0.0,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
