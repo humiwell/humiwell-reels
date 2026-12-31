@@ -1593,6 +1593,19 @@
       "video_id": "urn:li:ugcPost:7543644074009059328",
       "video_urn": "urn:li:video:D4E10AQGeWygsVkFlug"
     },
+    "pod-2026-12-31": {
+      "caption_source": "Notion \"LinkedIn caption\"",
+      "claimed_at": "2026-12-31T12:02:41.853103+00:00",
+      "music": {
+        "mode": "bed",
+        "track": "01-humiwell-new-light.mp3"
+      },
+      "reason": "version A (set in config)",
+      "status": "posting",
+      "title": "Humaira: painkillers can cause headaches",
+      "variant": "A",
+      "video_urn": "urn:li:video:D4E10AQF8dsF7kqwdqQ"
+    },
     "song-2026-12-14": {
       "caption_source": "manifest linkedin.caption",
       "claimed_at": "2026-12-14T20:11:44.252073+00:00",
@@ -1707,7 +1720,7 @@
     }
   },
   "calls": {
-    "count": 0,
+    "count": 10,
     "day": "2026-12-31"
   },
   "issues": {},
