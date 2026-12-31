@@ -3804,7 +3804,8 @@
       "results_done": false,
       "variants": {
         "A": {
-          "status": "pending"
+          "skip_reason": "not approved on its date",
+          "status": "skipped"
         }
       }
     },
