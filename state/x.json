@@ -761,34 +761,21 @@
       "video_id": "6b339e15874d96d136ab8001"
     },
     "pod-2026-12-31": {
-      "attempts": 0,
+      "attempts": 1,
       "claimed_at": "2026-12-31T12:03:05.125988+00:00",
       "marker": "hw-x-pod-2026-12-31-A",
       "music": {
         "mode": "bed",
         "track": "01-humiwell-new-light.mp3"
       },
+      "post_id": "6b36449ed22ebd476c4d9113",
+      "posted_at": "2026-12-31T12:04:05.828Z",
       "reason": "version A (set in config)",
-      "request": {
-        "content": "Could your painkillers be the reason your headaches keep coming back?\n\nIt even has a name: medication overuse headache.\n\n#Headache #Painkillers\nFree tools: link in bio",
-        "externalId": "hw-x-pod-2026-12-31-A",
-        "mediaItems": [
-          {
-            "type": "video",
-            "url": "https://media.zernio.com/temp/1798718619968_241bfead9dd392fc_pod-2026-12-31_A_x.mp4"
-          }
-        ],
-        "platforms": [
-          {
-            "accountId": "6b1e907661e263d4a2b50b5b",
-            "platform": "twitter"
-          }
-        ],
-        "publishNow": true
-      },
       "scheduled_for": "2026-12-31T12:03:05.125988+00:00",
-      "status": "posting",
-      "variant": "A"
+      "status": "posted",
+      "url": "https://twitter.com/i/web/status/2138607120513654892",
+      "variant": "A",
+      "video_id": "6b36449ed22ebd476c4d9113"
     },
     "song-2026-12-14": {
       "attempts": 1,
