@@ -1142,6 +1142,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "early leader (not trusted yet) from Instagram results",
+      "results_done": true,
       "status": "uploaded",
       "title": "Quieter nights start with how you sleep",
       "upload_status": "processed",
