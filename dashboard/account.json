@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T06:45:58+00:00",
+  "generated_at": "2027-01-01T15:25:04+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 933,
+    "followers_count": 932,
     "follows_count": 15,
     "media_count": 199,
     "username": "humiwell"
@@ -10,32 +10,32 @@
   "account_day": {
     "since": "2026-12-31T00:00:00+00:00",
     "until": "2027-01-01T00:00:00+00:00",
-    "reach": 445,
-    "views": 932,
-    "profile_views": 8,
-    "accounts_engaged": 21,
-    "total_interactions": 33,
+    "reach": 450,
+    "views": 963,
+    "profile_views": 9,
+    "accounts_engaged": 22,
+    "total_interactions": 34,
     "follows_and_unfollows": {
       "total": null,
-      "follows": null,
-      "unfollows": null,
-      "net": null
+      "follows": 1,
+      "unfollows": 0,
+      "net": 1
     }
   },
-  "follows_1d": null,
+  "follows_1d": 1,
   "account_28d": {
     "since": "2026-12-04T00:00:00+00:00",
     "until": "2027-01-01T00:00:00+00:00",
     "reach": 145443,
-    "views": 306189,
-    "profile_views": 469,
-    "accounts_engaged": 1398,
-    "total_interactions": 2873,
+    "views": 306220,
+    "profile_views": 470,
+    "accounts_engaged": 1400,
+    "total_interactions": 2874,
     "follows_and_unfollows": {
       "total": null,
-      "follows": 178,
+      "follows": 179,
       "unfollows": 24,
-      "net": 154
+      "net": 155
     }
   },
   "media": [
@@ -46,7 +46,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhnLcBnpzXD/",
       "timestamp": "2026-12-31T12:02:03+0000",
-      "like_count": 16,
+      "like_count": 17,
       "comments_count": 2,
       "is_trial": true,
       "insights": {
@@ -460,7 +460,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhXyIMShhFF/",
       "timestamp": "2026-12-25T12:32:07+0000",
-      "like_count": 17,
+      "like_count": 18,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -970,6 +970,14 @@
       "ads_eligible": false
     },
     {
+      "id": "1614697563446126",
+      "title": "Skit",
+      "artist": "The Lekhak, Bad Junkie",
+      "type": "music",
+      "duration_ms": 63000,
+      "ads_eligible": false
+    },
+    {
       "id": "3066000936878288",
       "title": "is it new years yet?",
       "artist": "Sabrina Carpenter",
@@ -986,107 +994,11 @@
       "ads_eligible": false
     },
     {
-      "id": "1614697563446126",
-      "title": "Skit",
-      "artist": "The Lekhak, Bad Junkie",
-      "type": "music",
-      "duration_ms": 63000,
-      "ads_eligible": false
-    },
-    {
       "id": "158225598186321",
       "title": "Best of My Love",
       "artist": "The Emotions",
       "type": "music",
       "duration_ms": 219933,
-      "ads_eligible": false
-    },
-    {
-      "id": "800344256434955",
-      "title": "Ain't In LA",
-      "artist": "ADÉLA",
-      "type": "music",
-      "duration_ms": 184927,
-      "ads_eligible": false
-    },
-    {
-      "id": "370698360073920",
-      "title": "Viva La Vida",
-      "artist": "Coldplay",
-      "type": "music",
-      "duration_ms": 241426,
-      "ads_eligible": false
-    },
-    {
-      "id": "1213759944403168",
-      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-      "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
-      "type": "music",
-      "duration_ms": 296673,
-      "ads_eligible": false
-    },
-    {
-      "id": "286468258728327",
-      "title": "Sometimes",
-      "artist": "Fleetwood Mac",
-      "type": "music",
-      "duration_ms": 324569,
-      "ads_eligible": false
-    },
-    {
-      "id": "1453539419152545",
-      "title": "Staying Still",
-      "artist": "Noah Kahan",
-      "type": "music",
-      "duration_ms": 268822,
-      "ads_eligible": false
-    },
-    {
-      "id": "929702656684530",
-      "title": "Free Bird",
-      "artist": "MOONLGHT",
-      "type": "music",
-      "duration_ms": 114464,
-      "ads_eligible": false
-    },
-    {
-      "id": "1167035222379446",
-      "title": "Built This Way - Slow Remix",
-      "artist": "Samantha Ronson",
-      "type": "music",
-      "duration_ms": 256293,
-      "ads_eligible": false
-    },
-    {
-      "id": "978616620756584",
-      "title": "Bitter Sweet Symphony",
-      "artist": "The Verve",
-      "type": "music",
-      "duration_ms": 360200,
-      "ads_eligible": false
-    },
-    {
-      "id": "832229768738606",
-      "title": "End of Beginning",
-      "artist": "Djo",
-      "type": "music",
-      "duration_ms": 159245,
-      "ads_eligible": false
-    },
-    {
-      "id": "1157578668836108",
-      "title": "Angel Of My Dreams",
-      "artist": "JADE",
-      "type": "music",
-      "duration_ms": 197639,
-      "ads_eligible": false
-    },
-    {
-      "id": "602373346883275",
-      "title": "Dog Days Are Over",
-      "artist": "Florence + The Machine",
-      "type": "music",
-      "duration_ms": 252853,
       "ads_eligible": false
     },
     {
@@ -1098,11 +1010,83 @@
       "ads_eligible": false
     },
     {
-      "id": "1627547662013117",
-      "title": "Gingerbread Cookie",
-      "artist": "Godeye",
+      "id": "978616620756584",
+      "title": "Bitter Sweet Symphony",
+      "artist": "The Verve",
       "type": "music",
-      "duration_ms": 107500,
+      "duration_ms": 360200,
+      "ads_eligible": false
+    },
+    {
+      "id": "286468258728327",
+      "title": "Sometimes",
+      "artist": "Fleetwood Mac",
+      "type": "music",
+      "duration_ms": 324569,
+      "ads_eligible": false
+    },
+    {
+      "id": "296928131130166",
+      "title": "The Months of the Year",
+      "artist": "The Kiboomers",
+      "type": "music",
+      "duration_ms": 89655,
+      "ads_eligible": false
+    },
+    {
+      "id": "1167035222379446",
+      "title": "Built This Way - Slow Remix",
+      "artist": "Samantha Ronson",
+      "type": "music",
+      "duration_ms": 256293,
+      "ads_eligible": false
+    },
+    {
+      "id": "832229768738606",
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "type": "music",
+      "duration_ms": 159245,
+      "ads_eligible": false
+    },
+    {
+      "id": "685142263543991",
+      "title": "Northern Attitude",
+      "artist": "Noah Kahan, Hozier",
+      "type": "music",
+      "duration_ms": 267256,
+      "ads_eligible": false
+    },
+    {
+      "id": "1453539419152545",
+      "title": "Staying Still",
+      "artist": "Noah Kahan",
+      "type": "music",
+      "duration_ms": 268822,
+      "ads_eligible": false
+    },
+    {
+      "id": "2141197403260645",
+      "title": "What's Up - Deep house",
+      "artist": "HARDMAX",
+      "type": "music",
+      "duration_ms": 515482,
+      "ads_eligible": false
+    },
+    {
+      "id": "1569361427996417",
+      "title": "Happy New Year",
+      "artist": "ABBA",
+      "type": "music",
+      "duration_ms": 264066,
+      "ads_eligible": false
+    },
+    {
+      "id": "602373346883275",
+      "title": "Dog Days Are Over",
+      "artist": "Florence + The Machine",
+      "type": "music",
+      "duration_ms": 252853,
       "ads_eligible": false
     },
     {
@@ -1111,6 +1095,22 @@
       "artist": "Lowtone Music",
       "type": "music",
       "duration_ms": 91666,
+      "ads_eligible": false
+    },
+    {
+      "id": "1213759944403168",
+      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+      "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
+      "type": "music",
+      "duration_ms": 296673,
+      "ads_eligible": false
+    },
+    {
+      "id": "1676214624003358",
+      "title": "Thaniyana Neram (Thangamey) (From \"Irandu Vaanam\") (Tamil)",
+      "artist": "Dhibu Ninan Thomas, Srilakshmi Belmannu, Karthik Netha",
+      "type": "music",
+      "duration_ms": 259135,
       "ads_eligible": false
     },
     {
@@ -1130,14 +1130,6 @@
       "ads_eligible": false
     },
     {
-      "id": "1183886391162658",
-      "title": "Geeked",
-      "artist": "West Coast 4 Life",
-      "type": "music",
-      "duration_ms": 194144,
-      "ads_eligible": false
-    },
-    {
       "id": "2163538184479393",
       "title": "Solace",
       "artist": "Txmy",
@@ -1146,25 +1138,31 @@
       "ads_eligible": false
     },
     {
-      "id": "2141197403260645",
-      "title": "What's Up - Deep house",
-      "artist": "HARDMAX",
+      "id": "2420906921744398",
+      "title": "Dreams",
+      "artist": "The Cranberries",
       "type": "music",
-      "duration_ms": 515482,
+      "duration_ms": 273706,
       "ads_eligible": false
     },
     {
-      "id": "1970232203021859",
-      "title": "Rang",
-      "artist": "Manni Sandhu, Hustinder",
+      "id": "1627547662013117",
+      "title": "Gingerbread Cookie",
+      "artist": "Godeye",
       "type": "music",
-      "duration_ms": 386125,
+      "duration_ms": 107500,
+      "ads_eligible": false
+    },
+    {
+      "id": "1100877610669593",
+      "title": "Thunder",
+      "artist": "Imagine Dragons",
+      "type": "music",
+      "duration_ms": 187144,
       "ads_eligible": false
     }
   ],
-  "errors": [
-    "media (reel) metrics refused: follows"
-  ],
+  "errors": [],
   "daily_days": 130,
   "media_cached": 300
 }
