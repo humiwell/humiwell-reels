@@ -1,0 +1,58 @@
+{
+  "post_date": "2026-12-31",
+  "key": "pod-2026-12-31",
+  "kind": "podcast",
+  "reel": "humaira-painkillers-can-cause-headaches-style-2",
+  "audio": {
+    "ads_eligible": null,
+    "artist": "Lyle Workman",
+    "duration_ms": 148081,
+    "id": "373762533071591",
+    "note": "approved list",
+    "pinned": true,
+    "title": "Pearl of Wisdom",
+    "type": "music"
+  },
+  "winner": "A",
+  "trusted": false,
+  "why": "Only one version has numbers, so there is nothing to compare.",
+  "variants": [
+    {
+      "variant": "A",
+      "lever": "podcast",
+      "hook": "Humaira: painkillers can cause headaches (style 2)",
+      "length_s": 59.47,
+      "slot": 1,
+      "posted_at": "2026-12-31T12:00:55.006115+00:00",
+      "media_id": "18045317516648604",
+      "permalink": "https://www.instagram.com/reel/DhnLcBnpzXD/",
+      "raw": {
+        "reach": 217,
+        "views": 304,
+        "ig_reels_avg_watch_time": 5312,
+        "shares": 0,
+        "saved": 2,
+        "likes": 17,
+        "comments": 2,
+        "reels_skip_rate": 70.6,
+        "total_interactions": 21,
+        "follows": null
+      },
+      "reach": 217,
+      "views": 304,
+      "avg_watch_s": 5.31,
+      "watch_pct": 8.9,
+      "shares": 0,
+      "saved": 2,
+      "likes": 17,
+      "comments": 2,
+      "follows": null,
+      "skip_rate": 70.6,
+      "sends_per_1k": 0.0,
+      "saves_per_1k": 9.2,
+      "follows_per_1k": null,
+      "rank": 1
+    }
+  ],
+  "not_posted": []
+}
