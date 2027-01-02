@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-02T06:45:58+00:00",
+  "generated_at": "2027-01-02T14:04:33+00:00",
   "profile": {
     "id": "17841480490600627",
-    "followers_count": 932,
-    "follows_count": 15,
+    "followers_count": 931,
+    "follows_count": 16,
     "media_count": 200,
     "username": "humiwell"
   },
   "account_day": {
     "since": "2027-01-01T00:00:00+00:00",
     "until": "2027-01-02T00:00:00+00:00",
-    "reach": 194,
-    "views": 437,
-    "profile_views": 4,
+    "reach": 204,
+    "views": 478,
+    "profile_views": 5,
     "accounts_engaged": 11,
     "total_interactions": 17,
     "follows_and_unfollows": {
@@ -27,8 +27,8 @@
     "since": "2026-12-05T00:00:00+00:00",
     "until": "2027-01-02T00:00:00+00:00",
     "reach": 143086,
-    "views": 301994,
-    "profile_views": 467,
+    "views": 302035,
+    "profile_views": 468,
     "accounts_engaged": 1380,
     "total_interactions": 2832,
     "follows_and_unfollows": {
@@ -437,7 +437,7 @@
       "media_product_type": "REELS",
       "permalink": "https://www.instagram.com/reel/DhYQ_w7zLCX/",
       "timestamp": "2026-12-25T17:01:32+0000",
-      "like_count": 16,
+      "like_count": 17,
       "comments_count": 0,
       "is_trial": true,
       "insights": {
@@ -962,27 +962,19 @@
   ],
   "trending_audio": [
     {
-      "id": "2368953103910396",
-      "title": "Close Up (Sollos Relax Mix)",
-      "artist": "Olivia Dean",
+      "id": "1569361427996417",
+      "title": "Happy New Year",
+      "artist": "ABBA",
       "type": "music",
-      "duration_ms": 196945,
+      "duration_ms": 264066,
       "ads_eligible": false
     },
     {
-      "id": "1614697563446126",
-      "title": "Skit",
-      "artist": "The Lekhak, Bad Junkie",
+      "id": "847079292454609",
+      "title": "Auld Lang Syne",
+      "artist": "Mairi Campbell, Dave Francis",
       "type": "music",
-      "duration_ms": 63000,
-      "ads_eligible": false
-    },
-    {
-      "id": "3066000936878288",
-      "title": "is it new years yet?",
-      "artist": "Sabrina Carpenter",
-      "type": "music",
-      "duration_ms": 158580,
+      "duration_ms": 201640,
       "ads_eligible": false
     },
     {
@@ -994,19 +986,51 @@
       "ads_eligible": false
     },
     {
-      "id": "158225598186321",
-      "title": "Best of My Love",
-      "artist": "The Emotions",
+      "id": "1830986458218570",
+      "title": "Bye Bye 2026",
+      "artist": "Bradley McFly, The Christmas Collective",
       "type": "music",
-      "duration_ms": 219933,
+      "duration_ms": 161877,
       "ads_eligible": false
     },
     {
-      "id": "1851664885464637",
-      "title": "Inbetween Days",
-      "artist": "The Cure",
+      "id": "2368953103910396",
+      "title": "Close Up (Sollos Relax Mix)",
+      "artist": "Olivia Dean",
       "type": "music",
-      "duration_ms": 176560,
+      "duration_ms": 196945,
+      "ads_eligible": false
+    },
+    {
+      "id": "377362316223945",
+      "title": "Happiest Year",
+      "artist": "Jaymes Young",
+      "type": "music",
+      "duration_ms": 228442,
+      "ads_eligible": false
+    },
+    {
+      "id": "3066000936878288",
+      "title": "is it new years yet?",
+      "artist": "Sabrina Carpenter",
+      "type": "music",
+      "duration_ms": 158580,
+      "ads_eligible": false
+    },
+    {
+      "id": "1614697563446126",
+      "title": "Skit",
+      "artist": "The Lekhak, Bad Junkie",
+      "type": "music",
+      "duration_ms": 63000,
+      "ads_eligible": false
+    },
+    {
+      "id": "2516907305237286",
+      "title": "Auld Lang Syne",
+      "artist": "Royal Scots Dragoon Guards",
+      "type": "music",
+      "duration_ms": 236280,
       "ads_eligible": false
     },
     {
@@ -1018,27 +1042,11 @@
       "ads_eligible": false
     },
     {
-      "id": "286468258728327",
-      "title": "Sometimes",
-      "artist": "Fleetwood Mac",
+      "id": "1145601221205012",
+      "title": "2026 Season Comes To An End",
+      "artist": "DJ Chemics",
       "type": "music",
-      "duration_ms": 324569,
-      "ads_eligible": false
-    },
-    {
-      "id": "296928131130166",
-      "title": "The Months of the Year",
-      "artist": "The Kiboomers",
-      "type": "music",
-      "duration_ms": 89655,
-      "ads_eligible": false
-    },
-    {
-      "id": "1167035222379446",
-      "title": "Built This Way - Slow Remix",
-      "artist": "Samantha Ronson",
-      "type": "music",
-      "duration_ms": 256293,
+      "duration_ms": 172772,
       "ads_eligible": false
     },
     {
@@ -1050,6 +1058,86 @@
       "ads_eligible": false
     },
     {
+      "id": "1998343634170914",
+      "title": "Happy New Year 2027",
+      "artist": "Jafray Music",
+      "type": "music",
+      "duration_ms": 124482,
+      "ads_eligible": false
+    },
+    {
+      "id": "296928131130166",
+      "title": "The Months of the Year",
+      "artist": "The Kiboomers",
+      "type": "music",
+      "duration_ms": 89655,
+      "ads_eligible": false
+    },
+    {
+      "id": "2137257520518725",
+      "title": "Welcome, 2027",
+      "artist": "SVBenz",
+      "type": "music",
+      "duration_ms": 266807,
+      "ads_eligible": false
+    },
+    {
+      "id": "2458717701540491",
+      "title": "Before 2026 Ends, I Wanna Tell You",
+      "artist": "Vishal & Shekhar, Shafqat Amanat Ali, Sunidhi Chauhan",
+      "type": "music",
+      "duration_ms": 32880,
+      "ads_eligible": false
+    },
+    {
+      "id": "1973063589671450",
+      "title": "The Winner Is",
+      "artist": "Little Olive",
+      "type": "music",
+      "duration_ms": 187661,
+      "ads_eligible": false
+    },
+    {
+      "id": "1851664885464637",
+      "title": "Inbetween Days",
+      "artist": "The Cure",
+      "type": "music",
+      "duration_ms": 176560,
+      "ads_eligible": false
+    },
+    {
+      "id": "1652488768210767",
+      "title": "Outro",
+      "artist": "M83",
+      "type": "music",
+      "duration_ms": 247026,
+      "ads_eligible": false
+    },
+    {
+      "id": "1195569416142143",
+      "title": "Fuck the ones",
+      "artist": "Rocky B",
+      "type": "music",
+      "duration_ms": 275040,
+      "ads_eligible": false
+    },
+    {
+      "id": "331229584122114",
+      "title": "Anewale Saal Ko Salaam",
+      "artist": "Shabbir Kumar",
+      "type": "music",
+      "duration_ms": 387146,
+      "ads_eligible": false
+    },
+    {
+      "id": "281949936023356",
+      "title": "Celebration",
+      "artist": "Kool & The Gang",
+      "type": "music",
+      "duration_ms": 222546,
+      "ads_eligible": false
+    },
+    {
       "id": "685142263543991",
       "title": "Northern Attitude",
       "artist": "Noah Kahan, Hozier",
@@ -1058,113 +1146,23 @@
       "ads_eligible": false
     },
     {
-      "id": "1453539419152545",
-      "title": "Staying Still",
-      "artist": "Noah Kahan",
+      "id": "158225598186321",
+      "title": "Best of My Love",
+      "artist": "The Emotions",
       "type": "music",
-      "duration_ms": 268822,
+      "duration_ms": 219933,
       "ads_eligible": false
     },
     {
-      "id": "2141197403260645",
-      "title": "What's Up - Deep house",
-      "artist": "HARDMAX",
+      "id": "1158560023741521",
+      "title": "2027 I Am Ready",
+      "artist": "Himanshu Bairwa",
       "type": "music",
-      "duration_ms": 515482,
-      "ads_eligible": false
-    },
-    {
-      "id": "1569361427996417",
-      "title": "Happy New Year",
-      "artist": "ABBA",
-      "type": "music",
-      "duration_ms": 264066,
-      "ads_eligible": false
-    },
-    {
-      "id": "602373346883275",
-      "title": "Dog Days Are Over",
-      "artist": "Florence + The Machine",
-      "type": "music",
-      "duration_ms": 252853,
-      "ads_eligible": false
-    },
-    {
-      "id": "1048449591131661",
-      "title": "Simple Joys",
-      "artist": "Lowtone Music",
-      "type": "music",
-      "duration_ms": 91666,
-      "ads_eligible": false
-    },
-    {
-      "id": "1213759944403168",
-      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-      "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
-      "type": "music",
-      "duration_ms": 296673,
-      "ads_eligible": false
-    },
-    {
-      "id": "1676214624003358",
-      "title": "Thaniyana Neram (Thangamey) (From \"Irandu Vaanam\") (Tamil)",
-      "artist": "Dhibu Ninan Thomas, Srilakshmi Belmannu, Karthik Netha",
-      "type": "music",
-      "duration_ms": 259135,
-      "ads_eligible": false
-    },
-    {
-      "id": "3567101133584505",
-      "title": "Who You Share it With",
-      "artist": "Layup",
-      "type": "music",
-      "duration_ms": 142915,
-      "ads_eligible": false
-    },
-    {
-      "id": "2004968393527643",
-      "title": "LOCKED IN (feat. Nono La Grinta)",
-      "artist": "Nemzzz",
-      "type": "music",
-      "duration_ms": 139354,
-      "ads_eligible": false
-    },
-    {
-      "id": "2163538184479393",
-      "title": "Solace",
-      "artist": "Txmy",
-      "type": "music",
-      "duration_ms": 140586,
-      "ads_eligible": false
-    },
-    {
-      "id": "2420906921744398",
-      "title": "Dreams",
-      "artist": "The Cranberries",
-      "type": "music",
-      "duration_ms": 273706,
-      "ads_eligible": false
-    },
-    {
-      "id": "1627547662013117",
-      "title": "Gingerbread Cookie",
-      "artist": "Godeye",
-      "type": "music",
-      "duration_ms": 107500,
-      "ads_eligible": false
-    },
-    {
-      "id": "1100877610669593",
-      "title": "Thunder",
-      "artist": "Imagine Dragons",
-      "type": "music",
-      "duration_ms": 187144,
+      "duration_ms": 121385,
       "ads_eligible": false
     }
   ],
-  "errors": [
-    "media (reel) metrics refused: follows"
-  ],
+  "errors": [],
   "daily_days": 131,
   "media_cached": 300
 }
