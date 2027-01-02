@@ -1959,6 +1959,7 @@
       "privacy_requested": "public",
       "processed": true,
       "reason": "version A (set in config)",
+      "results_done": true,
       "status": "uploaded",
       "title": "Humaira: painkillers can cause headaches",
       "upload_status": "processed",
